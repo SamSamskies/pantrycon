@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-11-28T11:55:00Z",
+  "reviewedAt": "2026-11-29T12:15:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,7 +12,7 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Saturday morning. The Thanksgiving storm has moved into cleanup: Al Jazeera reported on November 28 that power is slowly being restored to hundreds of thousands of customers after heavy wind, rain, and snow. That is a serious regional event being repaired by utilities, not a multi-region breakdown of power, fuel, food distribution, or payments. The National Weather Service's active severe and extreme alerts early Saturday were mostly high wind, freezing spray, flood, and winter storm warnings, with no sign of a national emergency. Fuel stays expensive rather than unavailable: AAA's national average diesel price on November 28 was $5.6664 a gallon, down from $5.7048 the day before and $6.3499 a month earlier, but still about 50 percent above a year ago. No new EIA weekly petroleum report was out. Abroad, the Iran war keeps pressure on energy markets. Citadel Wire, an aggregator citing Al Jazeera and DW, reported that Italy's foreign minister said the drone in the deadly Kuwait strike was Iranian-made; Iran has denied responsibility. Prediction markets put a U.S.-Iran ceasefire by December 31 at about 89.5 percent, up from 85.5 percent a day earlier. Thousands of protesters closed a main highway in San Juan, Puerto Rico over unreliable power and water and higher bills, per Citadel Wire citing Al Jazeera; it was a protest, not a breakdown of supply. Citadel Wire, citing CNA, also reported the U.S. barred bandwidth provider RETN from American networks, a security step rather than an outage. The National Hurricane Center expects no tropical formation in the next 7 days. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on November 29 was $5.6571 a gallon, down from $5.6664 the day before and $6.3347 a month earlier. The FDIC closed United Fidelity Bank of Evansville, Indiana on November 27; NPR reported that First Citizens Bank took over its deposits and nearly $6 billion in assets and customers can keep using branches, so it is a bank failure handled by the normal process, not a payments disruption. A magnitude 5.0 earthquake struck offshore near Manhattan Beach, California on November 28, with smaller aftershocks; the sources reviewed reported no major damage. The National Weather Service's severe and extreme alerts early Sunday were mostly marine storm, flood, freezing spray, and high wind warnings, and the National Hurricane Center expects no tropical formation in the next 7 days. Abroad, the Gulf conflict is widening: Pakistan said it will send troops to Saudi Arabia after Houthi attacks, and the Saudi-led coalition struck Houthi targets in Yemen. Citadel Wire, an aggregator citing the BBC, reported the IEA chief said a harsh winter could push European energy prices higher. Prediction markets put a U.S.-Iran ceasefire by December 31 at about 94.5 percent, up from 89.5 percent a day earlier. Rumors on X and hacking forums that AI has broken public-key cryptography or Bitcoin wallets are unverified. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
@@ -43,16 +43,81 @@
       }
     },
     {
-      "id": "aaa-diesel-2026-11-28",
+      "id": "aaa-diesel-2026-11-29",
       "factor": "energy",
       "title": "National average retail diesel and gasoline prices",
       "status": "confirmed",
-      "summary": "AAA's national average table, checked early on November 28, 2026, lists diesel at $5.6664 a gallon, compared with $5.7048 the day before, $5.8649 a week earlier, $6.3499 a month earlier, and $3.7673 a year earlier. Regular gasoline is listed at $3.5305, down from $3.5476 the day before, $3.6594 a week earlier, and $4.2471 a month earlier, compared with $3.0222 a year earlier.",
+      "summary": "AAA's national average table, checked early on November 29, 2026, lists diesel at $5.6571 a gallon, compared with $5.6664 the day before, $5.8445 a week earlier, and $6.3347 a month earlier. Regular gasoline is listed at $3.5174, down from $3.5305 the day before, $3.6448 a week earlier, and $4.2258 a month earlier.",
       "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
       "source": {
         "href": "https://gasprices.aaa.com/",
         "label": "AAA Fuel Prices, national averages",
+        "asOf": "2026-11-29"
+      }
+    },
+    {
+      "id": "fdic-united-fidelity-2026-11-27",
+      "factor": "supply-chain",
+      "title": "Regulators close United Fidelity Bank; First Citizens takes over deposits",
+      "status": "confirmed",
+      "summary": "NPR reported on November 28, 2026 that regulators closed Evansville, Indiana-based United Fidelity Bank, the largest U.S. bank failure in more than two years and the seventh this year according to the FDIC. First Citizens Bank is taking over substantially all of its nearly $6 billion in assets, all deposits were transferred, and the FDIC advised customers to keep using the bank's branches. The failure is estimated to cost the Deposit Insurance Fund $1.83 billion.",
+      "limits": "This is a single regional bank resolved through the normal FDIC process. It is not a payments outage or a run across the banking system.",
+      "source": {
+        "href": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "label": "NPR, Nov 28, 2026",
         "asOf": "2026-11-28"
+      }
+    },
+    {
+      "id": "la-quake-2026-11-28",
+      "factor": "weather",
+      "title": "Magnitude 5.0 earthquake off the Los Angeles coast",
+      "status": "confirmed",
+      "summary": "The U.S. Geological Survey recorded a magnitude 5.0 earthquake 5 km southwest of Manhattan Beach, California on November 28, 2026, followed by a magnitude 4.5 aftershock about two hours later and a magnitude 3.95 event off Hermosa Beach that night. BBC News showed a Delta Air Lines flight aborting its landing at LAX during the shaking.",
+      "limits": "The sources reviewed reported no major damage or utility disruption. This is a regional event; follow local official guidance on aftershocks.",
+      "source": {
+        "href": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+        "label": "USGS, M5.0 near Manhattan Beach, Nov 28, 2026",
+        "asOf": "2026-11-29"
+      }
+    },
+    {
+      "id": "pakistan-saudi-2026-11-29",
+      "factor": "geopolitical",
+      "title": "Pakistan to send troops to Saudi Arabia after Houthi attacks",
+      "status": "developing",
+      "summary": "Al Jazeera and NPR reported on November 29, 2026 that Pakistan's military will send troops to help strengthen Saudi Arabia's defenses amid attacks by Yemen's Iran-backed Houthis. Al Jazeera said Houthi media reported a Saudi attack on Yemen's Ras Isa port, and the Saudi-led coalition released video of strikes on Houthi missile production.",
+      "limits": "This widens the regional conflict around Gulf energy producers. It is not a reported disruption of U.S. fuel or food supply.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+        "label": "Al Jazeera, Nov 29, 2026",
+        "asOf": "2026-11-29"
+      }
+    },
+    {
+      "id": "iea-winter-2026-11-29",
+      "factor": "energy",
+      "title": "IEA chief warns a harsh winter could lift European energy prices",
+      "status": "developing",
+      "summary": "Citadel Wire, an aggregator citing the BBC, reported on November 29, 2026 that IEA Executive Director Fatih Birol said a harsh European winter could push energy costs above current levels, that there is no credible path back to pre-Iran-war conditions, and that attempted cyberattacks on energy infrastructure have surged 400 percent in recent years.",
+      "limits": "This is reported through an aggregator and concerns Europe. It is a price warning, not a U.S. supply shortfall.",
+      "source": {
+        "href": "https://citadelwire.com/posts/2026-11-29-070007",
+        "label": "Citadel Wire (aggregator, citing BBC), Nov 29, 2026",
+        "asOf": "2026-11-29"
+      }
+    },
+    {
+      "id": "crypto-break-rumor-2026-11-29",
+      "factor": "cyber",
+      "title": "Rumors that AI has broken public-key cryptography",
+      "status": "unverified",
+      "summary": "Posts on X on November 28 and 29, 2026 circulated claims that AI labs hold unpublished cryptography breakthroughs and, separately, hacking-forum claims that AI is draining wallets protected by 12-word seed phrases. Posters labeled the forum claims as rumors, and a former Meta lead cryptographer publicly cast doubt on an AI break of RSA. This review found no confirmed break of RSA, elliptic-curve, or seed-phrase security.",
+      "limits": "Unverified social media claims. No payment, banking, or grid disruption was linked to them.",
+      "source": {
+        "href": "https://x.com/BitcoinNewsCom/status/2126990136156000524",
+        "label": "X, @BitcoinNewsCom, Nov 29, 2026",
+        "asOf": "2026-11-29"
       }
     },
     {
@@ -220,16 +285,16 @@
       }
     },
     {
-      "id": "nws-alerts-2026-11-28",
+      "id": "nws-alerts-2026-11-29",
       "factor": "weather",
       "title": "National Weather Service severe and extreme alerts",
       "status": "confirmed",
-      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts early on November 28, 2026, listed 54 alerts. The most common were High Wind Warnings (16), Heavy Freezing Spray Warnings (12), Flood Warnings (10), and Winter Storm Warnings (8).",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts early on November 29, 2026, listed 53 alerts. The most common were Storm Warnings (14), Flood Warnings (11), Heavy Freezing Spray Warnings (10), and High Wind Warnings (5).",
       "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
       "source": {
         "href": "https://api.weather.gov/alerts/active",
         "label": "National Weather Service active alerts",
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       }
     },
     {
@@ -549,16 +614,16 @@
       }
     },
     {
-      "id": "nhc-outlook-2026-11-28",
+      "id": "nhc-outlook-2026-11-29",
       "factor": "weather",
       "title": "No Atlantic tropical formation expected in the next 7 days",
       "status": "confirmed",
-      "summary": "The National Hurricane Center's Atlantic Tropical Weather Outlook checked early on November 28, 2026 says tropical cyclone formation is not expected during the next 7 days.",
+      "summary": "The National Hurricane Center's Atlantic Tropical Weather Outlook issued at 7 AM EST on November 29, 2026 says tropical cyclone formation is not expected during the next 7 days. The Atlantic hurricane season ends November 30.",
       "limits": "An outlook is not a forecast track. It does not cover winter storms, coastal flooding, inland flooding, or wildfire, and local NWS alerts take priority.",
       "source": {
         "href": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml",
         "label": "National Hurricane Center, Atlantic Tropical Weather Outlook",
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       }
     },
     {
@@ -1170,7 +1235,7 @@
       "factor": "grid",
       "title": "Defense Department base power resilience plan",
       "status": "confirmed",
-      "summary": "The War Zone reported on October 26, 2026 that under the Defense Department's FORTRESS America initiative, announced September 30, major U.S. military installations are expected to sustain essential operations for at least 90 days without outside electricity, water, fuel, and communications support. Officials have described early work as installation assessments, microgrids, and battery storage. This review found no newer program announcement on November 24, 2026.",
+      "summary": "The War Zone reported on October 26, 2026 that under the Defense Department's FORTRESS America initiative, announced September 30, major U.S. military installations are expected to sustain essential operations for at least 90 days without outside electricity, water, fuel, and communications support. Officials have described early work as installation assessments, microgrids, and battery storage. This review found no newer program announcement on November 29, 2026.",
       "limits": "This is a long-term military readiness plan for bases. It is not a warning of a coming public blackout, and it is not this project's level 1 label.",
       "source": {
         "href": "https://www.twz.com/nuclear/90-days-no-help-fortress-americas-goal-to-make-bases-resilient-bastions-in-a-crisis",
@@ -1971,11 +2036,6 @@
       "usedFor": "FBI Director declines details on the NCIC investigation."
     },
     {
-      "href": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "label": "Polymarket, Nov 28, 2026",
-      "usedFor": "Market price on an effective U.S.-Iran ceasefire by December 31 (about 89.5 percent), checked November 28, as context only."
-    },
-    {
       "href": "https://www.cnbc.com/2026/11/26/oil-wti-brent-hormuz-iran-saudi-arabia.html",
       "label": "CNBC, Nov 26, 2026",
       "usedFor": "Crude rises after Houthi refinery claim and Iranian mine claims."
@@ -2064,6 +2124,51 @@
       "href": "https://citadelwire.com/posts/2026-11-28-020006",
       "label": "Citadel Wire (aggregator), Nov 28, 2026",
       "usedFor": "Italy says the drone in the Kuwait strike was Iranian-made."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Nov 29, 2026",
+      "usedFor": "National average diesel and gasoline prices checked November 29."
+    },
+    {
+      "href": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "label": "NPR, Nov 28, 2026",
+      "usedFor": "United Fidelity Bank closed; First Citizens takes over deposits."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "label": "USGS, Nov 28, 2026",
+      "usedFor": "M5.0 earthquake near Manhattan Beach, California and aftershocks."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
+      "label": "BBC News, Nov 28, 2026",
+      "usedFor": "Flight aborts landing at LAX during the earthquake."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+      "label": "Al Jazeera, Nov 29, 2026",
+      "usedFor": "Pakistan sends troops to Saudi Arabia; Houthi media report Saudi strike on Ras Isa."
+    },
+    {
+      "href": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "label": "NPR, Nov 29, 2026",
+      "usedFor": "Pakistan to send troops to bolster Saudi defenses after Houthi attacks."
+    },
+    {
+      "href": "https://citadelwire.com/posts/2026-11-29-070007",
+      "label": "Citadel Wire (aggregator), Nov 29, 2026",
+      "usedFor": "IEA chief's warning on European winter energy prices, citing the BBC."
+    },
+    {
+      "href": "https://x.com/BitcoinNewsCom/status/2126990136156000524",
+      "label": "X, @BitcoinNewsCom, Nov 29, 2026",
+      "usedFor": "Cryptographer doubts claims of an AI break of RSA; rumor context."
+    },
+    {
+      "href": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "label": "Polymarket, Nov 29, 2026",
+      "usedFor": "Market price on an effective U.S.-Iran ceasefire by December 31 (about 94.5 percent), checked November 29, as context only."
     }
   ],
   "links": {
