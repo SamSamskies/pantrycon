@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-11-29T12:15:00Z",
+  "reviewedAt": "2026-11-30T11:55:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,7 +12,7 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on November 29 was $5.6571 a gallon, down from $5.6664 the day before and $6.3347 a month earlier. The FDIC closed United Fidelity Bank of Evansville, Indiana on November 27; NPR reported that First Citizens Bank took over its deposits and nearly $6 billion in assets and customers can keep using branches, so it is a bank failure handled by the normal process, not a payments disruption. A magnitude 5.0 earthquake struck offshore near Manhattan Beach, California on November 28, with smaller aftershocks; the sources reviewed reported no major damage. The National Weather Service's severe and extreme alerts early Sunday were mostly marine storm, flood, freezing spray, and high wind warnings, and the National Hurricane Center expects no tropical formation in the next 7 days. Abroad, the Gulf conflict is widening: Pakistan said it will send troops to Saudi Arabia after Houthi attacks, and the Saudi-led coalition struck Houthi targets in Yemen. Citadel Wire, an aggregator citing the BBC, reported the IEA chief said a harsh winter could push European energy prices higher. Prediction markets put a U.S.-Iran ceasefire by December 31 at about 94.5 percent, up from 89.5 percent a day earlier. Rumors on X and hacking forums that AI has broken public-key cryptography or Bitcoin wallets are unverified. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Monday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on November 30 was $5.6323 a gallon, down from $5.6571 the day before and $6.3204 a month earlier. EIA has not yet published a newer weekly petroleum report than the week ending November 20. A magnitude 7.4 earthquake struck in the Bering Sea off Alaska's western Aleutian Islands late Sunday local time; BBC News reported a brief tsunami warning that was downgraded and then cancelled, with no tsunami threat to other U.S. Pacific coasts. Near Los Angeles, more than 100 aftershocks have followed Saturday's magnitude 5.0 quake; NPR reported no injuries in Manhattan Beach and some buildings tagged by inspectors, and seismologists expect aftershocks to diminish. The National Weather Service's severe and extreme alerts early Monday were mostly marine storm, flood, freezing spray, high wind, and a few winter storm warnings, and the National Hurricane Center expects no tropical formation in the next 7 days as the Atlantic season ends. Abroad, the Houthis say they attacked Saudi gas facilities and the port of Jeddah, which Saudi Arabia has not confirmed, while the Houthis also sent a ceasefire proposal to Oman for mediation. Iran's navy claims three more tankers hit mines in the Strait of Hormuz, and Iran's foreign minister said its offer to reopen the strait in two days still stands if U.S. terms are met. A critical Erlang/OTP TLS flaw was reported through an aggregator; no household-facing disruption is linked to it. Prediction markets put a U.S.-Iran ceasefire by December 31 at about 94.5 percent, unchanged from a day earlier. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
@@ -43,16 +43,81 @@
       }
     },
     {
-      "id": "aaa-diesel-2026-11-29",
+      "id": "aaa-diesel-2026-11-30",
       "factor": "energy",
       "title": "National average retail diesel and gasoline prices",
       "status": "confirmed",
-      "summary": "AAA's national average table, checked early on November 29, 2026, lists diesel at $5.6571 a gallon, compared with $5.6664 the day before, $5.8445 a week earlier, and $6.3347 a month earlier. Regular gasoline is listed at $3.5174, down from $3.5305 the day before, $3.6448 a week earlier, and $4.2258 a month earlier.",
+      "summary": "AAA's national average table, checked early on November 30, 2026, lists diesel at $5.6323 a gallon, compared with $5.6571 the day before, $5.8182 a week earlier, and $6.3204 a month earlier. Regular gasoline is listed at $3.5065, down from $3.5174 the day before, $3.6366 a week earlier, and $4.2046 a month earlier.",
       "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
       "source": {
         "href": "https://gasprices.aaa.com/",
         "label": "AAA Fuel Prices, national averages",
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "id": "alaska-quake-2026-11-30",
+      "factor": "weather",
+      "title": "Magnitude 7.4 earthquake off Alaska's Aleutian Islands; brief tsunami warning",
+      "status": "confirmed",
+      "summary": "The U.S. Geological Survey recorded a magnitude 7.4 earthquake 295 km east-southeast of Attu Station, Alaska at 03:07 UTC on November 30, 2026, followed by aftershocks up to magnitude 6.0. BBC News reported a tsunami warning for the area that was downgraded to an advisory and then cancelled, and said the U.S. Tsunami Warning System reported no threat to other U.S. or Canadian Pacific coasts.",
+      "limits": "The nearest islands are uninhabited, and the sources reviewed reported no damage. This is a remote regional event, not a national supply disruption.",
+      "source": {
+        "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+        "label": "USGS, M7.4 off Attu Station, Alaska, Nov 30, 2026",
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "id": "houthi-jeddah-2026-11-30",
+      "factor": "geopolitical",
+      "title": "Houthis claim attacks on Saudi gas facilities and the port of Jeddah",
+      "status": "developing",
+      "summary": "BBC News reported on November 30, 2026 that Yemen's Houthis say they attacked the port of Jeddah, gas facilities in Saudi Arabia's Eastern Province, and other targets. Saudi Arabia had not confirmed the attacks and any damage was unclear; the Saudi-led coalition said it struck Houthi sites at Ras Isa and intercepted three cruise missiles.",
+      "limits": "The attack claims are unconfirmed by Saudi Arabia. Gulf energy disruption raises world prices; it is not a reported U.S. fuel or food shortage.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+        "label": "BBC News, Nov 30, 2026",
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "id": "houthi-oman-proposal-2026-11-30",
+      "factor": "geopolitical",
+      "title": "Houthis send a ceasefire proposal to Oman for mediation with Saudi Arabia",
+      "status": "developing",
+      "summary": "Al Jazeera reported on November 30, 2026 that the Houthis' Supreme Political Council chairman said a proposal was sent to Oman, mediating for Saudi Arabia, covering a full ceasefire on land, sea, and air, open airports and ports, and oil exports. Al Jazeera separately reported that Yemen's president vowed to continue military operations until the Houthis are defeated.",
+      "limits": "A proposal is not an agreement. No ceasefire is in effect.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+        "label": "Al Jazeera, Nov 30, 2026",
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "id": "iran-hormuz-offer-2026-11-30",
+      "factor": "geopolitical",
+      "title": "Iran says its offer to reopen Hormuz in two days stands; navy claims three more tankers hit mines",
+      "status": "unverified",
+      "summary": "Al Jazeera reported on November 30, 2026, citing Iranian state media, that Foreign Minister Abbas Araghchi said Iran's offer to reopen the Strait of Hormuz within two days remains on the table if the United States meets its terms, with no new developments in talks, and that Iran's navy claims three oil tankers hit mines in the strait. A separate Al Jazeera explainer cited EOS Risk Group data showing at least six ships struck more than once over two months.",
+      "limits": "The mine-strike claim comes from Iran and was not independently confirmed in this review. The strait remains effectively closed; this is not a reported U.S. supply outage.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+        "label": "Al Jazeera, Nov 30, 2026",
+        "asOf": "2026-11-30"
+      }
+    },
+    {
+      "id": "erlang-tls-cve-2026-11-30",
+      "factor": "cyber",
+      "title": "Critical Erlang/OTP TLS flaw reported",
+      "status": "developing",
+      "summary": "Citadel Wire, an aggregator citing The Hacker News, reported on November 30, 2026 a critical Erlang/OTP vulnerability, CVE-2026-124286 with a CVSS score of 9.1, that lets attackers impersonate HTTPS/TLS servers and intercept encrypted traffic.",
+      "limits": "Reported through an aggregator; this review did not check a vendor or CISA advisory. A software flaw is not a reported outage, and no household-facing disruption was linked to it.",
+      "source": {
+        "href": "https://citadelwire.com/posts/2026-11-30-070008",
+        "label": "Citadel Wire (aggregator, citing The Hacker News), Nov 30, 2026",
+        "asOf": "2026-11-30"
       }
     },
     {
@@ -71,14 +136,14 @@
     {
       "id": "la-quake-2026-11-28",
       "factor": "weather",
-      "title": "Magnitude 5.0 earthquake off the Los Angeles coast",
+      "title": "Magnitude 5.0 earthquake off the Los Angeles coast; aftershocks continue",
       "status": "confirmed",
-      "summary": "The U.S. Geological Survey recorded a magnitude 5.0 earthquake 5 km southwest of Manhattan Beach, California on November 28, 2026, followed by a magnitude 4.5 aftershock about two hours later and a magnitude 3.95 event off Hermosa Beach that night. BBC News showed a Delta Air Lines flight aborting its landing at LAX during the shaking.",
-      "limits": "The sources reviewed reported no major damage or utility disruption. This is a regional event; follow local official guidance on aftershocks.",
+      "summary": "The U.S. Geological Survey recorded a magnitude 5.0 earthquake 5 km southwest of Manhattan Beach, California on November 28, 2026, followed by a magnitude 4.5 aftershock and continuing smaller events, including a magnitude 3.55 off Hermosa Beach on November 30 (UTC). NPR reported on November 30 that more than 100 aftershocks have been recorded, at least three above magnitude 4, that Manhattan Beach reported no injuries and reopened its pier, and that inspectors red- or yellow-tagged multiple properties. BBC News reported windows shattered at LAX during the main quake.",
+      "limits": "This is a regional event without reported utility or supply disruption. Seismologists expect aftershocks to diminish over a week or two; follow local official guidance.",
       "source": {
-        "href": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-        "label": "USGS, M5.0 near Manhattan Beach, Nov 28, 2026",
-        "asOf": "2026-11-29"
+        "href": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+        "label": "NPR, Nov 30, 2026",
+        "asOf": "2026-11-30"
       }
     },
     {
@@ -285,16 +350,16 @@
       }
     },
     {
-      "id": "nws-alerts-2026-11-29",
+      "id": "nws-alerts-2026-11-30",
       "factor": "weather",
       "title": "National Weather Service severe and extreme alerts",
       "status": "confirmed",
-      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts early on November 29, 2026, listed 53 alerts. The most common were Storm Warnings (14), Flood Warnings (11), Heavy Freezing Spray Warnings (10), and High Wind Warnings (5).",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts early on November 30, 2026, listed 73 alerts. The most common were Storm Warnings (26), Flood Warnings (12), Heavy Freezing Spray Warnings (11), Flood Watches (8), and High Wind Warnings (6), plus 3 Winter Storm Warnings in Nevada and western Alaska. NPR reported on November 29 that rain and storms in the East and a West Coast storm, with a flash flood and mudslide risk in Southern California on Tuesday into Wednesday, could affect post-Thanksgiving travel.",
       "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
       "source": {
         "href": "https://api.weather.gov/alerts/active",
         "label": "National Weather Service active alerts",
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
       }
     },
     {
@@ -614,16 +679,16 @@
       }
     },
     {
-      "id": "nhc-outlook-2026-11-29",
+      "id": "nhc-outlook-2026-11-30",
       "factor": "weather",
       "title": "No Atlantic tropical formation expected in the next 7 days",
       "status": "confirmed",
-      "summary": "The National Hurricane Center's Atlantic Tropical Weather Outlook issued at 7 AM EST on November 29, 2026 says tropical cyclone formation is not expected during the next 7 days. The Atlantic hurricane season ends November 30.",
+      "summary": "The National Hurricane Center's Atlantic Tropical Weather Outlook issued at 7 AM EST on November 30, 2026 says tropical cyclone formation is not expected during the next 7 days. The Atlantic hurricane season ends November 30.",
       "limits": "An outlook is not a forecast track. It does not cover winter storms, coastal flooding, inland flooding, or wildfire, and local NWS alerts take priority.",
       "source": {
         "href": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml",
         "label": "National Hurricane Center, Atlantic Tropical Weather Outlook",
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
       }
     },
     {
@@ -2166,9 +2231,79 @@
       "usedFor": "Cryptographer doubts claims of an AI break of RSA; rumor context."
     },
     {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Nov 30, 2026",
+      "usedFor": "National average diesel and gasoline prices checked November 30."
+    },
+    {
+      "href": "https://api.weather.gov/alerts/active",
+      "label": "National Weather Service active alerts, Nov 30, 2026",
+      "usedFor": "Severe and extreme alerts checked early on November 30, 2026."
+    },
+    {
+      "href": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml",
+      "label": "National Hurricane Center, Nov 30, 2026",
+      "usedFor": "Atlantic outlook issued 7 AM EST November 30: no tropical formation expected in 7 days."
+    },
+    {
+      "href": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "label": "NPR, Nov 29, 2026",
+      "usedFor": "Post-Thanksgiving storms; Southern California flash flood risk Tuesday into Wednesday."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "label": "USGS, Nov 30, 2026",
+      "usedFor": "M7.4 earthquake off Attu Station, Alaska and aftershocks."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+      "label": "BBC News, Nov 30, 2026",
+      "usedFor": "Aleutian tsunami warning downgraded and cancelled; no threat to other Pacific coasts."
+    },
+    {
+      "href": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+      "label": "NPR, Nov 30, 2026",
+      "usedFor": "More than 100 aftershocks after the Los Angeles-area quake; no injuries in Manhattan Beach."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o",
+      "label": "BBC News, Nov 30, 2026",
+      "usedFor": "Los Angeles aftershocks; LAX windows shattered in main quake."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+      "label": "BBC News, Nov 30, 2026",
+      "usedFor": "Houthis claim attacks on Saudi gas facilities and Jeddah port; no Saudi confirmation."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+      "label": "Al Jazeera, Nov 30, 2026",
+      "usedFor": "Houthi ceasefire proposal sent to Oman."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+      "label": "Al Jazeera, Nov 30, 2026",
+      "usedFor": "Yemen's president vows to continue operations against the Houthis."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+      "label": "Al Jazeera, Nov 30, 2026",
+      "usedFor": "Iran's two-day Hormuz reopening offer; Iranian navy mine claims."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz",
+      "label": "Al Jazeera, Nov 30, 2026",
+      "usedFor": "EOS Risk Group data on repeated strikes on ships in Hormuz."
+    },
+    {
+      "href": "https://citadelwire.com/posts/2026-11-30-070008",
+      "label": "Citadel Wire (aggregator), Nov 30, 2026",
+      "usedFor": "Erlang/OTP TLS vulnerability CVE-2026-124286, citing The Hacker News."
+    },
+    {
       "href": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "label": "Polymarket, Nov 29, 2026",
-      "usedFor": "Market price on an effective U.S.-Iran ceasefire by December 31 (about 94.5 percent), checked November 29, as context only."
+      "label": "Polymarket, Nov 30, 2026",
+      "usedFor": "Market price on an effective U.S.-Iran ceasefire by December 31 (about 94.5 percent), checked November 30, as context only."
     }
   ],
   "links": {
