@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-01T11:54:00Z",
+  "reviewedAt": "2026-12-02T12:00:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Tuesday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 1 was $5.6155 a gallon, down from $5.6323 the day before and $6.3039 a month earlier, and regular gasoline was $3.4889. EIA's latest weekly petroleum report is still the one for the week ending November 20. Reuters reported Brent crude near $91 a barrel on December 1, up slightly after November losses, as Iran's Revolutionary Guards claimed two more tankers hit mines leaving the Strait of Hormuz and the Saudi-led coalition said it intercepted Houthi cruise missiles aimed at the Riyadh region. In Southern California, the National Weather Service warned of possibly catastrophic flash flooding from Los Angeles to San Diego on Tuesday, with burn-scar evacuations ordered for about 215 properties, as aftershocks from Saturday's magnitude 5.0 quake continue. The Atlantic hurricane season ended November 30 with no tropical formation expected, and a magnitude 6.8 earthquake struck in Mexico. On cyber, Canada reported a suspected AI-assisted intrusion in government networks, and Anthropic reported a theoretical weakness in post-quantum lattice encryption that it says poses no practical threat to today's systems, which also answers last week's rumors that AI had broken public-key cryptography. Abroad, President Trump said Israel should not strike Iran before a new government forms, while Netanyahu pressed for renewed strikes; Russian daytime strikes killed four in Kyiv; and Estonia closed its road border with Russia. Prediction markets put a U.S.-Iran ceasefire by December 31 at about 94.5 percent and the Israel-Iran ceasefire holding through December 31 at about 74.5 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Wednesday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 2 was $5.5961 a gallon, down from $5.6155 the day before and $6.2921 a month earlier, and regular gasoline was $3.4961. EIA's latest weekly petroleum report is still the one for the week ending November 20. Oil risk rose: Reuters reported Brent crude near $96 a barrel on December 2, up more than $5 in two sessions, after Iran's Revolutionary Guards claimed five tankers hit mines in the Strait of Hormuz. Iran's parliament speaker threatened that no Gulf country could export oil if the U.S. naval blockade continues, and President Trump said he is not looking for an agreement with Iran. The last tanker carrying Russian diesel under the U.S.-Russia arrangement turned away from the United States, so no added supply is coming from that route. In Southern California and northern Baja California, a storm caused deadly flooding and landslides, road closures, and hundreds of flight cancellations and delays; that is a serious regional disaster, not a national supply break. On cyber, Canada said about 125,000 files were stolen from its export-permit system in a suspected AI-assisted intrusion; no U.S. household service disruption was confirmed. Abroad, the U.S. Defense Department said China tested a space-based weapon, Russia said it downed more than 850 Ukrainian drones while Russian strikes cut power in eight Ukrainian regions, and Gadi Eisenkot neared forming an Israeli government without Netanyahu. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 76.5 percent and Insurrection Act invocation by December 31 at about 3.1 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-diesel-2026-12-02",
+      "factor": "energy",
+      "title": "National average retail diesel and gasoline prices",
+      "status": "confirmed",
+      "summary": "AAA's national average table, checked early on December 2, 2026, lists diesel at $5.5961 a gallon, compared with $5.6155 the day before, $5.7645 a week earlier, and $6.2921 a month earlier. Regular gasoline is listed at $3.4961, up slightly from $3.4889 the day before but down from $3.5866 a week earlier and $4.1694 a month earlier.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, national averages",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "oil-2026-12-02",
+      "factor": "energy",
+      "title": "Crude extends gains after more claimed tanker mine strikes in Hormuz",
+      "status": "confirmed",
+      "summary": "Reuters, as published by Investing.com, reported on December 2, 2026 that Brent crude futures were up $1.51 at $96.30 a barrel at 1105 GMT and WTI was up $1.29 at $87.70, after prices jumped more than $4 a barrel in the previous session. It reported that Iran's Revolutionary Guards navy said two tankers caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab, following its announcement that three tankers struck mines the day before, and that the Guards warned of serious consequences for ships using routes Tehran deems unauthorized. ING analysts said oil continues to flow from the Gulf and they were unlikely to see significantly higher prices. Industry data cited by market sources showed U.S. crude stocks fell and fuel inventories rose in the week ended November 27.",
+      "limits": "The mine-strike claims come from Iran's Revolutionary Guards; the vessels were not identified and the claims were not independently confirmed in this review. Price moves show risk, not a U.S. supply cut.",
+      "source": {
+        "href": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+        "label": "Reuters via Investing.com, Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "russian-diesel-2026-12-01",
+      "factor": "energy",
+      "title": "Last tanker in the U.S.-Russia diesel arrangement turns away from the United States",
+      "status": "confirmed",
+      "summary": "Kyiv Post, citing Reuters, reported that the Malta-flagged tanker Agioi Fanendes, carrying about 40,000 metric tons of Russian diesel loaded at Primorsk on October 22, was redirected to a destination outside the United States after about three weeks offshore, as its Greek manager Eastmed confirmed on December 1, 2026. The new destination was not disclosed. TradeWinds quoted a Kpler analyst saying no Russian diesel under the arrangement had been discharged in the U.S. and none is expected to be.",
+      "limits": "This cargo was never part of normal U.S. supply, so its diversion removes a hoped-for addition rather than cutting existing deliveries. It does not show a U.S. fuel shortage.",
+      "source": {
+        "href": "https://www.kyivpost.com/post/91797",
+        "label": "Kyiv Post (Reuters), Dec 1, 2026",
+        "asOf": "2026-12-01"
+      }
+    },
+    {
+      "id": "iran-oil-threat-2026-12-02",
+      "factor": "geopolitical",
+      "title": "Iran threatens Gulf oil exports over U.S. blockade; Trump says he is not seeking a deal",
+      "status": "developing",
+      "summary": "Al Jazeera, with Reuters, reported on December 2, 2026 that Iran's parliament speaker Mohammad Bagher Ghalibaf said on Tuesday that if Iran cannot export oil from the Persian Gulf, nobody else can either, whether the oil is targeted on a ship, at a dock, or in a pipeline, and that Iran will take action if the United States does not end its naval blockade and accept Iran's conditions, while saying Tehran's priority was dialogue and it would not be the first to launch a preemptive war. President Trump said the same day that the U.S. is not looking for an agreement with Iran and does not think it needs one. Al Jazeera reported that Iran has continued to restrict the Strait of Hormuz to most vessels, with 21 attacks on ships in November. A Polymarket market on the Israel-Iran ceasefire continuing through December 31 traded at about 76.5 percent yes on December 2.",
+      "limits": "A threat is not an ordered attack, and no new strike on Gulf export facilities was confirmed in this review. A betting market price is not a forecast by this project.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+        "label": "Al Jazeera (Reuters), Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "socal-storm-2026-12-02",
+      "factor": "weather",
+      "title": "Storm floods Southern California and northern Baja California; deaths reported",
+      "status": "confirmed",
+      "summary": "El País reported on December 2, 2026 that a powerful storm battered Southern California and the Mexican cities of Tijuana and Ensenada. A 72-year-old man in the Lake Sherwood area of Ventura County was missing after a debris flow entered his home, and the county fire department shifted to a recovery operation. More than 400 flights at Los Angeles International Airport were cancelled or delayed, numerous roads were closed by flooding or landslides, more than 600 people were in Los Angeles emergency shelters, and Camarillo Springs ordered evacuation of about 190 mobile homes. KPBS reported a man drowned in floodwaters in Rosarito, Mexico. The NWS feed early December 2 still listed Flood Warnings and Flood Watches across Southern California, southern Nevada, and Arizona.",
+      "limits": "This is a serious regional disaster, not a multi-region supply disruption. Damage totals were not yet quantified. Local NWS alerts and evacuation orders take priority over this page.",
+      "source": {
+        "href": "https://english.elpais.com/usa/2026-12-02/el-nino-pounds-california-and-northern-mexico-with-flooding-and-landslides.html",
+        "label": "El País English, Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-02",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:57 UTC on December 2, 2026, listed 37 alerts. The most common were Heavy Freezing Spray Warnings (14), Flood Warnings (10), and Flood Watches (6), plus 2 Winter Storm Watches, 1 Winter Storm Warning in southern Nevada, a High Wind Warning and Watch for the Guadalupe Mountains of West Texas and southeastern New Mexico, 1 Flash Flood Warning in Yavapai County, Arizona, and a Fire Weather Watch for Guam. Flood Warnings covered parts of central Florida, eastern North Carolina, Inyo and San Diego counties in California, Yuma County in Arizona, and Mason County in Washington.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "china-space-weapon-2026-12-02",
+      "factor": "geopolitical",
+      "title": "U.S. Defense Department says China tested a space-based weapon",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 2, 2026 that the U.S. Defense Department said China recently tested a space-based weapon system, without giving details, and said the event shows China is developing weapons capabilities that threaten U.S. national security interests. Reuters earlier reported, citing anonymous sources, that the late-October test in low-Earth orbit involved a kinetic system that can hit a satellite. China's foreign ministry said China upholds the peaceful use of outer space, and President Trump said the U.S. was looking into it.",
+      "limits": "A weapons test is not an attack on U.S. satellites, and no disruption of GPS, communications, or payments was reported. Details of the system rely on unnamed sources.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+        "label": "BBC News, Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "ukraine-drones-2026-12-02",
+      "factor": "geopolitical",
+      "title": "Russia says it downed more than 850 Ukrainian drones; Russian strikes cut power in eight Ukrainian regions",
+      "status": "confirmed",
+      "summary": "Al Jazeera, with AFP and Reuters, reported on December 2, 2026 that Russia's defense ministry said it shot down more than 850 Ukrainian drones overnight in one of Kyiv's largest attacks of the war, and that a regional governor said three people died in Bryansk. The day before, Russian missile attacks on Kyiv killed at least five people and wounded 58, according to Ukrainian authorities. Ukraine's deputy energy minister said Russian strikes overnight cut power to consumers in eight Ukrainian regions. NATO foreign ministers were meeting in Brussels.",
+      "limits": "Drone counts come from the Russian defense ministry and were not independently verified. This is an escalation in an ongoing foreign war, not a direct U.S. supply disruption.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+        "label": "Al Jazeera (AFP, Reuters), Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "israel-government-2026-12-02",
+      "factor": "geopolitical",
+      "title": "Eisenkot nears forming an Israeli government without Netanyahu",
+      "status": "developing",
+      "summary": "The Australian Financial Review reported on December 2, 2026 that centrist Gadi Eisenkot is on the brink of forming Israel's next government, shutting out Prime Minister Benjamin Netanyahu, after his party announced agreements with its final coalition partner, and that aides say the government is likely to be sworn in within days.",
+      "limits": "The government has not yet been sworn in, and a Knesset vote is still required. A change of government is not a change in U.S. supply conditions.",
+      "source": {
+        "href": "https://www.afr.com/world/middle-east/israel-s-eisenkot-poised-to-take-power-shunting-netanyahu-20261202-p61iyw",
+        "label": "Australian Financial Review, Dec 2, 2026",
+        "asOf": "2026-12-02"
+      }
+    },
+    {
+      "id": "fed-repo-2026-12-01",
+      "factor": "supply-chain",
+      "title": "Banks draw on the Fed's standing repo facility around month-end",
+      "status": "confirmed",
+      "summary": "New York Fed operation results show $34.01 billion accepted in standing repo operations on December 1, 2026 ($34.009 billion in the morning and $1 million in the afternoon), after $41.67 billion across two operations on November 30 and $23.15 billion on November 27.",
+      "limits": "The standing repo facility is a routine Federal Reserve backstop for short-term funding. Its use around month-end is not a bank failure or a payments outage, and this review found no disruption of household banking.",
+      "source": {
+        "href": "https://markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json",
+        "label": "Federal Reserve Bank of New York, repo operation results",
+        "asOf": "2026-12-01"
+      }
+    },
     {
       "id": "eia-distillate-2026-11-20",
       "factor": "energy",
@@ -40,19 +170,6 @@
         "href": "https://www.eia.gov/petroleum/supply/weekly/pdf/table1.pdf",
         "label": "EIA Weekly Petroleum Status Report, Table 1",
         "asOf": "2026-11-20"
-      }
-    },
-    {
-      "id": "aaa-diesel-2026-12-01",
-      "factor": "energy",
-      "title": "National average retail diesel and gasoline prices",
-      "status": "confirmed",
-      "summary": "AAA's national average table, checked early on December 1, 2026, lists diesel at $5.6155 a gallon, compared with $5.6323 the day before, $5.7982 a week earlier, and $6.3039 a month earlier. Regular gasoline is listed at $3.4889, down from $3.5065 the day before, $3.6149 a week earlier, and $4.1732 a month earlier.",
-      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
-      "source": {
-        "href": "https://gasprices.aaa.com/",
-        "label": "AAA Fuel Prices, national averages",
-        "asOf": "2026-12-01"
       }
     },
     {
@@ -359,7 +476,7 @@
       "factor": "grid",
       "title": "Nationwide grid emergency",
       "status": "unverified",
-      "summary": "This review did not confirm an active nationwide electricity emergency from a grid operator or a federal energy office as of December 1, 2026. The Southern California storm and earlier Thanksgiving storm outages in the East, listed separately, are regional. The level is not based on a live outage map.",
+      "summary": "This review did not confirm an active nationwide electricity emergency from a grid operator or a federal energy office as of December 2, 2026. The Southern California and Baja California storm, listed separately, is regional. The level is not based on a live outage map.",
       "limits": "A gap in this snapshot is not an all-clear. Local outages can be serious while the national planning level stays at 4."
     },
     {
@@ -386,32 +503,6 @@
         "href": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast",
         "label": "Al Jazeera, Nov 28, 2026",
         "asOf": "2026-11-28"
-      }
-    },
-    {
-      "id": "socal-storm-2026-12-01",
-      "factor": "weather",
-      "title": "Southern California braces for a life-threatening storm; burn-scar evacuations ordered",
-      "status": "confirmed",
-      "summary": "BBC News reported, in an article updated December 1, 2026, that the National Weather Service warned of possible locally catastrophic flash flooding from heavy rain and thunderstorms from Los Angeles to San Diego, with southern Nevada and much of Arizona also likely affected later on Tuesday. Mandatory evacuation orders cover roughly 215 high-risk properties in Los Angeles burn-scar areas, the mayor urged residents to work from home and avoid roads, and FEMA urged people in affected areas to avoid travel. The worst flooding threat was expected later on Tuesday. The NWS feed early December 1 included a Flash Flood Warning for Ventura County, California.",
-      "limits": "This is a serious regional hazard, not a multi-region supply disruption. Local NWS alerts and evacuation orders take priority over this page.",
-      "source": {
-        "href": "https://www.bbc.co.uk/news/articles/cvze760e47ddo",
-        "label": "BBC News, Dec 1, 2026",
-        "asOf": "2026-12-01"
-      }
-    },
-    {
-      "id": "nws-alerts-2026-12-01",
-      "factor": "weather",
-      "title": "National Weather Service severe and extreme alerts",
-      "status": "confirmed",
-      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:49 UTC on December 1, 2026, listed 46 alerts. The most common were Flood Watches (12), Flood Warnings (9), Heavy Freezing Spray Warnings (9), and Storm Warnings (6), plus 3 Winter Storm Warnings in southern Nevada and western Alaska, 2 High Wind Warnings, and 1 Flash Flood Warning in Ventura County, California. Flood Warnings covered parts of central Florida, eastern North Carolina, Ohio, Washington, and Arizona.",
-      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
-      "source": {
-        "href": "https://api.weather.gov/alerts/active",
-        "label": "National Weather Service active alerts",
-        "asOf": "2026-12-01"
       }
     },
     {
@@ -624,13 +715,13 @@
     {
       "id": "canada-ai-cyber-2026-12-01",
       "factor": "cyber",
-      "title": "Canada detects a suspected AI-assisted intrusion in government networks",
+      "title": "Canada says data was stolen in a suspected AI-assisted intrusion in government networks",
       "status": "confirmed",
-      "summary": "NPR reported on December 1, 2026 that the Canadian government said it detected unauthorized activity in its networks over several weeks that appears to involve AI-enabled tools, and that some public websites and services may go offline as a precaution while patches are installed. Canada's foreign minister said a breach of an export-permit system was found on November 25 and the system was restored on Saturday. NPR reported that Britain's prime minister said AI tools enabled an attack that forced some welfare and pensions services offline last week, and that the European Commission dealt with an AI-assisted attack first detected October 22.",
-      "limits": "These are foreign government systems. The Canadian government did not identify the attackers or link the activity to the European or British attacks, and no U.S. household service disruption is linked to them.",
+      "summary": "NPR reported on December 1, 2026 that the Canadian government said it detected unauthorized activity in its networks over several weeks that appears to involve AI-enabled tools, and that some public websites and services may go offline as a precaution while patches are installed. AP reported on December 1 that Canada's foreign minister said about 125,000 documents were affected in a breach of the foreign ministry's online export-permit system, that all of the roughly 4,600 people and organizations identified as affected were notified, and that the defense minister said several websites, including a military recruitment site, were temporarily shut down. Global Affairs Canada said the breach was found on November 25 and services were restored on November 28. NPR reported that Britain's prime minister said AI tools enabled an attack that forced some welfare and pensions services offline last week, and that the European Commission dealt with an AI-assisted attack first detected October 22.",
+      "limits": "These are foreign government systems. The Canadian government did not identify the attackers, and no U.S. household service disruption is linked to them.",
       "source": {
-        "href": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-        "label": "NPR, Dec 1, 2026",
+        "href": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+        "label": "AP News, Dec 1, 2026",
         "asOf": "2026-12-01"
       }
     },
@@ -639,7 +730,7 @@
       "factor": "cyber",
       "title": "Nationwide cyber disruption",
       "status": "unverified",
-      "summary": "This review did not confirm a nationwide cyber disruption of U.S. utilities, pipelines, grocery cold chains, or payment systems as of December 1, 2026. A Microsoft notice said some U.S. Outlook users saw mail delays of up to an hour from 21:00 UTC November 30 to 02:00 UTC December 1, since remediated. Federal officials say the earlier Microsoft, FAA, bank, and NSA outages were not cyberattacks. Suspected AI-assisted intrusions at the Canadian government, a theoretical lattice-cryptography finding, a reported Air Force Cloud One breach, a FinCEN intrusion, reported FBI and USDA intrusions, and hacked commercial vessels are listed separately. Social-media claims were not used.",
+      "summary": "This review did not confirm a nationwide cyber disruption of U.S. utilities, pipelines, grocery cold chains, or payment systems as of December 2, 2026. Federal officials say the earlier Microsoft, FAA, bank, and NSA outages were not cyberattacks. Canada's confirmed theft of export-permit files in a suspected AI-assisted intrusion, a theoretical lattice-cryptography finding, a reported Air Force Cloud One breach, a FinCEN intrusion, reported FBI and USDA intrusions, and hacked commercial vessels are listed separately. Social-media claims were not used.",
       "limits": "A later confirmation from an operator or from CISA could raise the level. Absence from this page is not a finding that nothing happened."
     },
     {
@@ -748,12 +839,12 @@
       "factor": "civil",
       "title": "Nationwide civil disruption",
       "status": "unverified",
-      "summary": "This review did not confirm a nationwide civil disruption that is stopping household resupply, and found no report that the Insurrection Act had been invoked as of December 1, 2026. A Polymarket prediction market on whether the act is invoked by December 31, 2026 was trading at about 3.65 percent yes on December 1, compared with about 3.4 percent on November 27.",
+      "summary": "This review did not confirm a nationwide civil disruption that is stopping household resupply, and found no report that the Insurrection Act had been invoked as of December 2, 2026. A Polymarket prediction market on whether the act is invoked by December 31, 2026 was trading at about 3.1 percent yes on December 2, compared with about 3.65 percent on December 1.",
       "limits": "A betting market price is not a forecast by this project or an official assessment. Civil conditions can change quickly in one place. Local official instructions come first.",
       "source": {
         "href": "https://polymarket.com/event/insurrection-act-invoked-by",
         "label": "Polymarket, Insurrection Act invoked by December 31",
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-02"
       }
     },
     {
@@ -1518,6 +1609,66 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
+      "label": "Reuters via Investing.com, Dec 2, 2026",
+      "usedFor": "Brent and WTI prices and Hormuz mine claims on December 2, 2026."
+    },
+    {
+      "href": "https://www.kyivpost.com/post/91797",
+      "label": "Kyiv Post (Reuters), Dec 1, 2026",
+      "usedFor": "Diversion of the last tanker carrying Russian diesel toward the United States."
+    },
+    {
+      "href": "https://www.tradewindsnews.com/tankers/what-russian-diesel-no-deliveries-expected-after-last-us-bound-mr-tanker-changes-course/2-1-2082436",
+      "label": "TradeWinds, Dec 1, 2026",
+      "usedFor": "Kpler analyst comment that no Russian diesel was discharged in the U.S."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "label": "Al Jazeera (Reuters), Dec 2, 2026",
+      "usedFor": "Iran's threat to Gulf oil exports and Trump's comments on an Iran deal."
+    },
+    {
+      "href": "https://english.elpais.com/usa/2026-12-02/el-nino-pounds-california-and-northern-mexico-with-flooding-and-landslides.html",
+      "label": "El País English, Dec 2, 2026",
+      "usedFor": "Southern California and Baja California storm impacts."
+    },
+    {
+      "href": "https://www.kpbs.org/news/environment/2026/12/01/damaging-rain-topples-roofs-and-floods-streets-in-tijuana",
+      "label": "KPBS, Dec 1, 2026",
+      "usedFor": "Flood death in Rosarito and Tijuana storm damage."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+      "label": "BBC News, Dec 2, 2026",
+      "usedFor": "U.S. Defense Department statement on China's space-based weapon test."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+      "label": "Al Jazeera (AFP, Reuters), Dec 2, 2026",
+      "usedFor": "Ukrainian drone attack on Russia and Russian strikes on Ukraine's grid."
+    },
+    {
+      "href": "https://www.afr.com/world/middle-east/israel-s-eisenkot-poised-to-take-power-shunting-netanyahu-20261202-p61iyw",
+      "label": "Australian Financial Review, Dec 2, 2026",
+      "usedFor": "Eisenkot coalition progress."
+    },
+    {
+      "href": "https://markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json",
+      "label": "Federal Reserve Bank of New York, repo operation results",
+      "usedFor": "Standing repo operation amounts, November 27 to December 1, 2026."
+    },
+    {
+      "href": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+      "label": "AP News, Dec 1, 2026",
+      "usedFor": "Canada's confirmed data theft from its export-permit system."
+    },
+    {
+      "href": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+      "label": "Global Affairs Canada, Nov 30, 2026",
+      "usedFor": "Dates of the NEXCOL breach and restoration."
+    },
     {
       "href": "https://www.eia.gov/petroleum/supply/weekly/pdf/table6.pdf",
       "label": "EIA WPSR Table 6, distillate stocks",
