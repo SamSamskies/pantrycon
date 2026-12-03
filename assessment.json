@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-02T12:00:00Z",
+  "reviewedAt": "2026-12-03T11:51:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,21 +12,112 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Wednesday morning. No multi-region breakdown of power, fuel, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 2 was $5.5961 a gallon, down from $5.6155 the day before and $6.2921 a month earlier, and regular gasoline was $3.4961. EIA's latest weekly petroleum report is still the one for the week ending November 20. Oil risk rose: Reuters reported Brent crude near $96 a barrel on December 2, up more than $5 in two sessions, after Iran's Revolutionary Guards claimed five tankers hit mines in the Strait of Hormuz. Iran's parliament speaker threatened that no Gulf country could export oil if the U.S. naval blockade continues, and President Trump said he is not looking for an agreement with Iran. The last tanker carrying Russian diesel under the U.S.-Russia arrangement turned away from the United States, so no added supply is coming from that route. In Southern California and northern Baja California, a storm caused deadly flooding and landslides, road closures, and hundreds of flight cancellations and delays; that is a serious regional disaster, not a national supply break. On cyber, Canada said about 125,000 files were stolen from its export-permit system in a suspected AI-assisted intrusion; no U.S. household service disruption was confirmed. Abroad, the U.S. Defense Department said China tested a space-based weapon, Russia said it downed more than 850 Ukrainian drones while Russian strikes cut power in eight Ukrainian regions, and Gadi Eisenkot neared forming an Israeli government without Netanyahu. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 76.5 percent and Insurrection Act invocation by December 31 at about 3.1 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 3 was $5.5693 a gallon, down from $5.5961 the day before and $6.2875 a month earlier, and regular gasoline was $3.5028. This review did not recheck crude prices today; on December 2 Reuters had Brent near $96 after claimed tanker mine strikes in the Strait of Hormuz. Cyber risk rose in tone but not in confirmed impact: the NSA warned that undisclosed discoveries by AI companies could threaten older encryption, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged a fast move to post-quantum cryptography, while the NSA, ONCD and CISA said they see no immediate and widespread threat. Separately, an aggregator reported that an Iran-linked group tracked by Palo Alto Networks Unit 42 has escalated attacks on U.S. and UK water and energy systems; no U.S. service outage was confirmed. Weather: the National Weather Service listed 48 severe or extreme alerts, mostly marine freezing spray, flood warnings in Florida, North Carolina, Arizona and California, and winter storm warnings and watches in the Rockies and Great Basin; these are regional. Abroad, Russian strikes caused deadly chaos in Kyiv and damaged Germany's embassy, Iran called the U.S. naval blockade worse than war, debris from an intercepted Houthi missile injured four in Riyadh, and six Israeli lawmakers moved toward Gadi Eisenkot's coalition bid. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 78.5 percent and Insurrection Act invocation by December 31 at about 4.85 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
     {
-      "id": "aaa-diesel-2026-12-02",
+      "id": "aaa-diesel-2026-12-03",
       "factor": "energy",
       "title": "National average retail diesel and gasoline prices",
       "status": "confirmed",
-      "summary": "AAA's national average table, checked early on December 2, 2026, lists diesel at $5.5961 a gallon, compared with $5.6155 the day before, $5.7645 a week earlier, and $6.2921 a month earlier. Regular gasoline is listed at $3.4961, up slightly from $3.4889 the day before but down from $3.5866 a week earlier and $4.1694 a month earlier.",
+      "summary": "AAA's national average table, checked early on December 3, 2026, lists diesel at $5.5693 a gallon, compared with $5.5961 the day before, $5.7246 a week earlier, and $6.2875 a month earlier. Regular gasoline is listed at $3.5028, up slightly from $3.4961 the day before but down from $3.5554 a week earlier and $4.1493 a month earlier.",
       "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
       "source": {
         "href": "https://gasprices.aaa.com/",
         "label": "AAA Fuel Prices, national averages",
-        "asOf": "2026-12-02"
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-03",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:49 UTC on December 3, 2026, listed 48 alerts. The most common were Heavy Freezing Spray Warnings (17), Flood Warnings (13), Winter Storm Watches (9), and Winter Storm Warnings (5), plus 2 High Wind Warnings. Winter Storm Warnings covered parts of Colorado's Front Range above 6000 feet, northeastern Nevada, and Skagway, Alaska; Winter Storm Watches covered mountain and valley areas of Idaho, Montana, Wyoming, and Utah. Flood Warnings covered parts of central Florida, eastern North Carolina, Arizona, and Inyo and San Bernardino counties in California.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "nsa-pqc-2026-12-03",
+      "factor": "cyber",
+      "title": "NSA warns of AI-related threat to older encryption; eight tech firms urge fast post-quantum migration",
+      "status": "confirmed",
+      "summary": "BBC News and Al Jazeera reported on December 3, 2026 that Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing a National Security Agency advisory. The NSA said recent but undisclosed discoveries by AI companies could pose a significant threat to encryption protecting sensitive information and urged organisations to prioritise moving to post-quantum cryptography. A joint statement by the NSA, the Office of the National Cyber Director and CISA said officials did not assess an immediate and widespread threat to encryption.",
+      "limits": "The underlying discoveries have not been published. No U.S. payment, banking, or utility disruption was reported, and officials said the threat is not immediate.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+        "label": "BBC News",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "iran-hackers-utilities-2026-12-03",
+      "factor": "cyber",
+      "title": "Iran-linked hackers reported escalating attacks on U.S. and UK water and energy systems",
+      "status": "developing",
+      "summary": "Citadel Wire, an aggregator, reported on December 3, 2026 that a pro-Iranian state-backed threat cluster tracked by Palo Alto Networks Unit 42 as TGR-STA-1128, also known as Cyber Av3ngers, has escalated a sustained campaign targeting water and energy systems in the United States and the United Kingdom.",
+      "limits": "This review did not read the original Unit 42 report. No U.S. water or power service outage from this campaign was confirmed.",
+      "source": {
+        "href": "https://citadelwire.com/posts/2026-12-03-070006",
+        "label": "Citadel Wire (aggregator, citing Palo Alto Networks Unit 42)",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "kyiv-strikes-2026-12-03",
+      "factor": "geopolitical",
+      "title": "Russian strikes hit central Kyiv; Germany to summon Russia's ambassador",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 3, 2026 that Russia struck a shopping centre as a wave of deadly attacks caused chaos in Kyiv, and the New York Times reported Russian strikes, including near the opera house, killed civilians. Citadel Wire, an aggregator, reported that German Foreign Minister Johann Wadephul said Berlin will summon Russia's ambassador after a Russian drone damaged Germany's embassy in Kyiv.",
+      "limits": "This is a war abroad. It does not by itself change U.S. household supplies.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+        "label": "BBC News",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "iran-blockade-2026-12-03",
+      "factor": "geopolitical",
+      "title": "Iran says the U.S. naval blockade is worse than military conflict",
+      "status": "developing",
+      "summary": "Al Jazeera reported on December 3, 2026 that Iran said the U.S. naval blockade of its ports is worse than military conflict. Al Jazeera also published an analysis of whether Iran can use the regional ECO group to break the U.S. economic blockade.",
+      "limits": "Statements, not new attacks. This review did not recheck oil prices on December 3.",
+      "source": {
+        "href": "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "houthi-riyadh-2026-12-03",
+      "factor": "geopolitical",
+      "title": "Debris from an intercepted Houthi missile injures four in Riyadh",
+      "status": "developing",
+      "summary": "Citadel Wire, an aggregator citing Al Jazeera, reported on December 3, 2026 that falling debris struck a tower in Riyadh after Saudi air defenses intercepted a Houthi missile, injuring two Saudis and two Egyptians, according to Saudi authorities.",
+      "limits": "Reported through an aggregator. No damage to Saudi energy facilities was reported in this item.",
+      "source": {
+        "href": "https://citadelwire.com/posts/2026-12-03-060005",
+        "label": "Citadel Wire (aggregator, citing Al Jazeera)",
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "id": "israel-defections-2026-12-03",
+      "factor": "geopolitical",
+      "title": "Six Israeli lawmakers defect from Bennett's party and open talks with Eisenkot",
+      "status": "developing",
+      "summary": "Al Jazeera reported on December 3, 2026 that six members of Israel's parliament defected from Naftali Bennett's party and entered talks with Gadi Eisenkot.",
+      "limits": "Coalition talks are ongoing; no new government has been sworn in.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-03"
       }
     },
     {
@@ -78,19 +169,6 @@
       "source": {
         "href": "https://english.elpais.com/usa/2026-12-02/el-nino-pounds-california-and-northern-mexico-with-flooding-and-landslides.html",
         "label": "El País English, Dec 2, 2026",
-        "asOf": "2026-12-02"
-      }
-    },
-    {
-      "id": "nws-alerts-2026-12-02",
-      "factor": "weather",
-      "title": "National Weather Service severe and extreme alerts",
-      "status": "confirmed",
-      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:57 UTC on December 2, 2026, listed 37 alerts. The most common were Heavy Freezing Spray Warnings (14), Flood Warnings (10), and Flood Watches (6), plus 2 Winter Storm Watches, 1 Winter Storm Warning in southern Nevada, a High Wind Warning and Watch for the Guadalupe Mountains of West Texas and southeastern New Mexico, 1 Flash Flood Warning in Yavapai County, Arizona, and a Fire Weather Watch for Guam. Flood Warnings covered parts of central Florida, eastern North Carolina, Inyo and San Diego counties in California, Yuma County in Arizona, and Mason County in Washington.",
-      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
-      "source": {
-        "href": "https://api.weather.gov/alerts/active",
-        "label": "National Weather Service active alerts",
         "asOf": "2026-12-02"
       }
     },
@@ -1609,6 +1687,51 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+      "label": "BBC News, Dec 3, 2026",
+      "usedFor": "NSA encryption advisory and joint tech-company statement."
+    },
+    {
+      "href": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "label": "Al Jazeera, Dec 3, 2026",
+      "usedFor": "NSA, ONCD and CISA statement that there is no immediate and widespread threat."
+    },
+    {
+      "href": "https://citadelwire.com/posts/2026-12-03-070006",
+      "label": "Citadel Wire (aggregator), Dec 3, 2026",
+      "usedFor": "Report of Iran-linked attacks on U.S. and UK water and energy systems."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+      "label": "BBC News, Dec 3, 2026",
+      "usedFor": "Russian strikes in Kyiv."
+    },
+    {
+      "href": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+      "label": "New York Times, Dec 2, 2026",
+      "usedFor": "Civilian deaths from Russian strikes in Kyiv."
+    },
+    {
+      "href": "https://citadelwire.com/posts/2026-12-03-090006",
+      "label": "Citadel Wire (aggregator), Dec 3, 2026",
+      "usedFor": "Germany summoning Russia's ambassador over embassy damage."
+    },
+    {
+      "href": "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict",
+      "label": "Al Jazeera, Dec 3, 2026",
+      "usedFor": "Iran's statement on the U.S. naval blockade."
+    },
+    {
+      "href": "https://citadelwire.com/posts/2026-12-03-060005",
+      "label": "Citadel Wire (aggregator), Dec 3, 2026",
+      "usedFor": "Houthi missile debris in Riyadh."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot",
+      "label": "Al Jazeera, Dec 3, 2026",
+      "usedFor": "Israeli lawmakers' defection and coalition talks."
+    },
     {
       "href": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
       "label": "Reuters via Investing.com, Dec 2, 2026",
