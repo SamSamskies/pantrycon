@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-03T11:51:00Z",
+  "reviewedAt": "2026-12-04T12:05:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,101 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 3 was $5.5693 a gallon, down from $5.5961 the day before and $6.2875 a month earlier, and regular gasoline was $3.5028. This review did not recheck crude prices today; on December 2 Reuters had Brent near $96 after claimed tanker mine strikes in the Strait of Hormuz. Cyber risk rose in tone but not in confirmed impact: the NSA warned that undisclosed discoveries by AI companies could threaten older encryption, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged a fast move to post-quantum cryptography, while the NSA, ONCD and CISA said they see no immediate and widespread threat. Separately, an aggregator reported that an Iran-linked group tracked by Palo Alto Networks Unit 42 has escalated attacks on U.S. and UK water and energy systems; no U.S. service outage was confirmed. Weather: the National Weather Service listed 48 severe or extreme alerts, mostly marine freezing spray, flood warnings in Florida, North Carolina, Arizona and California, and winter storm warnings and watches in the Rockies and Great Basin; these are regional. Abroad, Russian strikes caused deadly chaos in Kyiv and damaged Germany's embassy, Iran called the U.S. naval blockade worse than war, debris from an intercepted Houthi missile injured four in Riyadh, and six Israeli lawmakers moved toward Gadi Eisenkot's coalition bid. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 78.5 percent and Insurrection Act invocation by December 31 at about 4.85 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Friday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average diesel price on December 4 was $5.5425 a gallon, down from $5.5693 the day before and $6.2748 a month earlier, and regular gasoline was $3.4956. This review did not recheck crude prices today. Cyber risk remains elevated in tone but not in confirmed impact: NPR reported that Britain's cyber agency says the AI-found weaknesses affect RSA and elliptic-curve cryptography, and Censys found nearly 80 percent of internet-facing services do not yet fully support post-quantum standards; officials still say there is no immediate and widespread threat, and no U.S. service disruption was reported. Weather: the National Weather Service listed 71 severe or extreme alerts, led by winter storm warnings in the northern Rockies and Great Basin and flood and flash flood warnings from the Gulf Coast to Florida, North Carolina, Arizona and California; these are regional. Abroad, NPR reported Iranian attacks on Hormuz tankers have surged to four to six a week, Houthi attacks on Saudi Arabia continue, and Black Sea shipping disruption is keeping grain off world markets. A fire at Russia's Sarov nuclear research centre killed five, with radiation reported normal. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 79.5 percent and Insurrection Act invocation by December 31 at about 2.7 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-diesel-2026-12-04",
+      "factor": "energy",
+      "title": "National average retail diesel and gasoline prices",
+      "status": "confirmed",
+      "summary": "AAA's national average table, checked early on December 4, 2026, lists diesel at $5.5425 a gallon, compared with $5.5693 the day before, $5.7048 a week earlier, and $6.2748 a month earlier. Regular gasoline is listed at $3.4956, down from $3.5028 the day before, $3.5476 a week earlier, and $4.1239 a month earlier.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, national averages",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-04",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:51 UTC on December 4, 2026, listed 71 alerts. The most common were Winter Storm Warnings (17), Flood Warnings (16), Heavy Freezing Spray Warnings (11), Storm Warnings (8), Winter Storm Watches (7), Freeze Watches (5), and Flash Flood Warnings (4), plus one Tornado Warning and one High Wind Warning. Winter Storm Warnings covered mountain and basin areas of Wyoming, Idaho, Montana, and northeastern Nevada, and Skagway, Alaska; Winter Storm Watches covered parts of Wyoming, Colorado, and Alaska. Flash Flood Warnings covered parts of southeastern Mississippi and southwestern Alabama, and a short-lived Tornado Warning covered Baldwin County, Alabama. Flood Warnings covered parts of Florida, North Carolina, Arizona, California, Mississippi, and East Texas.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "pqc-followup-2026-12-04",
+      "factor": "cyber",
+      "title": "Encryption warning: UK agency names affected algorithms; most services not yet ready",
+      "status": "confirmed",
+      "summary": "NPR's Up First briefing on December 4, 2026 reported that Britain's national cyber agency said the AI-identified vulnerabilities affect widely used encryption tools, including RSA and elliptic-curve cryptography, with details kept confidential, and that cybersecurity firm Censys found nearly 80 percent of internet-facing services still run on systems that don't fully support the new cryptographic standards.",
+      "limits": "The underlying research is still unpublished. No U.S. payment, banking, or utility disruption was reported.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "label": "NPR Up First",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "gulf-escalation-2026-12-04",
+      "factor": "geopolitical",
+      "title": "Gulf escalation concerns after Saudi deaths and surging Hormuz tanker attacks",
+      "status": "developing",
+      "summary": "NPR reported on December 4, 2026 that the deaths of a Syrian navy commander and three officers, which the Syrian and Saudi governments said happened in an accident during a joint training exercise at a Saudi naval base, heightened concerns about U.S.-Iran escalation; that Iranian-backed Houthis carried out an attack on Saudi Arabia that killed several Saudi officers; and that maritime security monitors are reporting four to six Iranian attacks on tankers crossing the Strait of Hormuz per week.",
+      "limits": "The Houthis claim the Syrian deaths came from their attack; the Saudi and Syrian governments call it an accident. No interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "label": "NPR Up First",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "black-sea-grain-2026-12-04",
+      "factor": "supply-chain",
+      "title": "Black Sea shipping attacks keep grain from reaching world markets",
+      "status": "confirmed",
+      "summary": "The New York Times reported on December 4, 2026 that although Russia and Ukraine had good harvests this year, food the world needs can't get out because commercial ships are staying away from the Black Sea.",
+      "limits": "This is a global supply story; no U.S. grocery shortage was reported. This review read the article summary, not the full text.",
+      "source": {
+        "href": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+        "label": "The New York Times",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "sarov-fire-2026-12-04",
+      "factor": "geopolitical",
+      "title": "Deadly incident at Russian nuclear research centre in Sarov",
+      "status": "confirmed",
+      "summary": "Al Jazeera reported on December 4, 2026 that five staff were killed in an incident at the Russian nuclear research centre in Sarov, and that emergency services said radiation levels were within the normal range.",
+      "limits": "No wider radiation risk was reported. The cause was not established in this review.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-04"
+      }
+    },
+    {
+      "id": "israel-iran-strike-2026-12-04",
+      "factor": "geopolitical",
+      "title": "Israeli coalition talks seen as a brake on renewed war with Iran",
+      "status": "developing",
+      "summary": "NPR reported on December 4, 2026, citing a person familiar with the matter, that Prime Minister Benjamin Netanyahu recently wanted to launch a military attack on Iran with U.S. approval, that President Trump told Gadi Eisenkot the U.S. would support a strike only if he agreed, and that Eisenkot, who is seeking to form a government this weekend, opposes returning to war with Iran.",
+      "limits": "Single anonymous source. No strike has been ordered.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+        "label": "NPR Up First",
+        "asOf": "2026-12-04"
+      }
+    },
     {
       "id": "aaa-diesel-2026-12-03",
       "factor": "energy",
@@ -1687,6 +1778,31 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "label": "NPR Up First, Dec 4, 2026",
+      "usedFor": "Britain's cyber agency on AI-found weaknesses in RSA and elliptic-curve cryptography, and Censys finding that most internet-facing services are not yet on post-quantum standards."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "label": "NPR Up First, Dec 4, 2026",
+      "usedFor": "Gulf escalation after reported Saudi deaths, a Houthi attack on Saudi Arabia, and Iranian attacks on Hormuz tankers."
+    },
+    {
+      "href": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "label": "The New York Times, Dec 4, 2026",
+      "usedFor": "Black Sea shipping attacks keeping grain from world markets."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+      "label": "Al Jazeera, Dec 4, 2026",
+      "usedFor": "Five staff killed at the Russian nuclear research centre in Sarov; radiation reported within the normal range."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "label": "NPR Up First, Dec 4, 2026",
+      "usedFor": "Israeli coalition talks described as a brake on a renewed strike on Iran."
+    },
     {
       "href": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
       "label": "BBC News, Dec 3, 2026",
