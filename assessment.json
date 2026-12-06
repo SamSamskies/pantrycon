@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-05T11:54:00Z",
+  "reviewedAt": "2026-12-06T11:59:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,127 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Saturday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable and keeps easing: AAA's national average diesel price on December 5 was $5.5139 a gallon, down from $5.5425 the day before and $6.2564 a month earlier, and regular gasoline was $3.4795. Brent settled at $91.63 and WTI at $83.15 on December 4 after a weak jobs report and higher U.S. inventories, and Gulf loadings were above 80 percent of prewar levels in November. The main new risk is in the Strait of Hormuz: a U.S. F-16 went down there on Friday and its pilot was rescued; a U.S. official told CBS it was believed hit by a surface-to-air missile, Iran gave conflicting accounts, and the cause is under investigation. Centcom also struck a second Iranian mine-laying sea drone this week. This is developing; a U.S. response could raise energy risk, but no supply interruption to the United States was reported. Financial stress rose in markets, not in household services: bitcoin fell below $42,000 in a futures-driven sell-off tied to post-quantum encryption fears, and November payrolls unexpectedly fell by 6,000. No U.S. bank, card, or payment disruption was reported, and officials still describe no immediate and widespread encryption threat. Weather: the National Weather Service listed 68 severe or extreme alerts, led by winter storm warnings across Wyoming, Nevada, Idaho, Montana and Colorado and flood warnings in Arizona, Florida and Mississippi; these are regional. Abroad, China flew a 19-aircraft joint combat readiness patrol near Taiwan and Russian strikes killed at least four in Ukraine. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 77.5 percent and Insurrection Act invocation by December 31 at about 2.4 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable and keeps easing: AAA's national average diesel price on December 6 was $5.4939 a gallon, down from $5.5139 the day before and $6.2305 a month earlier, and regular gasoline was flat at $3.4796. Crude markets were closed for the weekend; the latest settlements remain Friday's Brent at $91.63 and WTI at $83.15. The Strait of Hormuz remains the main energy risk and is still developing: U.S. officials are investigating whether friendly fire downed the F-16 lost there on Friday, and Iran says it seized the U.S. drone boat that rescued the pilot, a claim not independently confirmed. No U.S. retaliation and no interruption of U.S. fuel supply were reported. Cyber and financial stress stayed in markets, not household services: OpenAI and Anthropic said they are moving their own systems to stronger encryption by the first half of 2027 and that the weaknesses they found aren't an immediate threat to the public, while bitcoin touched about $40,900 on Saturday, its lowest since January 2024, before recovering to near $45,000. No U.S. bank, card, payment, or utility disruption was reported. Weather is the most active U.S. hazard today but remains regional: the National Weather Service listed 72 severe or extreme alerts, including tornado watches and warnings in Arkansas, Louisiana and Mississippi and winter storm warnings in Colorado, Wyoming, New Mexico and Kansas, and the Storm Prediction Center has an enhanced risk of damaging wind, a few tornadoes and hail from the Southeast into the Ohio and Tennessee valleys. Local outages are possible; no multi-state blackout was reported. Abroad, pro-Hezbollah protests in Beirut have injured more than 80 security personnel, Israel said it killed the head of Hamas's military wing, Israel's coalition deadline arrives tonight, and Greece took its tax portal offline after a cyber-attack. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 78.5 percent and Insurrection Act invocation by December 31 at about 2.7 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-06",
+      "factor": "energy",
+      "title": "National average retail diesel and gasoline prices",
+      "status": "confirmed",
+      "summary": "AAA's national average table, checked early on December 6, 2026, lists diesel at $5.4939 a gallon, compared with $5.5139 the day before, $5.6571 a week earlier, and $6.2305 a month earlier. Regular gasoline is listed at $3.4796, essentially flat from $3.4795 the day before and down from $3.5174 a week earlier and $4.0688 a month earlier.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary. Crude markets were closed for the weekend, so the latest settlements are still those of Friday, December 4.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?state=US",
+        "label": "AAA Fuel Prices, national averages",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-06",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:56 UTC on December 6, 2026, listed 72 alerts. The most common were Flood Warnings (12), Flood Watches (11), Winter Storm Warnings (10), Heavy Freezing Spray Warnings (8), Freeze Warnings (6), High Wind Warnings (6), and Severe Thunderstorm Warnings (5), plus 4 Tornado Watches, 2 Tornado Warnings, 2 Flash Flood Warnings, one Snow Squall Warning, and one Blizzard Warning for St. Lawrence Island, Alaska. Tornado Watches and Warnings were issued by offices covering parts of Arkansas, Louisiana, and Mississippi. Winter Storm Warnings came from offices covering Colorado, Wyoming, New Mexico, and northwestern Kansas. High Wind Warnings covered parts of New Mexico, the Texas Panhandle, western New York, northern Ohio, and eastern Tennessee, and Flash Flood Warnings covered parts of western Kentucky, southeastern Missouri, and southern Illinois.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "spc-outlook-2026-12-06",
+      "factor": "weather",
+      "title": "Severe storm and tornado risk shifts to the Southeast and Ohio and Tennessee valleys",
+      "status": "confirmed",
+      "summary": "The NWS Storm Prediction Center's Day 1 outlook, issued at 11:05 p.m. CST on December 5, 2026 for December 6, shows an enhanced risk of severe thunderstorms across part of the Southeast into the Ohio and Tennessee valleys, with damaging wind, a few tornadoes, and hail possible and a line of storms expected to reach the Appalachians by late afternoon. The Weather Channel reported on the morning of December 6 that more than 65 million people are in the severe threat area, that storms on December 5 produced at least 10 tornado reports in Texas, Oklahoma, and Arkansas, and that power outages may be numerous.",
+      "limits": "This is a forecast for one storm system and its damage is not yet known. A third-party outage tracker, MassOutage, counted about 46,800 U.S. customers without power at 11:45 UTC, which it described as a typical day; no multi-state blackout was reported.",
+      "source": {
+        "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+        "label": "NWS Storm Prediction Center, Day 1 Convective Outlook",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "pqc-migration-2026-12-06",
+      "factor": "cyber",
+      "title": "OpenAI and Anthropic speed up their own move to stronger encryption",
+      "status": "confirmed",
+      "summary": "Al Jazeera, citing AP and Reuters, reported that in a joint statement on Saturday, December 5, 2026, Anthropic and OpenAI said they are bringing forward the migration of their own systems to stronger cryptography from several years out to the first half of 2027, with critical systems finishing earlier. The companies said they had found weaknesses in cryptography while testing AI models and reported them to the U.S. government, and that the vulnerabilities aren't an immediate threat to the public. They said they are restricting access to their cryptographic research and withholding details of the methods.",
+      "limits": "The underlying weaknesses have not been published. No U.S. bank, card network, payment system, or utility disruption was reported.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+        "label": "Al Jazeera (AP, Reuters)",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "bitcoin-low-2026-12-05",
+      "factor": "financial",
+      "title": "Bitcoin hits its lowest level since January 2024, then partly recovers",
+      "status": "confirmed",
+      "summary": "CNBC reported that bitcoin fell as low as $40,906.74 early on Saturday, December 5, 2026, according to Coin Metrics, a level not seen since January 2024 and about half its price on November 4, as encryption fears tied to AI advances continued. Standard Chartered halved its 2027 bitcoin forecast to $100,000. Coinbase's public price feed showed bitcoin near $45,000 at about 11:58 UTC on December 6.",
+      "limits": "This is a crypto-market price move. It does not by itself affect food, water, fuel, power, or ordinary bank and card payments.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "label": "CNBC",
+        "asOf": "2026-12-05"
+      }
+    },
+    {
+      "id": "hormuz-f16-followup-2026-12-06",
+      "factor": "geopolitical",
+      "title": "F-16 loss near Hormuz: friendly fire under investigation; Iran claims it seized the rescue drone boat",
+      "status": "developing",
+      "summary": "The New York Times reported on December 5, 2026 that U.S. officials are investigating several possible causes of the F-16 loss in the Strait of Hormuz on December 4, and that a leading theory is that another U.S. aircraft was involved. Al Jazeera reported on December 6 that Iran's military released a video it says shows the U.S.-made Saronic Corsair drone boat that rescued the pilot, and that Iran says it seized the boat. The U.S. says the pilot is in stable condition.",
+      "limits": "The cause of the crash is not established, and Iran's seizure claim was not independently confirmed in the sources reviewed. No U.S. retaliation and no interruption of U.S. fuel supply were reported.",
+      "source": {
+        "href": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "lebanon-protests-2026-12-06",
+      "factor": "geopolitical",
+      "title": "Pro-Hezbollah protests in Beirut injure more than 80 security personnel",
+      "status": "confirmed",
+      "summary": "Al Jazeera reported on December 6, 2026 that Lebanese Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been injured since pro-Hezbollah protests erupted last week, that protesters have blocked roads across Beirut including the airport route, and that President Joseph Aoun urged an end to actions that could escalate tensions. Hezbollah leader Naim Qassem called the protests the beginning of popular anger.",
+      "limits": "This is unrest abroad. It does not by itself change U.S. household supplies.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "gaza-sabih-2026-12-06",
+      "factor": "geopolitical",
+      "title": "Israel says it killed the head of Hamas's military wing; Israeli coalition deadline arrives",
+      "status": "developing",
+      "summary": "BBC News reported on December 6, 2026 that the Israel Defense Forces said an overnight strike in Gaza City killed Nafez Sabih, the leader of Hamas's military wing; Hamas had not confirmed his death. The New York Times reported the same day that Gadi Eisenkot has until midnight to announce a new Israeli government.",
+      "limits": "Hamas's response and the outcome of Israeli coalition talks were not known at review time. Neither is a U.S. supply disruption.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+        "label": "BBC News",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "greece-cyber-2026-12-05",
+      "factor": "cyber",
+      "title": "Greece takes its tax portal offline after a cyber-attack",
+      "status": "confirmed",
+      "summary": "BBC News reported that Greece took its tax portal offline for nearly three hours on Saturday, December 5, 2026, a day after its digital secretariat said government systems had been targeted, and that the attack follows recent cyber-attacks on Greek ministries and on government systems in Canada and the United Kingdom.",
+      "limits": "This is a foreign government incident. No U.S. utility, payment, or fuel system disruption was reported.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+        "label": "BBC News",
+        "asOf": "2026-12-05"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-05",
       "factor": "energy",
@@ -1869,6 +1986,61 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
+      "label": "Al Jazeera (AP, Reuters)",
+      "usedFor": "OpenAI and Anthropic joint statement on accelerating cryptography migration, December 5, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "label": "CNBC",
+      "usedFor": "Bitcoin low on December 5, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot",
+      "label": "Al Jazeera",
+      "usedFor": "Iran's claim that it seized the U.S. drone boat used in the F-16 pilot rescue, December 6, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+      "label": "Al Jazeera",
+      "usedFor": "Pro-Hezbollah protests and injuries to Lebanese security forces, December 6, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+      "label": "BBC News",
+      "usedFor": "Israeli strike that killed the head of Hamas's military wing, December 6, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+      "label": "BBC News",
+      "usedFor": "Cyber-attack on Greece's tax portal, December 5, 2026."
+    },
+    {
+      "href": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
+      "label": "New York Times",
+      "usedFor": "U.S. investigation of possible friendly fire in the F-16 loss, December 5, 2026."
+    },
+    {
+      "href": "https://weather.com/2026/12/06/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+      "label": "The Weather Channel",
+      "usedFor": "Population in the severe threat area and December 5 tornado reports."
+    },
+    {
+      "href": "https://massoutage.com/",
+      "label": "MassOutage (third-party outage tracker)",
+      "usedFor": "National count of customers without power at 11:45 UTC on December 6, 2026."
+    },
+    {
+      "href": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
+      "label": "Coinbase public price feed",
+      "usedFor": "Bitcoin spot price near 11:58 UTC on December 6, 2026."
+    },
+    {
+      "href": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "label": "New York Times",
+      "usedFor": "Eisenkot's midnight deadline to form an Israeli government, December 6, 2026."
+    },
     {
       "href": "https://gasprices.aaa.com/?state=US",
       "label": "AAA Fuel Prices, national averages",
