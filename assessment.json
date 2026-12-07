@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-06T11:59:00Z",
+  "reviewedAt": "2026-12-07T12:00:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable and keeps easing: AAA's national average diesel price on December 6 was $5.4939 a gallon, down from $5.5139 the day before and $6.2305 a month earlier, and regular gasoline was flat at $3.4796. Crude markets were closed for the weekend; the latest settlements remain Friday's Brent at $91.63 and WTI at $83.15. The Strait of Hormuz remains the main energy risk and is still developing: U.S. officials are investigating whether friendly fire downed the F-16 lost there on Friday, and Iran says it seized the U.S. drone boat that rescued the pilot, a claim not independently confirmed. No U.S. retaliation and no interruption of U.S. fuel supply were reported. Cyber and financial stress stayed in markets, not household services: OpenAI and Anthropic said they are moving their own systems to stronger encryption by the first half of 2027 and that the weaknesses they found aren't an immediate threat to the public, while bitcoin touched about $40,900 on Saturday, its lowest since January 2024, before recovering to near $45,000. No U.S. bank, card, payment, or utility disruption was reported. Weather is the most active U.S. hazard today but remains regional: the National Weather Service listed 72 severe or extreme alerts, including tornado watches and warnings in Arkansas, Louisiana and Mississippi and winter storm warnings in Colorado, Wyoming, New Mexico and Kansas, and the Storm Prediction Center has an enhanced risk of damaging wind, a few tornadoes and hail from the Southeast into the Ohio and Tennessee valleys. Local outages are possible; no multi-state blackout was reported. Abroad, pro-Hezbollah protests in Beirut have injured more than 80 security personnel, Israel said it killed the head of Hamas's military wing, Israel's coalition deadline arrives tonight, and Greece took its tax portal offline after a cyber-attack. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 78.5 percent and Insurrection Act invocation by December 31 at about 2.7 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Monday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 7 was $3.4789 a gallon, flat from the day before. Crude rose about 1 percent early Monday, with Brent near $93.73 and WTI near $83.94, after new tanker attacks in the Gulf region and a Houthi attack on a Saudi power plant; the International Energy Agency still expects a global surplus this quarter. The Strait of Hormuz remains the main energy risk. The U.S. military now says Friday's F-16 loss was caused by another U.S. aircraft, not Iranian fire, and it disabled an LPG tanker trying to break the blockade in the Gulf of Oman. The Houthis also hit a Riyadh skyscraper. No interruption of U.S. fuel supply was reported. A new domestic watch item: federal funding runs out at the end of Friday, December 11, and Iran war money is the sticking point. A shutdown has not started, markets price it at about 22.5 percent by December 12, and a short shutdown would delay services rather than cut supplies. Cyber stress is rising but stayed outside U.S. household services: OpenAI's chief said the government wants closer ties with AI firms over cryptography weaknesses, which the NSA says pose no immediate and widespread threat, and cyberattacks halted LG battery plants worldwide, suspended a large Japanese IPO, and disrupted South African port terminals. No U.S. bank, card, payment, or utility disruption was reported. Weather calmed after a weekend of tornadoes from Texas to Alabama: the National Weather Service listed 49 severe or extreme alerts, mostly flood and marine warnings, and the Storm Prediction Center shows only a marginal severe risk in southeast Georgia and the eastern Carolinas. About 105,000 customers were without power nationally, which a third-party tracker called a typical day. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 83.5 percent and Insurrection Act invocation by December 31 at about 2.7 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-07",
+      "factor": "energy",
+      "title": "National average retail gasoline price",
+      "status": "confirmed",
+      "summary": "AAA's fuel price page, checked early on December 7, 2026, lists the national average for regular gasoline at $3.4789 a gallon, essentially flat from $3.4796 on December 6.",
+      "limits": "This is a national average of retail prices. It shows cost pressure, not station outages, and local prices vary. The AAA page served to this review did not show the national diesel table, so the national diesel average was not rechecked today; the last checked figure was $5.4939 a gallon on December 6.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?state=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "crude-2026-12-07",
+      "factor": "energy",
+      "title": "Crude prices rise about 1 percent after tanker attacks in the Gulf region",
+      "status": "confirmed",
+      "summary": "CNBC, citing Reuters, reported on Monday, December 7, 2026 that Brent crude futures were up $1.10 at $93.73 a barrel and U.S. West Texas Intermediate was up 79 cents at $83.94, after both fell about 1.4 percent on Friday. The report said Yemen's Houthis attacked a power plant on Farasan Island off Saudi Arabia's Red Sea coast on Sunday, according to the Saudi-led coalition, and cited analysts saying projected Middle East oil loadings for December are markedly lower than a few days ago. It also noted that the International Energy Agency expects the global oil market to return to a surplus this quarter.",
+      "limits": "These are early Monday futures prices and will move during the day. The maritime intelligence service Marisks said six tankers may have been attacked off the United Arab Emirates within about 48 hours; that count was not independently confirmed in the sources reviewed. No interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
+        "label": "CNBC (Reuters)",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-07",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:57 UTC on December 7, 2026, listed 49 alerts, down from 72 a day earlier. The most common were Flood Warnings (23) and Heavy Freezing Spray Warnings (14), followed by 5 High Wind Watches and 2 Red Flag Warnings. There was one Tornado Warning, issued by the Tallahassee office for Berrien County, Georgia, plus one Winter Storm Warning for Skagway, Alaska, one High Wind Warning in north-central Montana, one Storm Warning, and one Blizzard Warning for St. Lawrence Island, Alaska. Flood Warnings came from offices covering parts of Mississippi, Georgia, North Carolina, Indiana, Alabama, Missouri, Arkansas, Florida, and Arizona.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "spc-outlook-2026-12-07",
+      "factor": "weather",
+      "title": "Weekend tornado outbreak winds down; only a marginal severe risk today",
+      "status": "confirmed",
+      "summary": "The NWS Storm Prediction Center's Day 1 outlook, issued at 11:21 p.m. CST on December 6, 2026 for December 7, shows only a marginal risk of severe thunderstorms across parts of southeast Georgia and the far eastern Carolinas, mainly in the morning, before storms move offshore. ABC News reported on December 6 that at least a dozen tornadoes were reported over the weekend from Texas to Alabama, and that a confirmed tornado in Siloam Springs, Arkansas damaged a school, a fire substation, and 46 mobile homes, with police reporting three injuries and no fatalities.",
+      "limits": "Damage surveys from the weekend storms were still under way at review time, and other outlets reported different injury counts for Siloam Springs. A third-party outage tracker, MassOutage, counted about 105,000 U.S. customers without power at 11:50 UTC on December 7, led by New York, North Carolina, and Pennsylvania, which it described as a typical day; no multi-state blackout was reported.",
+      "source": {
+        "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+        "label": "NWS Storm Prediction Center, Day 1 Convective Outlook",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "hormuz-f16-tanker-2026-12-07",
+      "factor": "geopolitical",
+      "title": "U.S. military says the F-16 lost near Hormuz was hit by another U.S. aircraft; U.S. disables a tanker in the Gulf of Oman",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 7, 2026 that U.S. Central Command said the pilot of the F-16 that went down near the Strait of Hormuz on Friday ejected due to incorrect targeting by another U.S. aircraft, and that the pilot remains in good condition. Central Command also said on Sunday that it disabled a commercial tanker in the Gulf of Oman that had repeatedly disregarded U.S. directions while trying to break the naval blockade of Iran, with no reported injuries among the civilian crew. Al Jazeera identified the ship as the Angola-flagged LPG tanker M/T Fogas, struck in its engine room by a military aircraft.",
+      "limits": "This settles the cause of the F-16 loss but not the wider conflict. The U.S. naval blockade of Iranian ports continues and Iranian attacks on shipping are ongoing. No interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+        "label": "BBC News",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "houthi-riyadh-2026-12-06",
+      "factor": "geopolitical",
+      "title": "Houthis hit a Riyadh skyscraper",
+      "status": "confirmed",
+      "summary": "NPR, citing AP, reported that Iran-backed Houthis struck the Faisaliah Tower in Riyadh, Saudi Arabia on Sunday, December 6, 2026, a day after threatening it and the headquarters of the state oil company Aramco. A Saudi-backed coalition said an office tower was struck by a projectile and no injuries were reported. The Houthis said it was retaliation for a Saudi attack on Sanaa.",
+      "limits": "No damage to Saudi oil output or exports was reported from this strike. It widens the Gulf conflict but is not a U.S. supply disruption.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+        "label": "NPR (AP)",
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "id": "shutdown-deadline-2026-12-07",
+      "factor": "civil",
+      "title": "Federal funding runs out at the end of Friday, December 11",
+      "status": "developing",
+      "summary": "The current stopgap law, H.R. 6500, funds the federal government through December 11, 2026, according to the Congressional Research Service appropriations table. NPR reported on December 7 that Congress faces an end-of-week deadline and that money for the Iran war remains a sticking point between Democrats and Republicans. The Hill reported on December 5 that negotiators are weighing a broader package, a narrow extension into March, or a very short extension. Polymarket priced a shutdown by December 12 at about 22.5 percent when checked on December 7.",
+      "limits": "No shutdown has started. A short federal shutdown would delay some services and pay but would not by itself cut food, water, power, or fuel supply.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out",
+        "label": "NPR",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "ai-crypto-govt-2026-12-07",
+      "factor": "cyber",
+      "title": "OpenAI's chief says the U.S. government wants closer ties with AI firms over cryptography risks",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 7, 2026 that OpenAI chief executive Sam Altman said in a podcast released Sunday that work on cryptography weaknesses found by AI models will require a new level of closeness between government and companies. The BBC said the findings prompted a warning from the National Security Agency, which stressed there is no immediate and widespread threat, and that Reuters reported the NSA is weighing restrictions on AI-powered cryptography research.",
+      "limits": "The underlying weaknesses have not been published. No U.S. bank, card network, payment system, or utility disruption was reported.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+        "label": "BBC News",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "cyber-wave-abroad-2026-12-07",
+      "factor": "cyber",
+      "title": "Cyberattacks halt LG battery plants, a Japanese IPO, and South African port terminals",
+      "status": "confirmed",
+      "summary": "Al Jazeera reported on December 7, 2026 that LG Energy Solution shut its global network and halted production at its factories, including those in the United States, after detecting an external attack on Sunday, and that 7 of its 15 production sites had resumed by Monday morning. Al Jazeera also reported that Japan's WHI Holdings suspended its planned December 15 Tokyo listing after a data theft. BBC News reported that South Africa's Transnet Port Terminals declared force majeure after malware hit a terminal operating system; the threat was contained and the Durban terminal was unaffected.",
+      "limits": "These are company incidents, mostly abroad. LG's plants make electric-vehicle and grid batteries, not household staples. No U.S. utility, payment, food, or fuel system disruption was reported.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "israel-govt-2026-12-07",
+      "factor": "geopolitical",
+      "title": "Eisenkot forms an emergency minority government in Israel; confirmation vote pending",
+      "status": "developing",
+      "summary": "BBC News reported on December 7, 2026 that Gadi Eisenkot said just before Sunday's deadline that he had formed an emergency minority government to replace Benjamin Netanyahu, and that a confirmation vote in parliament is expected no earlier than Thursday. Netanyahu's Likud party has urged lawmakers not to approve it.",
+      "limits": "The vote has not happened. Israeli politics do not by themselves change U.S. household supplies.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+        "label": "BBC News",
+        "asOf": "2026-12-07"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-06",
       "factor": "energy",
@@ -1986,6 +2116,76 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
+      "label": "CNBC (Reuters)",
+      "usedFor": "Brent and WTI crude prices and Gulf tanker attacks, December 7, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+      "label": "BBC News",
+      "usedFor": "U.S. Central Command finding on the F-16 loss and the disabled tanker, December 7, 2026."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "label": "NPR (AP)",
+      "usedFor": "Houthi strike on a Riyadh skyscraper, December 6, 2026."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/07/nx-s1-6065580/lawmakers-face-deadline-to-make-a-deal-before-government-funding-runs-out",
+      "label": "NPR",
+      "usedFor": "Federal funding deadline negotiations, December 7, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "label": "BBC News",
+      "usedFor": "OpenAI chief's comments on government ties over cryptography risks, December 7, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+      "label": "Al Jazeera",
+      "usedFor": "Cyberattack on LG Energy Solution and WHI Holdings IPO suspension, December 7, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o",
+      "label": "BBC News",
+      "usedFor": "Eisenkot's emergency minority government in Israel, December 7, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman",
+      "label": "Al Jazeera",
+      "usedFor": "Identity of the LPG tanker disabled in the Gulf of Oman, December 7, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack",
+      "label": "Al Jazeera",
+      "usedFor": "WHI Holdings IPO suspended after a cyberattack, December 7, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go",
+      "label": "BBC News",
+      "usedFor": "South African port terminals force majeure after a cyber threat, December 7, 2026."
+    },
+    {
+      "href": "https://abcnews.com/US/severe-weather-heads-east-after-tornadoes-hit-south/story?id=138701454",
+      "label": "ABC News",
+      "usedFor": "Weekend tornado reports and Siloam Springs damage, December 6, 2026."
+    },
+    {
+      "href": "https://www.congress.gov/crs-appropriations-status-table",
+      "label": "Congress.gov, CRS Appropriations Status Table",
+      "usedFor": "Current stopgap funding through December 11, 2026."
+    },
+    {
+      "href": "https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline/",
+      "label": "The Hill",
+      "usedFor": "Options Congress is weighing to avoid a shutdown, December 5, 2026."
+    },
+    {
+      "href": "https://polymarket.com/event/government-shutdown-by",
+      "label": "Polymarket",
+      "usedFor": "Market price for a federal government shutdown by December 12, checked December 7, 2026."
+    },
     {
       "href": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
       "label": "Al Jazeera (AP, Reuters)",
