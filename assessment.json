@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-07T12:00:00Z",
+  "reviewedAt": "2026-12-08T11:59:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,127 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Monday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 7 was $3.4789 a gallon, flat from the day before. Crude rose about 1 percent early Monday, with Brent near $93.73 and WTI near $83.94, after new tanker attacks in the Gulf region and a Houthi attack on a Saudi power plant; the International Energy Agency still expects a global surplus this quarter. The Strait of Hormuz remains the main energy risk. The U.S. military now says Friday's F-16 loss was caused by another U.S. aircraft, not Iranian fire, and it disabled an LPG tanker trying to break the blockade in the Gulf of Oman. The Houthis also hit a Riyadh skyscraper. No interruption of U.S. fuel supply was reported. A new domestic watch item: federal funding runs out at the end of Friday, December 11, and Iran war money is the sticking point. A shutdown has not started, markets price it at about 22.5 percent by December 12, and a short shutdown would delay services rather than cut supplies. Cyber stress is rising but stayed outside U.S. household services: OpenAI's chief said the government wants closer ties with AI firms over cryptography weaknesses, which the NSA says pose no immediate and widespread threat, and cyberattacks halted LG battery plants worldwide, suspended a large Japanese IPO, and disrupted South African port terminals. No U.S. bank, card, payment, or utility disruption was reported. Weather calmed after a weekend of tornadoes from Texas to Alabama: the National Weather Service listed 49 severe or extreme alerts, mostly flood and marine warnings, and the Storm Prediction Center shows only a marginal severe risk in southeast Georgia and the eastern Carolinas. About 105,000 customers were without power nationally, which a third-party tracker called a typical day. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 83.5 percent and Insurrection Act invocation by December 31 at about 2.7 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Tuesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 8 was $3.4596 a gallon, down about 2 cents from the day before. Crude is near two-week lows, with Brent near $90.09 and WTI near $81.93 early Tuesday, as Gulf supply outweighs shipping risk, though the U.S. Strategic Petroleum Reserve is at its lowest level in records dating to 1982. The Strait of Hormuz remains the main energy risk: an LNG tanker was set on fire by an unknown projectile on Monday with the crew safe, and Iran claims more tankers hit mines. The vice president said the risk to troops does not justify major combat operations. The federal funding deadline is the end of Friday, December 11. The president threatened to move troops abroad and stop Ukraine aid if a shutdown happens, and the defense secretary has drafted a directive to do so; neither has been carried out. Markets price a shutdown by December 12 at about 29.5 percent, up from 22.5 percent, and a short shutdown would delay services rather than cut supplies. Cyber pressure on U.S. institutions is growing: a State Department overseas payment system is offline after a breach, with a workaround in place, and the 401(k) provider Principal is in a multiday outage with no evidence of affected accounts. No U.S. bank, card network, or utility disruption was reported. Weather is quiet: no severe thunderstorm threat nationally, mostly flood, wind, and marine alerts, and about 49,000 customers without power, a typical day. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 83.5 percent and Insurrection Act invocation by December 31 at about 2.75 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-08",
+      "factor": "energy",
+      "title": "National average retail gasoline price edges down",
+      "status": "confirmed",
+      "summary": "AAA's fuel price page, checked early on December 8, 2026, lists the national average for regular gasoline at $3.4596 a gallon, priced as of December 8, down about 2 cents from $3.4789 on December 7.",
+      "limits": "This is a national average of retail prices. It shows cost pressure, not station outages, and local prices vary. The AAA page served to this review did not show the national diesel table, so the national diesel average was not rechecked today; the last checked figure was $5.4939 a gallon on December 6.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?state=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "crude-2026-12-08",
+      "factor": "energy",
+      "title": "Crude near two-week lows as supply outweighs Hormuz shipping risk; U.S. emergency reserve at a record low",
+      "status": "confirmed",
+      "summary": "CNBC, citing Reuters, reported on Tuesday, December 8, 2026 that Brent crude futures were up 20 cents at $90.09 a barrel and U.S. West Texas Intermediate was up 34 cents at $81.93, after both traded at their lowest in two weeks earlier in the session and after four straight days of declines. The report attributed the slide to rising global distillate stocks and crude supply out of the Middle East. It said OPEC+ will keep current output quotas into 2027, according to Russia's deputy prime minister, and that U.S. Strategic Petroleum Reserve crude stocks fell by about 3.4 million barrels last week to 267.1 million barrels, the lowest in records dating back to 1982, according to Department of Energy data released Monday.",
+      "limits": "These are early Tuesday futures prices and will move during the day. Iran's Revolutionary Guards navy said, according to Iranian state media, that four oil tankers hit naval mines in the Strait of Hormuz on Monday; other reports of the same claim said three, and it was not independently confirmed in the sources reviewed. A low strategic reserve reduces the cushion for a future shock but is not a shortage. No interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html",
+        "label": "CNBC (Reuters)",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-08",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:55 UTC on December 8, 2026, listed 56 alerts, up from 49 a day earlier. The most common were Flood Warnings (21), High Wind Warnings (14), and Heavy Freezing Spray Warnings (14), followed by 4 High Wind Watches, 1 Flood Watch, 1 Freeze Warning, and 1 Red Flag Warning. The High Wind Warnings came from offices in Wyoming and Montana. Flood Warnings came from offices covering parts of Florida, Arizona, Georgia, Virginia, Alabama, Arkansas, Mississippi, Indiana, Tennessee, South Carolina, and Missouri. No tornado, blizzard, or winter storm warnings were in the filtered list.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "spc-outlook-2026-12-08",
+      "factor": "weather",
+      "title": "No severe thunderstorm threat expected nationally today; power outages at a typical level",
+      "status": "confirmed",
+      "summary": "The NWS Storm Prediction Center's Day 1 outlook, issued at 11:43 p.m. CST on December 7, 2026 for December 8, says no severe threat is expected across the U.S. today and tonight, with only isolated thunderstorms possible from north-central Washington into northern Idaho. The U.S. Geological Survey's significant-earthquake feed for the past week lists a magnitude 6.4 quake in the Fiji region on December 4; the U.S. entries were a magnitude 5.2 and a magnitude 4.8 in southern Alaska on December 2 and a magnitude 4.0 off the Southern California coast on December 3. This review did not check damage reports for those quakes.",
+      "limits": "A third-party outage tracker, MassOutage, counted about 49,000 U.S. customers without power at 11:55 UTC on December 8, led by New York, Pennsylvania, and Maine, which it described as a typical day; no multi-state blackout was reported. Outage counts depend on which utility feeds are reporting.",
+      "source": {
+        "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+        "label": "NWS Storm Prediction Center, Day 1 Convective Outlook",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "hormuz-lng-2026-12-08",
+      "factor": "geopolitical",
+      "title": "LNG tanker set on fire by an unknown projectile in the Strait of Hormuz; Vance says major combat operations are not justified",
+      "status": "developing",
+      "summary": "CNBC reported on December 8, 2026 that an outbound liquefied natural gas tanker caught fire after being struck by an unknown projectile in the Strait of Hormuz on Monday. The United Kingdom Maritime Trade Operations agency said the fire was not yet fully contained, the crew was safe, and no environmental damage had been reported. The report followed the U.S. military disabling a commercial tanker in the Gulf of Oman on Sunday for trying to breach the blockade of Iran. Vice President JD Vance said on Monday that the risk to American troops is not at a level where major combat operations are justified, and that the administration was confident it could ensure the free flow of energy from the Gulf.",
+      "limits": "Who fired the projectile was not stated. Attacks on shipping in the strait have escalated in recent weeks and peace talks remain stalled. This is not an ordered U.S. offensive and no interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+        "label": "CNBC",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "shutdown-deadline-2026-12-08",
+      "factor": "civil",
+      "title": "Shutdown deadline Friday; Trump threatens to move troops abroad and stop Ukraine aid if funding lapses",
+      "status": "developing",
+      "summary": "CNBC reported on December 8, 2026 that President Trump said in a Monday Truth Social post that if Democrats force a shutdown, troops would be moved from Asia, Europe, Africa, and other parts of the world and no further foreign aid, including to Ukraine, would be given. BBC News reported on December 8 that Defense Secretary Pete Hegseth has drafted a directive, first reported by the Wall Street Journal and seen by Reuters, that would suspend support for Ukraine and direct U.S. European Command to begin redeploying some troops in a shutdown, without saying how many. Federal funding runs until midnight Friday, December 11. The BBC noted that active-duty military and air traffic control are exempt from furloughs. Polymarket priced a shutdown by December 12 at about 29.5 percent when checked on December 8, up from about 22.5 percent a day earlier.",
+      "limits": "No shutdown has started and the directive is a draft, not an order that has been carried out. A short federal shutdown would delay some services and pay and could slow airport screening, but would not by itself cut food, water, power, or fuel supply.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+        "label": "BBC News",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "state-shifts-2026-12-08",
+      "factor": "cyber",
+      "title": "State Department overseas payment system taken offline after a breach",
+      "status": "confirmed",
+      "summary": "CNBC, citing NBC News, reported on December 8, 2026 that the State Department shut down its Secure HTTP Internet File Transfer System, known as SHIFTS, which embassies use for overseas housing, schooling, transportation, and payroll payments, after a breach about two weeks ago, and that it remained offline as of Monday while vulnerabilities were patched. A State Department official told CNBC the breach was identified quickly and that the department has found a workaround to allow processing to continue. CNBC said the breach adds to a string of recently disclosed intrusions at U.S. federal agencies.",
+      "limits": "It is unclear who carried out the attack, whether any money was diverted, or when the system will be fully restored, and there are no proven links to the wider campaign. The system handles overseas government payments, not U.S. household banking or utilities.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+        "label": "CNBC (NBC News)",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "principal-outage-2026-12-08",
+      "factor": "cyber",
+      "title": "Major 401(k) provider Principal in a multiday outage after suspicious activity",
+      "status": "developing",
+      "summary": "CNBC reported on December 7, 2026 that Principal Financial Group, one of the largest U.S. 401(k) providers, said it identified suspicious activity late on December 2 and proactively took systems offline. The company said it found no evidence that customer data or accounts were affected, that it had no firm timeline for full restoration but expected progress this week, and that some customers may continue to see delays. CNBC also noted recent cybersecurity incidents at two large state pension systems, in Alabama and Texas, within the past week.",
+      "limits": "This is an access outage at one retirement provider, not a loss of funds or a bank, card, or payment network failure. No wider U.S. payment disruption was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+        "label": "CNBC",
+        "asOf": "2026-12-07"
+      }
+    },
+    {
+      "id": "fed-hike-2026-12-08",
+      "factor": "financial",
+      "title": "Markets fully price a Federal Reserve rate increase on Wednesday",
+      "status": "confirmed",
+      "summary": "CNBC reported on December 7, 2026 that markets have fully priced a quarter-point interest rate increase when the Federal Open Market Committee concludes its meeting on Wednesday, December 9, which would raise the benchmark rate to a range of 4 to 4.25 percent, with inflation still well above the 2 percent target.",
+      "limits": "The decision has not been made. Higher rates raise borrowing costs but do not change the availability of household supplies.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "label": "CNBC",
+        "asOf": "2026-12-07"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-07",
       "factor": "energy",
@@ -2116,6 +2233,46 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html",
+      "label": "CNBC (Reuters)",
+      "usedFor": "Brent and WTI crude prices, OPEC+ quotas, and Strategic Petroleum Reserve level, December 8, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+      "label": "CNBC",
+      "usedFor": "LNG tanker fire in the Strait of Hormuz and Vance comments, December 8, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+      "label": "BBC News",
+      "usedFor": "Draft directive on troops in Europe and Ukraine support if the government shuts down, December 8, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "label": "CNBC (NBC News)",
+      "usedFor": "State Department SHIFTS payment system breach, December 8, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "label": "CNBC",
+      "usedFor": "Principal Financial Group multiday outage, December 7, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "label": "CNBC",
+      "usedFor": "Expected Federal Reserve rate increase on December 9, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "label": "CNBC",
+      "usedFor": "Trump threat to move troops abroad and stop Ukraine aid if the government shuts down, December 8, 2026."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
+      "label": "USGS significant earthquakes, past week",
+      "usedFor": "Significant earthquakes in the week to December 8, 2026."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
       "label": "CNBC (Reuters)",
