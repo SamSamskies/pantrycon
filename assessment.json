@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-08T11:59:00Z",
+  "reviewedAt": "2026-12-09T11:54:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Tuesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 8 was $3.4596 a gallon, down about 2 cents from the day before. Crude is near two-week lows, with Brent near $90.09 and WTI near $81.93 early Tuesday, as Gulf supply outweighs shipping risk, though the U.S. Strategic Petroleum Reserve is at its lowest level in records dating to 1982. The Strait of Hormuz remains the main energy risk: an LNG tanker was set on fire by an unknown projectile on Monday with the crew safe, and Iran claims more tankers hit mines. The vice president said the risk to troops does not justify major combat operations. The federal funding deadline is the end of Friday, December 11. The president threatened to move troops abroad and stop Ukraine aid if a shutdown happens, and the defense secretary has drafted a directive to do so; neither has been carried out. Markets price a shutdown by December 12 at about 29.5 percent, up from 22.5 percent, and a short shutdown would delay services rather than cut supplies. Cyber pressure on U.S. institutions is growing: a State Department overseas payment system is offline after a breach, with a workaround in place, and the 401(k) provider Principal is in a multiday outage with no evidence of affected accounts. No U.S. bank, card network, or utility disruption was reported. Weather is quiet: no severe thunderstorm threat nationally, mostly flood, wind, and marine alerts, and about 49,000 customers without power, a typical day. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 83.5 percent and Insurrection Act invocation by December 31 at about 2.75 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Wednesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 9 was $3.4609 a gallon, roughly flat from the day before, and crude was steady early Wednesday with Brent near $90.8 and WTI near $82.3. The Gulf war remains the main energy risk: a Houthi projectile hit a Riyadh tower, Qatar accused Iran of attacking its LNG tanker, and Iran is targeting U.S. bases and Gulf energy sites, while U.S. forces escort tankers through the Strait of Hormuz and Washington tightened oil sanctions on Iran. No U.S. fuel supply interruption was reported. The federal funding deadline is 11:59 p.m. Eastern on Friday, December 11. The House and Senate are pursuing different bills; a shutdown, if it happens, is expected to be short and would delay services rather than cut supplies. Markets price a shutdown by December 12 at about 26.5 percent, down from 29.5 percent. The FBI warned that AI-assisted cyberattacks can now move from intrusion to data theft in under three hours, but no new U.S. grid, pipeline, water, or payment outage was reported. The Federal Reserve announces its rate decision this afternoon, with a quarter-point increase widely expected. Weather is quiet: no severe thunderstorm threat nationally, mostly wind, flood, and marine alerts with winter storm watches in the Northwest, and about 28,000 customers without power. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 86.5 percent and Insurrection Act invocation by December 31 at about 2.65 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-09",
+      "factor": "energy",
+      "title": "National average retail gasoline price roughly flat",
+      "status": "confirmed",
+      "summary": "AAA's fuel price page, checked early on December 9, 2026, lists the national average for regular gasoline at $3.4609 a gallon, priced as of December 9, about a tenth of a cent above the $3.4596 this review recorded on December 8.",
+      "limits": "This is a national average of retail prices. It shows cost pressure, not station outages, and local prices vary. The AAA page served to this review again did not show the national diesel table, so the national diesel average was not rechecked today; the last checked figure was $5.4939 a gallon on December 6.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?state=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "crude-2026-12-09",
+      "factor": "energy",
+      "title": "Crude steady near $91 Brent as U.S. escorts tankers through Hormuz and tightens Iran oil sanctions",
+      "status": "confirmed",
+      "summary": "CNBC reported early on Wednesday, December 9, 2026 that oil prices were largely steady, with February Brent crude futures up 0.1 percent at $90.8 a barrel and U.S. West Texas Intermediate little moved at $82.3. Treasury Secretary Scott Bessent said on Tuesday that American forces escorted commercial vessels through the Strait of Hormuz safely, that tankers carrying over two billion barrels of crude passed through under U.S. protection in recent months, and that Iran has no oil on the water. The U.S. Treasury broadened sanctions on Iranian oil trade to 11 individuals, two tankers, and 22 entities. CNBC also reported that China's November crude imports recovered to pre-conflict levels above 11 million barrels a day, which an analyst said could add upward pressure on prices, and that the shipping firm Kpler trimmed its Brent forecast to $97 from $105 as freight rates fell to their lowest since mid-September.",
+      "limits": "These are early Wednesday futures prices and will move during the day. Rising Chinese demand could push prices up. No interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+        "label": "CNBC",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-09",
+      "factor": "weather",
+      "title": "National Weather Service severe and extreme alerts",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:51 UTC on December 9, 2026, listed 69 alerts, up from 56 a day earlier. The most common were High Wind Warnings (16), Flood Warnings (15), Heavy Freezing Spray Warnings (12), and Storm Warnings (11), followed by 8 Winter Storm Watches, 4 High Wind Watches, 1 Flood Watch, 1 Freeze Warning, and 1 Red Flag Warning. High Wind Warnings came from offices in Alaska, Montana, Wyoming, and Colorado. Flood Warnings came from offices covering parts of Arizona, Indiana, Mississippi, Arkansas, Florida, and Tennessee. The Winter Storm Watches came from offices in Oregon and Washington, and the Storm and Heavy Freezing Spray Warnings were Alaska marine alerts. No tornado, blizzard, or winter storm warnings were in the filtered list.",
+      "limits": "A count of alerts is a snapshot, not a measure of damage. Many alerts are marine or local. A watch means conditions are possible, not that a storm has arrived. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "spc-outlook-2026-12-09",
+      "factor": "weather",
+      "title": "No severe thunderstorm threat expected nationally today; power outages low",
+      "status": "confirmed",
+      "summary": "The NWS Storm Prediction Center's Day 1 outlook, issued at 11:44 p.m. CST on December 8, 2026 for December 9, says no severe thunderstorms are forecast across the U.S. today and tonight; a small cluster of thunderstorms may move inland near Tampa Bay late tonight without a severe threat. The U.S. Geological Survey's significant-earthquake feed for the past week lists a magnitude 6.4 quake in the Fiji region on December 4; the U.S. entries were a magnitude 4.0 on December 3 and a magnitude 3.65 on December 7, both off the Southern California coast. This review did not check damage reports for those quakes.",
+      "limits": "A third-party outage tracker, MassOutage, counted 27,904 U.S. customers without power at 11:50 UTC on December 9, led by California, New York, and Pennsylvania, and described it as a typical day; its 24-hour peak was 110,046 customers. No multi-state blackout was reported. Outage counts depend on which utility feeds are reporting.",
+      "source": {
+        "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+        "label": "NWS Storm Prediction Center, Day 1 Convective Outlook",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "houthi-riyadh-2026-12-09",
+      "factor": "geopolitical",
+      "title": "Houthi projectile hits a Riyadh tower; Qatar accuses Iran of attacking its LNG tanker",
+      "status": "confirmed",
+      "summary": "CNBC reported on December 9, 2026 that a projectile fired by the Iran-backed Houthis hit Riyadh's Kingdom Centre tower early Wednesday, injuring 13 people according to Saudi Civil Defense, and that Saudi air defenses intercepted two cruise missiles fired toward Riyadh. On Tuesday, Qatar accused Iran of attacking one of its liquefied natural gas tankers and called it a grave escalation; the vessel's owner, Nakilat, said the carrier Umm Slal was hit by an unidentified projectile and no crew were injured. CNBC said Iran has stepped up missile and drone attacks on U.S. military bases and energy infrastructure in the Persian Gulf, and that U.S. forces continued intercepting Iranian drones over the Strait of Hormuz.",
+      "limits": "This is a regional war affecting Gulf energy, not an attack on the U.S. homeland and not a newly ordered U.S. offensive. No interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+        "label": "CNBC",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "shutdown-deadline-2026-12-09",
+      "factor": "civil",
+      "title": "Shutdown deadline Friday night; House and Senate pursue different funding bills",
+      "status": "developing",
+      "summary": "CNBC reported on December 8, 2026 that federal funding expires at 11:59 p.m. Eastern on Friday, December 11. House Speaker Mike Johnson said the House will try to pass a clean continuing resolution through March 19 with two full-year spending bills attached, while Senate leaders are pushing a larger package that could include the farm bill and the defense authorization bill. Democrats said they were close to a deal with the White House on an amendment to halt offensive strikes on Iran. CNBC said a shutdown, if it happens, would likely be short, possibly only through the weekend, and that a weekend shutdown would have less effect on the public because government disbursements would be unlikely to be disrupted. Kalshi priced a Saturday shutdown at 25.2 percent on Tuesday afternoon, and Polymarket priced a shutdown by December 12 at about 26.5 percent when checked on December 9, down from about 29.5 percent a day earlier.",
+      "limits": "No shutdown has started and no bill has passed. The president's threat to move troops abroad and stop foreign aid in a shutdown has not been carried out. A short federal shutdown would delay some services and pay but would not by itself cut food, water, power, or fuel supply.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+        "label": "CNBC",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "fbi-ai-cyber-2026-12-09",
+      "factor": "cyber",
+      "title": "FBI warns AI-assisted intrusions now reach data theft in under three hours",
+      "status": "confirmed",
+      "summary": "CNBC reported on December 9, 2026 that the FBI's Cyber Division said artificial intelligence is accelerating intrusions, with some attacks reaching data exfiltration in under three hours rather than weeks or months, and urged organizations to adopt machine-speed defenses. The report listed recent incidents including the State Department overseas payment system breach, a reported November hack of an FBI criminal information database, attacks on refrigeration at at least six U.S. military commissaries in August, and a weekend attempted cyberattack that led Standard Chartered to briefly suspend services in Asia and Africa. CISA's advisory feed on December 8 listed routine industrial control system advisories.",
+      "limits": "This is a warning about attack speed, not a report of a new U.S. grid, pipeline, water, or payment outage. No CISA emergency directive or new U.S. household-facing disruption was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "label": "CNBC",
+        "asOf": "2026-12-09"
+      }
+    },
+    {
+      "id": "fed-decision-2026-12-09",
+      "factor": "financial",
+      "title": "Federal Reserve decision due Wednesday afternoon; a quarter-point increase is widely expected",
+      "status": "developing",
+      "summary": "CNBC reported on December 8, 2026 that Fed Chairman Kevin Warsh is widely expected to announce a quarter-point increase on Wednesday afternoon, December 9, from the current range of 3.75 to 4 percent, with inflation still well above the 2 percent target. CNBC also reported that a White House aide emailed Fed governors over the weekend to convey the president's demand for lower rates.",
+      "limits": "The decision had not been announced at the time of this review. Higher rates raise borrowing costs but do not change the availability of household supplies.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+        "label": "CNBC",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "estonia-nato-2026-12-09",
+      "factor": "geopolitical",
+      "title": "Estonia's defence minister questions NATO readiness against Russia before 2030",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 8, 2026 that Estonia's defence minister, Martin Herem, questioned whether NATO allies would be ready to fend off a Russian attack on Estonian territory before 2030, warning that a ceasefire in Ukraine could give Russia time to rearm and that no European country could withstand Russia's current drone and missile volumes for more than a week.",
+      "limits": "This is a minister's assessment, not a reported Russian move against a NATO member. No new Russia-NATO incident was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+        "label": "BBC News",
+        "asOf": "2026-12-08"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-09",
+      "factor": "geopolitical",
+      "title": "Taiwan reports routine-scale Chinese military activity",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported on December 9, 2026 that from 6 a.m. December 8 to 6 a.m. December 9 local time it detected 8 sorties of Chinese military aircraft, 7 navy ships, and 2 official ships around Taiwan, with all 8 sorties entering its air defense identification zone, and that its forces monitored and responded.",
+      "limits": "These counts are within the range of recent daily reports. Separate reports of Chinese live-fire drills off Fujian were not confirmed in an official source reviewed. No blockade or attack was reported.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/news/plaact/88434",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-09"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-08",
       "factor": "energy",
@@ -2233,6 +2363,41 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "label": "CNBC",
+      "usedFor": "Brent and WTI crude prices, Hormuz escorts, Iran oil sanctions, Houthi strike on Riyadh, and Qatar LNG tanker attack, December 9, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+      "label": "CNBC",
+      "usedFor": "Congressional funding plans before the December 11 shutdown deadline, December 8, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "label": "CNBC",
+      "usedFor": "FBI warning on AI-assisted cyberattacks, December 9, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "label": "CNBC",
+      "usedFor": "Expected Federal Reserve rate increase on December 9 and White House pressure on Fed governors, December 8, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+      "label": "BBC News",
+      "usedFor": "Estonian defence minister on NATO readiness against Russia, December 8, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/news/plaact/88434",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 8 to 9, 2026."
+    },
+    {
+      "href": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "label": "CISA cybersecurity advisories",
+      "usedFor": "CISA advisories and alerts through December 8, 2026."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html",
       "label": "CNBC (Reuters)",
