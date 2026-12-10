@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-09T11:54:00Z",
+  "reviewedAt": "2026-12-10T11:56:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,127 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Wednesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 9 was $3.4609 a gallon, roughly flat from the day before, and crude was steady early Wednesday with Brent near $90.8 and WTI near $82.3. The Gulf war remains the main energy risk: a Houthi projectile hit a Riyadh tower, Qatar accused Iran of attacking its LNG tanker, and Iran is targeting U.S. bases and Gulf energy sites, while U.S. forces escort tankers through the Strait of Hormuz and Washington tightened oil sanctions on Iran. No U.S. fuel supply interruption was reported. The federal funding deadline is 11:59 p.m. Eastern on Friday, December 11. The House and Senate are pursuing different bills; a shutdown, if it happens, is expected to be short and would delay services rather than cut supplies. Markets price a shutdown by December 12 at about 26.5 percent, down from 29.5 percent. The FBI warned that AI-assisted cyberattacks can now move from intrusion to data theft in under three hours, but no new U.S. grid, pipeline, water, or payment outage was reported. The Federal Reserve announces its rate decision this afternoon, with a quarter-point increase widely expected. Weather is quiet: no severe thunderstorm threat nationally, mostly wind, flood, and marine alerts with winter storm watches in the Northwest, and about 28,000 customers without power. Prediction markets put the Israel-Iran ceasefire holding through December 31 at about 86.5 percent and Insurrection Act invocation by December 31 at about 2.65 percent. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 10 was $3.4631 a gallon, roughly flat, and diesel fell to $5.3750. Brent slipped below $90 and U.S. crude and gasoline inventories rose again. The Gulf war is in a tense standoff: tankers near Fujairah have been struck, the U.S. blockade and sanctions on Iran continue, and Iran says it is ready for renewed fighting, but no new U.S. strike or U.S. fuel supply interruption was reported. Suspected AI-driven cyberattacks have pushed several state unemployment portals offline and a federal criminal probe is open; this is developing and could delay some benefit payments, but no grid, water, fuel, or general payment outage was reported. The House passed a stopgap through March 19 and the Senate set up a vote on it as soon as Friday, so shutdown odds eased to about 16 percent; a brief lapse would delay services, not cut supplies. The Federal Reserve raised rates a quarter point to 4 to 4.25 percent. Weather is mostly a Northwest winter storm and marine alerts, with no severe thunderstorm threat and about 30,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-10",
+      "factor": "energy",
+      "title": "Gasoline flat; national diesel average keeps falling",
+      "status": "confirmed",
+      "summary": "AAA's fuel price page, checked early on December 10, 2026, lists the national average for regular gasoline at $3.4631 a gallon, priced as of December 10, against $3.4609 a day earlier, $3.5028 a week ago, and $3.9788 a month ago. The national diesel average is $5.3750 a gallon, down from $5.4111 a day earlier and $6.1572 a month ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?state=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "crude-2026-12-10",
+      "factor": "energy",
+      "title": "Crude slips below $90 Brent as U.S. inventories rise for a fifth week",
+      "status": "confirmed",
+      "summary": "CNBC reported on Thursday, December 10, 2026 that Brent crude futures were down 26 cents at $89.44 a barrel and U.S. West Texas Intermediate down 34 cents at $81.67, a day after Brent closed at its lowest in more than two weeks. The U.S. Energy Information Administration said U.S. crude inventories rose by 2.4 million barrels to 424.6 million barrels in the week ended December 4, and gasoline stocks rose by 4.4 million barrels. An LSEG analyst said Iran's recent attacks have largely avoided oil infrastructure, and a stronger dollar after the Federal Reserve's rate increase also weighed on prices.",
+      "limits": "These are early Thursday futures prices and will move during the day. Attacks on tankers near the Strait of Hormuz and Fujairah continue and could push prices back up. No interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+        "label": "CNBC",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "state-ui-cyber-2026-12-10",
+      "factor": "cyber",
+      "title": "Suspected AI-driven cyberattacks knock several state unemployment portals offline",
+      "status": "developing",
+      "summary": "CBS News and the Associated Press reported on December 10, 2026 that unemployment insurance websites in at least eight states, Maryland, Texas, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina, and Wisconsin, were down or posted offline notices on Wednesday evening, December 9. An unnamed official told the AP that attacks using artificial intelligence had hit at least 17 states' unemployment systems since December 4, with spikes in claims filed in the names of deceased people and unusual changes to claimants' email and bank details. The U.S. Labor Department said a criminal investigation is underway. Wisconsin said claims continued to be processed while its portal was offline.",
+      "limits": "Who is behind the attacks, and whether they are coordinated, was not known. The 17-state figure comes from an anonymous official. This affects online access to unemployment benefits in some states, not power, water, fuel, food distribution, or bank and card payments generally. Affected claimants may see delays.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+        "label": "CBS News",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "shutdown-2026-12-10",
+      "factor": "civil",
+      "title": "House passes stopgap funding through March 19; Senate turns to it before Friday deadline",
+      "status": "developing",
+      "summary": "Roll Call and CBS News reported that the House voted 344 to 74 on Wednesday, December 9, 2026 to pass a continuing resolution funding most of the government through March 19. Senate Democrats blocked a broader Republican package 45 to 50, after talks over limits on offensive military operations against Iran stalled, and Majority Leader John Thune then filed cloture on the House bill, setting up a vote as soon as Friday, hours before funding lapses at 11:59 p.m. Eastern on December 11. Roll Call said a final vote could slip into the weekend without unanimous consent. Polymarket priced a shutdown by December 12 at about 16 percent at 11:55 UTC on December 10, down from about 26.5 percent a day earlier.",
+      "limits": "No shutdown has started and the Senate has not passed a bill. A brief lapse over a weekend is still possible if the vote slips. A short federal shutdown would delay some services and pay but would not by itself cut food, water, power, or fuel supply. Market prices are not forecasts by any official body.",
+      "source": {
+        "href": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+        "label": "Roll Call",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "fed-decision-2026-12-10",
+      "factor": "financial",
+      "title": "Federal Reserve raises rates a quarter point and signals more increases in 2027",
+      "status": "confirmed",
+      "summary": "The Federal Reserve's FOMC statement of December 9, 2026 says the committee voted 12 to 0 to raise the federal funds target range by a quarter point to 4 to 4.25 percent, saying inflation remains elevated and economic activity is expanding at a strong pace. CBS News reported that officials' projections imply at least two more increases in 2027.",
+      "limits": "Higher rates raise borrowing costs. They do not change the availability of household supplies, and no banking or payment disruption was reported.",
+      "source": {
+        "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "label": "Federal Reserve Board",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "iran-gulf-2026-12-10",
+      "factor": "geopolitical",
+      "title": "Iran war in a tense standoff; tanker attacks near Fujairah, U.S. blockade and sanctions continue",
+      "status": "confirmed",
+      "summary": "Gulf News reported on December 10, 2026 that Secretary of State Marco Rubio said economic pressure on Iran, including oil sanctions and a naval blockade of Iranian ports, will continue, and that the White House opposes limits on the president's authority to strike Iran; the UAE condemned the Houthi attack on Riyadh. Iran International reported that Iran's army spokesman said on Thursday that a new attack on Iran cannot be ruled out and that Iran is prepared to strike harder. Other reporting said at least three vessels have been struck near Fujairah since December 4.",
+      "limits": "Statements of readiness and military reinforcement are not an ordered attack, and no new U.S. strike on Iran or attack on the U.S. homeland was reported. Gulf exports continue. No interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
+        "label": "Gulf News",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-10",
+      "factor": "weather",
+      "title": "Northwest winter storm warnings; national severe weather quiet",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:55 UTC on December 10, 2026, listed 85 alerts, up from 69 a day earlier, mostly marine: 40 Storm Warnings and 13 Heavy Freezing Spray Warnings, plus 14 Flood Warnings, 6 High Wind Warnings, 5 Winter Storm Warnings, 4 High Wind Watches, and 3 Winter Storm Watches. Winter Storm Warnings came from offices in Oregon and Washington, Flood Warnings from offices covering parts of Arizona, Arkansas, Florida, Mississippi, Tennessee, and Washington, and High Wind Warnings from Alaska, Montana, and Wyoming. The Storm Prediction Center's Day 1 outlook, issued late on December 9 for December 10, forecasts no severe thunderstorm areas nationally. A third-party tracker, MassOutage, counted 29,854 U.S. customers without power at about 11:50 UTC and called it a typical day. The U.S. Geological Survey's significant-earthquake feed for the past week lists no damaging U.S. quake.",
+      "limits": "Alert counts are a snapshot, not a measure of damage, and many alerts are marine. Outage counts depend on which utility feeds report. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "russia-nato-2026-12-10",
+      "factor": "geopolitical",
+      "title": "Putin touts nuclear arsenal and Kaliningrad defenses; no new Russia-NATO clash",
+      "status": "confirmed",
+      "summary": "AFP reported on December 10, 2026 that President Vladimir Putin, at his year-end news conference, gave no timeline for ending the war in Ukraine, vowed to strengthen defenses in the Kaliningrad exclave, and touted Russia's nuclear arsenal in a warning to Kyiv and the West.",
+      "limits": "This is rhetoric, not a reported Russian attack on a NATO member or a change in nuclear posture. No new Russia-NATO incident was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.afp.com/en/putin-gives-no-timeline-end-ukraine-war-marathon-news-conference",
+        "label": "AFP",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-10",
+      "factor": "geopolitical",
+      "title": "Taiwan reports no Chinese military aircraft in the past day",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported on December 10, 2026 that from 6 a.m. December 9 to 6 a.m. December 10 local time it detected 7 Chinese navy ships and 2 official ships around Taiwan and no Chinese military aircraft.",
+      "limits": "Daily counts vary. No blockade or attack was reported.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88451",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-10"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-09",
       "factor": "energy",
@@ -2363,6 +2480,66 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+      "label": "CNBC",
+      "usedFor": "Brent and WTI crude prices and EIA weekly U.S. inventories, December 10, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+      "label": "CBS News",
+      "usedFor": "Suspected cyberattacks on state unemployment insurance systems, December 10, 2026."
+    },
+    {
+      "href": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "label": "Associated Press",
+      "usedFor": "AI-driven attacks on at least 17 states' unemployment systems, December 9 to 10, 2026."
+    },
+    {
+      "href": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+      "label": "Roll Call",
+      "usedFor": "Senate path for the House-passed funding bill before the December 11 deadline, December 10, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+      "label": "CBS News",
+      "usedFor": "House passage of a continuing resolution through March 19, December 9 to 10, 2026."
+    },
+    {
+      "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "label": "Federal Reserve Board",
+      "usedFor": "FOMC statement raising the federal funds target range, December 9, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "label": "CBS News",
+      "usedFor": "Federal Reserve rate increase and 2027 projections, December 9, 2026."
+    },
+    {
+      "href": "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908",
+      "label": "Gulf News",
+      "usedFor": "Iran war developments, U.S. pressure on Iran, and Gulf reactions, December 10, 2026."
+    },
+    {
+      "href": "https://www.iranintl.com/en/202612109741",
+      "label": "Iran International",
+      "usedFor": "Iranian army spokesman on readiness for renewed fighting, December 10, 2026."
+    },
+    {
+      "href": "https://www.ndtvprofit.com/markets/oil-prices-today-december-10-brent-crude-oil-near-90-wti-crude-despite-persian-gulf-attacks-why-are-rising-us-inventories-keeping-oil-in-check-us-fed--12442384",
+      "label": "NDTV Profit",
+      "usedFor": "Vessels struck near Fujairah since December 4 and continued Gulf exports, December 10, 2026."
+    },
+    {
+      "href": "https://www.afp.com/en/putin-gives-no-timeline-end-ukraine-war-marathon-news-conference",
+      "label": "AFP",
+      "usedFor": "Putin year-end news conference, December 10, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88451",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 9 to 10, 2026."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
       "label": "CNBC",
