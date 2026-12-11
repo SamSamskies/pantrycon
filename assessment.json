@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-10T11:56:00Z",
+  "reviewedAt": "2026-12-11T12:01:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,153 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 10 was $3.4631 a gallon, roughly flat, and diesel fell to $5.3750. Brent slipped below $90 and U.S. crude and gasoline inventories rose again. The Gulf war is in a tense standoff: tankers near Fujairah have been struck, the U.S. blockade and sanctions on Iran continue, and Iran says it is ready for renewed fighting, but no new U.S. strike or U.S. fuel supply interruption was reported. Suspected AI-driven cyberattacks have pushed several state unemployment portals offline and a federal criminal probe is open; this is developing and could delay some benefit payments, but no grid, water, fuel, or general payment outage was reported. The House passed a stopgap through March 19 and the Senate set up a vote on it as soon as Friday, so shutdown odds eased to about 16 percent; a brief lapse would delay services, not cut supplies. The Federal Reserve raised rates a quarter point to 4 to 4.25 percent. Weather is mostly a Northwest winter storm and marine alerts, with no severe thunderstorm threat and about 30,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Friday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 11 was $3.4514 a gallon and diesel $5.3377, both slightly lower than Thursday. Crude fell about 4.6 percent to about $85.75 Brent as political shifts raised hopes of de-escalation, although the IEA cut its 2027 supply outlook because of attacks on tankers and energy infrastructure. The Gulf war remains at an impasse: the House passed a nonbinding resolution to end U.S. involvement, Israel has a new prime minister, and Iran announced a new restriction from January on ships that call at Israeli ports, but no new U.S. strike or U.S. fuel supply interruption was reported. Cyber incidents are spreading across government and financial systems: Principal's customer-facing systems remain offline for a ninth day and some employers declared retirement plan blackouts, a foreign adversary reportedly hacked two U.S. Cyber Command networks, and state unemployment portals in several states are still disrupted. These are developing and can delay account access or benefit payments, but no grid, water, fuel, or general payment outage was reported. The Senate is set to vote today on the House stopgap before tonight's funding deadline, and shutdown odds fell to about 7 percent; a brief lapse would delay services, not cut supplies. Stocks fell sharply Thursday on 3.7 percent inflation, a market move that does not affect supply availability. Weather is mostly Northwest and Alaska winter storm warnings and marine alerts, with no severe thunderstorm threat and roughly 25,000 to 36,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-11",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages edge lower again",
+      "status": "confirmed",
+      "summary": "AAA's fuel price page, checked early on December 11, 2026, lists the national average for regular gasoline at $3.4514 a gallon, priced as of December 11, down from $3.4631 a day earlier, $3.4956 a week ago, and $3.9429 a month ago, but above $2.9399 a year ago. The national diesel average is $5.3377 a gallon, down from $5.3750 a day earlier, $5.5425 a week ago, and $6.1306 a month ago, but well above $3.6740 a year ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "crude-2026-12-11",
+      "factor": "energy",
+      "title": "Crude falls about 4.6 percent as de-escalation hopes rise; IEA cuts 2027 supply outlook",
+      "status": "confirmed",
+      "summary": "CNBC reported early on Friday, December 11, 2026 that February Brent crude futures were down 4.6 percent at $85.75 a barrel and U.S. West Texas Intermediate down 4.8 percent at $78.02 at 5:33 a.m. Eastern, as the House vote on an Iran war powers resolution and Israel's new prime minister raised hopes of de-escalation; both contracts were on pace for a fifth negative week in six. CNBC separately reported that the International Energy Agency cut its 2027 global oil supply forecast by 1.3 million barrels a day to 106.9 million, citing attacks on tankers and energy infrastructure in the Middle East and Russia, and said world oil supply fell by 2.3 million barrels a day in November. The IEA said global oil demand is expected to decline by 2.7 million barrels a day in 2026. The U.S. Energy Information Administration's latest Weekly Petroleum Status Report, for the week ended December 4, shows commercial crude stocks at 424.6 million barrels, gasoline at 223.2 million, and distillate at 112.7 million barrels, up 5.9 million on the week but 3.5 percent below a year earlier; the next weekly report is due next week.",
+      "limits": "These are early Friday futures prices and will move during the day. ING strategists said recent attacks have spread from the Strait of Hormuz to ship-to-ship transfer hubs near Fujairah and Sohar. Lower prices do not end supply risk, and no interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+        "label": "CNBC",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "principal-outage-2026-12-11",
+      "factor": "cyber",
+      "title": "Principal retirement account access still offline for a ninth day; some employers announce blackout periods",
+      "status": "developing",
+      "summary": "Principal Financial Group's service update page, last updated December 10, 2026, says it identified suspicious activity late on December 2 and took customer-facing systems offline on December 3 to protect customer data and accounts. It says retirement savings are secure and remain invested, insurance claims are being processed with some possible delay, core trading and asset management functions are operating, it is still working to be able to process retirement account transactions, and it has no confirmed date for full restoration. InvestmentNews reported on December 11 that American Express disclosed in an SEC filing a retirement plan blackout period with no confirmed end date, and that Casey's General Stores, McCormick and First Community Bankshares also announced blackout periods. During a blackout, participants may be unable to change investments, take loans, or receive distributions.",
+      "limits": "Principal has not said whether personal information was affected; its investigation is ongoing. This limits access to retirement accounts at one provider. It is not a loss of savings and not a bank, card, or payment network failure, and no wider U.S. payment disruption was reported.",
+      "source": {
+        "href": "https://www.principal.com/service-update",
+        "label": "Principal Financial Group, service update",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "cyber-command-2026-12-11",
+      "factor": "cyber",
+      "title": "Foreign adversary reportedly hacked two U.S. Cyber Command networks; Defense Department took software platforms offline",
+      "status": "developing",
+      "summary": "NBC News reported on December 10, 2026, citing two people familiar with the incident, that a foreign adversary recently hacked two internal U.S. Cyber Command networks, and that hackers separately attempted to target software platforms the Defense Department uses. Nextgov/FCW reported that Chinese government-linked hackers are suspected, according to one of its sources, and that the Defense Department ordered several software engineering platforms offline last Friday amid hacking attempts on its software supply chain. A Defense Department spokesperson said planned temporary downtimes of some systems have no impact on critical mission capabilities and that the department remains fully operational.",
+      "limits": "The reports rely on anonymous sources, and the government has not confirmed the breach. It is unclear what data, if any, was accessed or whether operations were affected. This is a military and government IT incident, not a disruption of household utilities, fuel, food, or payments.",
+      "source": {
+        "href": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+        "label": "NBC News",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "state-ui-cyber-2026-12-11",
+      "factor": "cyber",
+      "title": "State unemployment portal cyberattacks continue; some states restore service, others remain offline",
+      "status": "developing",
+      "summary": "USA Today reported, updated late on December 10, 2026, that unemployment portals in Kansas, Maryland, Missouri, New Jersey, Texas, and Wisconsin were unavailable when it checked that afternoon, while South Dakota and South Carolina were accessible again after being down on December 9. The New Jersey Department of Labor said more than a dozen state labor departments have been targeted. The U.S. Labor Department said a criminal investigation is open. Texas said core functions, including unemployment benefit payments for eligible claimants, continue, and Wisconsin is taking claims by phone. Missouri said on Thursday evening that its system is operational again. USA Today also reported that a vendor, CGI, took payment processing systems offline in Iowa and Illinois because of suspicious activity, and that Arizona could not correctly issue nearly 40,000 employee paychecks this week because of that outage.",
+      "limits": "Who is behind the attacks, and whether the unemployment and payroll vendor incidents are connected, is not known. These outages can delay some benefit and government payroll payments. They do not affect power, water, fuel, food distribution, or bank and card payments generally.",
+      "source": {
+        "href": "https://www.usatoday.com/story/money/2026/12/10/unemployment-portals-remain-offline/93179643007/",
+        "label": "USA Today",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "shutdown-2026-12-11",
+      "factor": "civil",
+      "title": "Senate set to vote today on House stopgap before tonight's funding deadline",
+      "status": "developing",
+      "summary": "NPR reported on December 11, 2026 that the Senate is expected to vote Friday to extend government funding through March 19, hours before funding runs out at the end of the day, and that lawmakers hope to avoid what would be the third shutdown of 2026. The House passed the narrower stopgap 344 to 74 on Wednesday. Al Jazeera noted that essential services such as air traffic control and Social Security and Medicare payments would continue during a shutdown but could face delays. Polymarket priced a shutdown by December 12 at about 6.5 to 7 percent at about 11:56 UTC on December 11, down from about 16 percent a day earlier.",
+      "limits": "The Senate had not voted when this review was done, so the outcome is not yet known. A short federal shutdown would delay some services and pay but would not by itself cut food, water, power, or fuel supply. Market prices are not forecasts by any official body.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+        "label": "NPR",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "markets-2026-12-11",
+      "factor": "financial",
+      "title": "Stocks fall sharply as inflation stays at 3.7 percent and AI financing worries grow",
+      "status": "confirmed",
+      "summary": "CBS News reported that on Thursday, December 10, 2026 the Dow Jones Industrial Average fell 1,587 points, or 3.1 percent, to close at 49,149, the S&P 500 fell 2.9 percent, and the Nasdaq fell 3 percent, after Labor Department data showed consumer prices up 3.7 percent in November from a year earlier. CBS cited worries about higher interest rates after the Federal Reserve's rate increase and concerns about AI spending, including a paused data center project.",
+      "limits": "A stock market drop affects investment values. It does not change the availability of household food, water, fuel, or power, and no banking or payment disruption was reported.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+        "label": "CBS News",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-11",
+      "factor": "weather",
+      "title": "Northwest and Alaska winter storm warnings; national severe weather quiet",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:56 UTC on December 11, 2026, listed 65 alerts, down from 85 a day earlier, mostly marine: 14 Heavy Freezing Spray Warnings and 13 Storm Warnings, plus 11 Flood Warnings, 8 Winter Storm Warnings, 6 High Wind Warnings, 6 Freeze Watches, 6 Winter Storm Watches, and 1 High Wind Watch. Winter Storm Warnings came from offices in Oregon, Washington, and Alaska, Flood Warnings from offices covering parts of Arizona, Arkansas, Florida, Mississippi, and Washington, High Wind Warnings from Montana, and Freeze Watches from offices in Arizona, California, Florida, and Georgia. The Storm Prediction Center's Day 1 outlook, issued late on December 10 for December 11, forecasts no severe thunderstorm areas nationally. The National Hurricane Center lists no active Atlantic storms. Third-party trackers counted about 25,000 (MassOutage) to about 36,000 (PowerOutage.us) U.S. customers without power early Friday. The U.S. Geological Survey's significant-earthquake feed for the past week lists a magnitude 5.2 quake near Minto, Alaska, and a magnitude 3.7 quake near Hermosa Beach, California, with no reported U.S. damage.",
+      "limits": "Alert counts are a snapshot, not a measure of damage, and many alerts are marine. Outage counts depend on which utility feeds report. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "iran-gulf-2026-12-11",
+      "factor": "geopolitical",
+      "title": "House passes nonbinding Iran war powers resolution; Iran announces new Hormuz restriction from January",
+      "status": "confirmed",
+      "summary": "The House Clerk's roll call shows the House agreed 213 to 208 on December 10, 2026 to H. Con. Res. 126, directing the president to remove U.S. armed forces from hostilities with Iran. CBS News reported it was the fourth such House vote and that the administration has dismissed earlier votes; CNBC noted the concurrent resolution is not binding. Al Jazeera reported on December 11 that Iran's Gulf Strait Authority announced that any ship stopping at Israeli ports from January 1, 2027 will not be allowed through the Strait of Hormuz for up to 24 months, and described the war as at an impasse with competing blockades in the strait. BBC reported that President Trump congratulated Israel's new prime minister, Gadi Eisenkot, whose coalition won a 58 to 50 confidence vote on Thursday.",
+      "limits": "A nonbinding resolution does not end the war or the blockade. Iran's new restriction starts in January and targets ships that call at Israeli ports. No new U.S. strike on Iran or attack on the U.S. homeland was reported. No interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://clerk.house.gov/evs/2026/roll354.xml",
+        "label": "Office of the Clerk, U.S. House of Representatives",
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "id": "russia-ukraine-2026-12-11",
+      "factor": "geopolitical",
+      "title": "Russian strikes hit Ukrainian bridges and power infrastructure; no new Russia-NATO clash reported",
+      "status": "confirmed",
+      "summary": "Al Jazeera reported on December 11, 2026 that Russian drone and missile strikes killed at least 16 people in Ukraine overnight and into Friday, hit a key bridge in Kyiv and power plants, and caused emergency power outages in the Dnipropetrovsk region. It said the strikes came hours after President Putin indicated he has no intention of pursuing a ceasefire, and that a fire broke out at Russia's Baltic export port of Ust-Luga after a Ukrainian drone attack.",
+      "limits": "This is continued fighting in Ukraine. No Russian attack on a NATO member, change in nuclear posture, or effect on U.S. household supplies was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-11",
+      "factor": "geopolitical",
+      "title": "Taiwan reports two Chinese military aircraft sorties in the past day",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported on December 11, 2026 that from 6 a.m. December 10 to 6 a.m. December 11 local time it detected 2 sorties of Chinese military aircraft, 6 navy ships, and 2 official ships around Taiwan, and that both aircraft sorties entered Taiwan's southwestern and southeastern air defense identification zone.",
+      "limits": "Daily counts vary. No blockade or attack was reported.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88454",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-11"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-10",
       "factor": "energy",
@@ -2480,6 +2623,96 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://gasprices.aaa.com/?region=US",
+      "label": "AAA Fuel Prices, national average",
+      "usedFor": "National average gasoline and diesel prices, December 11, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "label": "CNBC",
+      "usedFor": "Brent and WTI crude prices, House Iran war powers vote, and Israel leadership change, December 11, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "label": "CNBC",
+      "usedFor": "IEA December Oil Market Report supply and demand outlook, December 11, 2026."
+    },
+    {
+      "href": "https://www.principal.com/service-update",
+      "label": "Principal Financial Group",
+      "usedFor": "Principal system disruption status, page last updated December 10, 2026."
+    },
+    {
+      "href": "https://www.investmentnews.com/retirement-planning/principal-financial-group-cyberattack-locks-millions-out-of-401k-accounts-for-ninth-day/269435",
+      "label": "InvestmentNews",
+      "usedFor": "Employer retirement plan blackout periods during the Principal outage, December 11, 2026."
+    },
+    {
+      "href": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+      "label": "NBC News",
+      "usedFor": "Reported foreign hack of two U.S. Cyber Command networks, December 10, 2026."
+    },
+    {
+      "href": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/",
+      "label": "Nextgov/FCW",
+      "usedFor": "Suspected attribution and Defense Department software platform shutdowns, December 10, 2026."
+    },
+    {
+      "href": "https://www.usatoday.com/story/money/2026/12/10/unemployment-portals-remain-offline/93179643007/",
+      "label": "USA Today",
+      "usedFor": "State unemployment portal outages and payroll vendor outage, December 10, 2026."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+      "label": "NPR",
+      "usedFor": "Senate vote on the funding extension before the December 11 deadline."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know",
+      "label": "Al Jazeera",
+      "usedFor": "Shutdown deadline and services that continue during a shutdown, December 11, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+      "label": "CBS News",
+      "usedFor": "December 10 stock market decline and November consumer inflation."
+    },
+    {
+      "href": "https://clerk.house.gov/evs/2026/roll354.xml",
+      "label": "Office of the Clerk, U.S. House of Representatives",
+      "usedFor": "House vote on H. Con. Res. 126, Iran war powers, December 10, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+      "label": "CBS News",
+      "usedFor": "House passage of the Iran war powers resolution, December 10, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+      "label": "Al Jazeera",
+      "usedFor": "Iran's announced Hormuz restriction on ships visiting Israeli ports, December 11, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+      "label": "BBC News",
+      "usedFor": "Israel's new prime minister and U.S. reaction, December 11, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+      "label": "Al Jazeera",
+      "usedFor": "Russian strikes on Ukrainian infrastructure, December 11, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88454",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 10 to 11, 2026."
+    },
+    {
+      "href": "https://poweroutage.us/",
+      "label": "PowerOutage.us",
+      "usedFor": "Third-party count of U.S. customers without power, December 11, 2026."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
       "label": "CNBC",
