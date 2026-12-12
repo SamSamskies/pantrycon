@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-11T12:01:00Z",
+  "reviewedAt": "2026-12-12T12:00:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,153 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Friday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 11 was $3.4514 a gallon and diesel $5.3377, both slightly lower than Thursday. Crude fell about 4.6 percent to about $85.75 Brent as political shifts raised hopes of de-escalation, although the IEA cut its 2027 supply outlook because of attacks on tankers and energy infrastructure. The Gulf war remains at an impasse: the House passed a nonbinding resolution to end U.S. involvement, Israel has a new prime minister, and Iran announced a new restriction from January on ships that call at Israeli ports, but no new U.S. strike or U.S. fuel supply interruption was reported. Cyber incidents are spreading across government and financial systems: Principal's customer-facing systems remain offline for a ninth day and some employers declared retirement plan blackouts, a foreign adversary reportedly hacked two U.S. Cyber Command networks, and state unemployment portals in several states are still disrupted. These are developing and can delay account access or benefit payments, but no grid, water, fuel, or general payment outage was reported. The Senate is set to vote today on the House stopgap before tonight's funding deadline, and shutdown odds fell to about 7 percent; a brief lapse would delay services, not cut supplies. Stocks fell sharply Thursday on 3.7 percent inflation, a market move that does not affect supply availability. Weather is mostly Northwest and Alaska winter storm warnings and marine alerts, with no severe thunderstorm threat and roughly 25,000 to 36,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Saturday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 12 was $3.4339 a gallon and diesel $5.3025, both lower again. Brent settled at $84.77 on Friday, its lowest since August, as markets priced in possible de-escalation. The Gulf war is not over: a tanker was struck by a projectile in the Strait of Hormuz and Iran claims a supertanker hit a mine, while the U.S. blockade continues, but no new U.S. strike or U.S. fuel supply interruption was reported. Russia and Ukraine backed holiday ceasefires and a large prisoner exchange, though deadly strikes continued. Cyber incidents keep spreading across public systems: nine state health insurance marketplaces went offline after suspicious activity at a shared vendor, Maryland declared a cyber state of emergency over attacks on unemployment systems, the Labor Department's inspector general is leading a criminal probe, and Principal's retirement transactions are still not processing. These can delay enrollment, benefits, or account access, but no grid, water, fuel, or general payment outage was reported. The Senate passed the stopgap 82 to 14, funding most agencies through March 19, and the president has indicated he will sign it, so shutdown risk has largely passed. A targeted shooting at a Milwaukee Islamic center killed one person; no wider unrest was reported. Weather is mostly Alaska winter storms and marine alerts, with a marginal severe storm risk on the Gulf Coast and about 23,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-12",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages keep easing",
+      "status": "confirmed",
+      "summary": "AAA's national fuel price table, checked early on December 12, 2026, lists the national average for regular gasoline at $3.4339 a gallon, down from $3.4514 a day earlier, $3.4795 a week ago, and $3.9081 a month ago, but above $2.9315 a year ago. The national diesel average is $5.3025 a gallon, down from $5.3377 a day earlier, $5.5139 a week ago, and $6.0977 a month ago, but well above $3.6651 a year ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "crude-2026-12-12",
+      "factor": "energy",
+      "title": "Crude settles at lowest level since August; new tanker strike reported near Hormuz",
+      "status": "confirmed",
+      "summary": "Xinhua and The Business Times (citing Reuters) reported that on Friday, December 11, 2026, February Brent crude settled at $84.77 a barrel, down $5.41 or 6.0 percent, and U.S. West Texas Intermediate for January settled at $77.20, down $4.71 or 5.75 percent. The Business Times said this was the lowest level since August, with both benchmarks on track for a second weekly decline, and cited rising inventories, concern about a slowing U.S. economy, the House Iran war powers vote, and Israel's change of prime minister. An analyst quoted there said markets are pricing in the possibility of peace, not peace itself, and that flows through the Strait of Hormuz have not normalized.",
+      "limits": "Futures prices move daily and are not a measure of U.S. fuel availability. Lower crude prices take time to reach retail prices. No interruption of U.S. fuel deliveries was reported.",
+      "source": {
+        "href": "https://www.businesstimes.com.sg/companies-markets/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
+        "label": "The Business Times (Reuters)",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "aca-marketplace-cyber-2026-12-12",
+      "factor": "cyber",
+      "title": "Nine state health insurance marketplaces offline after suspected cyber incident at a shared vendor",
+      "status": "developing",
+      "summary": "NBC News reported late on December 11, 2026 that at least nine state health insurance marketplace websites were offline or showing emergency maintenance notices, including those for New Jersey, Oregon, Illinois, Minnesota, Georgia, and Virginia, with Nevada and New Mexico also down. The Wall Street Journal identified the common vendor as Vimo, which confirmed the outage to the Journal. The federal Centers for Medicare and Medicaid Services told NBC News it was aware several state-based exchanges were taken offline because of unusual activity and that the federally facilitated exchange remains operational. Most affected states extended enrollment deadlines; Illinois moved its deadline to December 31 and Pennsylvania to December 22.",
+      "limits": "Whether this was a cyberattack, and whether any data was taken, has not been confirmed. This affects online enrollment for health coverage in some states. It does not affect power, water, fuel, food distribution, or bank and card payments.",
+      "source": {
+        "href": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+        "label": "NBC News",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "state-ui-cyber-2026-12-12",
+      "factor": "cyber",
+      "title": "Maryland declares a cyber state of emergency; Labor Department inspector general leads criminal probe of unemployment system attacks",
+      "status": "developing",
+      "summary": "The U.S. Department of Labor said on December 11, 2026 that it and its Office of Inspector General are coordinating with state workforce agencies and federal law enforcement in response to cyberattacks targeting state-administered unemployment insurance systems, that no federal cyber infrastructure has been compromised, and that the inspector general is leading an active criminal investigation. Maryland's governor declared a state of emergency the same day, saying the state's BEACON unemployment system is temporarily offline, that states across the country face coordinated AI-driven cyber incidents, and that the Maryland National Guard's cyber personnel are supporting the response. Maryland urged residents to watch for scams and to use only official state websites.",
+      "limits": "Who is behind the attacks and how many states remain offline is not fully reported. These outages can delay benefit applications and payments. They do not affect power, water, fuel, food distribution, or bank and card payments generally.",
+      "source": {
+        "href": "https://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+        "label": "U.S. Department of Labor",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "principal-outage-2026-12-12",
+      "factor": "cyber",
+      "title": "Principal retirement transactions still not processing in second week; pension and annuity ACH payments restored",
+      "status": "developing",
+      "summary": "Principal Financial Group's service update page, last updated December 11, 2026, says customer-facing systems were taken offline on December 3 after suspicious activity was found late on December 2. It says retirement savings are secure and remain invested, insurance claims are being processed with possible delay, and it is still working to be able to process retirement account transactions. It says payments are going out across its annuity, defined benefit, and pension risk transfer businesses with automated ACH processing restored, while payments that require physical checks remain delayed. Its investigation, including what information was involved, is ongoing.",
+      "limits": "No restoration date was given. This limits account access at one retirement provider. It is not a loss of savings and not a bank, card, or payment network failure.",
+      "source": {
+        "href": "https://www.principal.com/service-update",
+        "label": "Principal Financial Group, service update",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "shutdown-2026-12-12",
+      "factor": "civil",
+      "title": "Senate passes stopgap 82 to 14, funding most agencies through March 19; bill sent to the president",
+      "status": "developing",
+      "summary": "AP reported late on December 11, 2026 that the Senate passed stopgap legislation 82 to 14, averting a shutdown hours before the midnight deadline, and that the bill funds most agencies through March 19 and goes to President Trump, who has indicated he will sign it. Fox News's live coverage, updated early on December 12, said the measure heads to the president's desk to be signed.",
+      "limits": "The sources reviewed did not yet report the signing itself. The president has indicated he will sign. Even a brief lapse would delay some services and pay, not cut food, water, power, or fuel supply.",
+      "source": {
+        "href": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+        "label": "AP News",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "milwaukee-shooting-2026-12-12",
+      "factor": "civil",
+      "title": "Deadly targeted attack at a Milwaukee Islamic center; suspect dead",
+      "status": "confirmed",
+      "summary": "CBS News reported that on December 11, 2026 a 19-year-old gunman killed one person and wounded another outside the Islamic Dawah Center in Milwaukee in what the police chief called a targeted attack on the Muslim community. The suspect was shot by an armed individual and later died. CBS reported, citing law enforcement officials, that his writings indicated anti-Muslim motivation, and that the FBI is working with Milwaukee police.",
+      "limits": "This is a local act of violence with national concern about hate-motivated attacks. No wider unrest or disruption of supplies or services was reported.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+        "label": "CBS News",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-12",
+      "factor": "weather",
+      "title": "Alaska winter storm warnings, marine alerts, and a marginal severe storm risk on the Gulf Coast",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:55 UTC on December 12, 2026, listed 104 alerts, up from 65 a day earlier, mostly marine: 33 Storm Warnings, 15 Heavy Freezing Spray Warnings, and 9 Storm Watches, plus 10 Winter Storm Warnings, 9 Flood Warnings, 6 Winter Storm Watches, 6 High Wind Watches, 6 Freeze Watches, 5 High Wind Warnings, 4 Freeze Warnings, and 1 Flood Watch. Winter Storm Warnings came from offices in Alaska, Winter Storm Watches from Alaska and Washington, Flood Warnings from offices covering parts of Arkansas, Florida, and Arizona, and High Wind Warnings from Wyoming, Alaska, California, and Texas. The Storm Prediction Center's Day 1 outlook for December 12 shows a marginal risk of isolated severe thunderstorms from southeast Texas into southern Louisiana. The National Hurricane Center lists no active Atlantic storms. MassOutage counted 23,468 U.S. customers without power at 11:55 UTC. The U.S. Geological Survey's significant-earthquake feed for the past week lists only a magnitude 5.2 quake near Minto, Alaska, and a magnitude 3.65 quake near Hermosa Beach, California.",
+      "limits": "Alert counts are a snapshot, not a measure of damage, and many alerts are marine. Outage counts depend on which utility feeds report. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "iran-gulf-2026-12-12",
+      "factor": "geopolitical",
+      "title": "Tanker struck by projectile in Strait of Hormuz; Iran claims a supertanker hit a mine",
+      "status": "developing",
+      "summary": "Anadolu Agency reported on December 12, 2026 that the UK Maritime Trade Operations center said an unidentified projectile struck the port side of a tanker sailing outbound through the Strait of Hormuz on Friday, about 15 nautical miles northeast of Khasab, Oman, with all crew safe and no environmental impact reported. Anadolu separately reported that Iran's Revolutionary Guards said a supertanker carrying about 2 million barrels of crude caught fire after hitting a sea mine south of the strait and was abandoned. The U.S. naval blockade of Iranian ports continues.",
+      "limits": "The Revolutionary Guards claim has not been independently confirmed, and UKMTO did not name the vessel or the projectile's origin. No new U.S. strike on Iran, attack on the U.S. homeland, or interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437",
+        "label": "Anadolu Agency",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "russia-ukraine-2026-12-12",
+      "factor": "geopolitical",
+      "title": "Russia and Ukraine back holiday ceasefires and a large prisoner exchange; deadly strikes continue",
+      "status": "developing",
+      "summary": "The Guardian reported that President Trump said on December 11, 2026 that President Putin agreed to ceasefires in Ukraine from December 31 to January 2 and from January 6 to 8, and that Moscow confirmed the agreement. Trump said they also finalized a prisoner exchange, which U.S. envoy Steve Witkoff said would return 3,404 prisoners next week. Ukraine's president backed the truce and said details would be worked out quickly. The same day, a Russian strike on a bus in Zaporizhzhia killed 20 people and a car bomb in Kyiv killed four, including a senior Ukrainian officer.",
+      "limits": "The ceasefires have not started and their terms are still being worked out. No Russian attack on a NATO member or effect on U.S. household supplies was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+        "label": "The Guardian",
+        "asOf": "2026-12-11"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-12",
+      "factor": "geopolitical",
+      "title": "Taiwan reports no Chinese military aircraft in the past day; ships still present",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported that from 6 a.m. December 11 to 6 a.m. December 12, 2026 local time it detected 7 Chinese navy ships and 2 official ships operating around Taiwan and no Chinese military aircraft.",
+      "limits": "Daily counts vary. No blockade or attack was reported.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88457",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-12"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-11",
       "factor": "energy",
@@ -2623,6 +2766,66 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.businesstimes.com.sg/companies-markets/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
+      "label": "The Business Times (Reuters)",
+      "usedFor": "Brent and WTI settlements and market drivers, December 11, 2026."
+    },
+    {
+      "href": "https://english.news.cn/20261212/74d7b74d5f1b4579a69ae9e45a609256/c.html",
+      "label": "Xinhua",
+      "usedFor": "WTI and Brent settlement prices, December 11, 2026."
+    },
+    {
+      "href": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "label": "NBC News",
+      "usedFor": "State health insurance marketplace outages tied to a shared vendor, December 11, 2026."
+    },
+    {
+      "href": "https://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+      "label": "U.S. Department of Labor",
+      "usedFor": "Statement and criminal investigation on cyberattacks against state unemployment systems, December 11, 2026."
+    },
+    {
+      "href": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "label": "Office of the Governor of Maryland",
+      "usedFor": "Maryland cyber state of emergency and BEACON outage, December 11, 2026."
+    },
+    {
+      "href": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+      "label": "AP News",
+      "usedFor": "Senate passage of the stopgap through March 19, December 11, 2026."
+    },
+    {
+      "href": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26",
+      "label": "Fox News",
+      "usedFor": "Status of the stopgap awaiting the president's signature, December 12, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+      "label": "CBS News",
+      "usedFor": "Milwaukee Islamic center shooting, December 11, 2026."
+    },
+    {
+      "href": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437",
+      "label": "Anadolu Agency",
+      "usedFor": "UKMTO report of a tanker struck in the Strait of Hormuz, December 12, 2026."
+    },
+    {
+      "href": "https://aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+      "label": "Anadolu Agency",
+      "usedFor": "Iran's Revolutionary Guards claim of a mine strike on a supertanker, December 12, 2026."
+    },
+    {
+      "href": "https://www.theguardian.com/world/2026/dec/12/ukraine-war-briefing-putin-agrees-to-holiday-ceasefire-and-prisoner-swap-in-constructive-trump-call",
+      "label": "The Guardian",
+      "usedFor": "Holiday ceasefires, prisoner exchange, and strikes in Ukraine, December 11, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88457",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 11 to 12, 2026."
+    },
     {
       "href": "https://gasprices.aaa.com/?region=US",
       "label": "AAA Fuel Prices, national average",
