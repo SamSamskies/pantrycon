@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-12T12:00:00Z",
+  "reviewedAt": "2026-12-13T11:58:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Saturday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 12 was $3.4339 a gallon and diesel $5.3025, both lower again. Brent settled at $84.77 on Friday, its lowest since August, as markets priced in possible de-escalation. The Gulf war is not over: a tanker was struck by a projectile in the Strait of Hormuz and Iran claims a supertanker hit a mine, while the U.S. blockade continues, but no new U.S. strike or U.S. fuel supply interruption was reported. Russia and Ukraine backed holiday ceasefires and a large prisoner exchange, though deadly strikes continued. Cyber incidents keep spreading across public systems: nine state health insurance marketplaces went offline after suspicious activity at a shared vendor, Maryland declared a cyber state of emergency over attacks on unemployment systems, the Labor Department's inspector general is leading a criminal probe, and Principal's retirement transactions are still not processing. These can delay enrollment, benefits, or account access, but no grid, water, fuel, or general payment outage was reported. The Senate passed the stopgap 82 to 14, funding most agencies through March 19, and the president has indicated he will sign it, so shutdown risk has largely passed. A targeted shooting at a Milwaukee Islamic center killed one person; no wider unrest was reported. Weather is mostly Alaska winter storms and marine alerts, with a marginal severe storm risk on the Gulf Coast and about 23,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 13 was $3.4228 a gallon and diesel $5.2756, both lower again. Cyber disruption of public services widened in one way and eased in another: Social Security suspended its data connections with state unemployment systems, which could delay new benefit claims, and unemployment systems in at least four states were still offline, while six of nine state health insurance marketplaces came back online. Principal is still limiting retirement account access. None of this was reported to affect power, water, fuel, or general payments. Iran's Revolutionary Guards claim three more tankers hit mines in the Strait of Hormuz; this is unverified, and no new U.S. strike or U.S. fuel supply interruption was reported. The G20 meets near Miami Monday and Tuesday, with Putin expected by video and holiday ceasefires in Ukraine not yet in force. Federal funding runs through March 19, and nationwide rallies over a New York subway killing were reported without unrest. Weather is the main near-term watch: a slight risk of severe storms with a few tornadoes for central Florida today and Monday, and a marginal risk Tuesday, plus Western and Alaska winter storms. About 32,000 customers were without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-13",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages ease again",
+      "status": "confirmed",
+      "summary": "AAA's national fuel price table, checked early on December 13, 2026, lists the national average for regular gasoline at $3.4228 a gallon, down from $3.4339 a day earlier, $3.4796 a week ago, and $3.8724 a month ago, but above $2.9167 a year ago. The national diesel average is $5.2756 a gallon, down from $5.3025 a day earlier, $5.4939 a week ago, and $6.0640 a month ago, but well above $3.6554 a year ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary. Crude futures did not trade over the weekend, so the latest settlement is still Friday's.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-13"
+      }
+    },
+    {
+      "id": "ssa-state-ui-2026-12-13",
+      "factor": "cyber",
+      "title": "Social Security suspends data connections with state unemployment systems; at least four states' systems still offline",
+      "status": "developing",
+      "summary": "AP reported on December 12, 2026 that the Social Security Administration temporarily suspended computer connections with state unemployment insurance systems as a preventive step amid the wave of cyberattacks on state systems. An SSA spokesperson said the agency is looking for ways to restore access for state systems that were not hit or are confirmed secure. AP said the move could make it harder for some people, especially new claimants, to get benefits, and that unemployment systems remained offline in at least four states, Kansas, Maryland, Missouri, and Texas, as of Saturday afternoon, while New Jersey's and Wisconsin's had returned. The Kansas Department of Labor said on December 12 that its system has been closed to the public since December 8 with no return date, and that claimants will not lose benefits they are otherwise eligible for.",
+      "limits": "How long the SSA suspension lasts, and how each state will verify new claims meanwhile, was not reported. The effect is delayed unemployment benefits, mainly for new claims. No effect on Social Security payments, power, water, fuel, food distribution, or bank and card payments was reported.",
+      "source": {
+        "href": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+        "label": "AP News",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "aca-marketplace-cyber-2026-12-13",
+      "factor": "cyber",
+      "title": "Six of nine state health insurance marketplaces restored; Illinois, Nevada, and Pennsylvania still offline",
+      "status": "developing",
+      "summary": "NBC News, in a report updated on the afternoon of December 12, 2026, quoted the shared vendor Vimo as saying it had restored service to the state health insurance exchanges in Georgia, Minnesota, New Jersey, New Mexico, Oregon, and Virginia and was working with the exchanges in Illinois, Nevada, and Pennsylvania to set restoration timelines. Georgia's insurance commissioner said on December 12 that the Georgia Access portal was fully operational again, that it had not been attacked and was shut down preemptively, and that its enrollment deadline for January coverage stays extended to December 22. CMS told NBC News the federally facilitated exchange remains operational.",
+      "limits": "Whether this was a cyberattack, and whether any data was taken, has not been confirmed. This affects online enrollment for health coverage in three states. It does not affect power, water, fuel, food distribution, or bank and card payments.",
+      "source": {
+        "href": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+        "label": "NBC News",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "principal-outage-2026-12-13",
+      "factor": "cyber",
+      "title": "Principal still limiting account access; some disability payments resume and payroll contributions accepted",
+      "status": "developing",
+      "summary": "Principal Financial Group's service update page, last updated December 12, 2026, says customer-facing systems were taken offline on December 3 after suspicious activity was found late on December 2. It says retirement savings are secure and remain invested, insurance claims are being processed and paid, including some disability payments that were temporarily interrupted, automated ACH processing is restored across its annuity, defined benefit, and pension risk transfer businesses, payroll contributions can be submitted through one file-transfer connection, and its custody business is processing ACH and wire transactions as scheduled. It says access to some services remains limited, payments requiring physical checks remain delayed, and its investigation, including what information was involved, is ongoing.",
+      "limits": "No restoration date was given. This limits account access at one retirement provider. It is not a loss of savings and not a bank, card, or payment network failure.",
+      "source": {
+        "href": "https://www.principal.com/service-update",
+        "label": "Principal Financial Group, service update",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "shutdown-2026-12-13",
+      "factor": "civil",
+      "title": "Funding through March 19 in place; president says there will be no shutdown",
+      "status": "confirmed",
+      "summary": "BBC News reported, in an article updated December 12, 2026, that the Senate voted 82 to 14 late on Friday to approve a spending package already passed by the House, funding most federal agencies until March 19, and that President Trump told reporters on Saturday the government would remain funded and that there will be no shutdown.",
+      "limits": "The sources reviewed quote the president but do not describe the signing itself. Even a brief lapse would have delayed some services and pay, not cut food, water, power, or fuel supply.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+        "label": "BBC News",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "liang-rallies-2026-12-13",
+      "factor": "civil",
+      "title": "Rallies in dozens of U.S. cities after New York subway killing of a Chinese immigrant chef",
+      "status": "confirmed",
+      "summary": "BBC News reported that on Saturday, December 12, 2026, people marched across the U.S. to protest the killing of chef Liang Jie Cai, who died after an assault on a New York City subway platform on November 25. It said a nonprofit organized more than 100 rallies in at least 84 cities across 45 states and Canada, and that his family called for unity.",
+      "limits": "The source reviewed describes rallies and vigils, not violence or disruption of services or supplies. This is not a sign of wider unrest.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+        "label": "BBC News",
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-13",
+      "factor": "weather",
+      "title": "Multi-day severe storm and tornado risk for Florida; winter storms in the West and Alaska",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:55 UTC on December 13, 2026, listed 85 alerts, down from 104 a day earlier: 14 Heavy Freezing Spray Warnings, 13 Winter Storm Warnings, 11 Storm Watches, 10 Flood Warnings, 8 High Wind Warnings, 8 Freeze Warnings, 8 Storm Warnings, 5 Flood Watches, 3 Freeze Watches, 2 Special Marine Warnings, 2 Winter Storm Watches, and 1 High Wind Watch. Winter Storm Warnings came from offices in New Mexico, Alaska, Montana, Oregon, and Washington, and Flood Warnings from offices covering parts of Florida, Arkansas, and Arizona. The Storm Prediction Center's Day 1 outlook for December 13 shows a slight risk of severe storms over much of the central Florida Peninsula, with damaging winds and a few tornadoes possible, and from eastern Texas into western Louisiana, with large hail. Its Day 2 outlook shows a slight risk across portions of Florida on Monday with damaging winds and a few tornadoes, possibly strong, and its Day 3 outlook a marginal risk for South Florida through Tuesday afternoon. The National Hurricane Center lists no active Atlantic storms. MassOutage counted 32,193 U.S. customers without power at 11:50 UTC. The U.S. Geological Survey's significant-earthquake feed for the past week lists only a magnitude 5.2 quake near Minto, Alaska, and a magnitude 3.65 quake near Hermosa Beach, California.",
+      "limits": "Outlooks are forecasts, not confirmed damage. Alert counts are a snapshot, and many alerts are marine. Outage counts depend on which utility feeds report. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-13"
+      }
+    },
+    {
+      "id": "iran-gulf-2026-12-13",
+      "factor": "geopolitical",
+      "title": "Iran claims three more tankers hit mines in the Strait of Hormuz despite U.S. air escort",
+      "status": "developing",
+      "summary": "Al Arabiya reported on December 13, 2026 that Iran's Revolutionary Guards said three tankers struck naval mines and caught fire in the Strait of Hormuz since Saturday night despite being escorted by U.S. military aircraft, one in the eastern part of the strait and two north of Ghannam Island off Oman, and claimed the U.S. military lost another MQ-9 drone overnight. Al Arabiya said the claims could not be independently verified, that international maritime authorities have not corroborated similar earlier claims, and that a Joint Maritime Information Center advisory on Thursday said commercial traffic through the strait remained significantly below prewar levels and the U.S. continued to enforce its naval blockade of Iranian ports.",
+      "limits": "These are Revolutionary Guards claims; the vessels were not identified and the incidents were not confirmed by independent maritime authorities in the sources reviewed. No new U.S. strike on Iran, attack on the U.S. homeland, or interruption of U.S. fuel supply was reported.",
+      "source": {
+        "href": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+        "label": "Al Arabiya",
+        "asOf": "2026-12-13"
+      }
+    },
+    {
+      "id": "g20-russia-ukraine-2026-12-13",
+      "factor": "geopolitical",
+      "title": "G20 summit in Miami Monday and Tuesday; Trump says Putin will join by video",
+      "status": "developing",
+      "summary": "Al Jazeera reported on December 13, 2026 that President Trump said Russian President Putin will join the Group of 20 summit by video, with Foreign Minister Lavrov attending in person, and that there was no immediate confirmation from Moscow. Trump is hosting the summit on Monday and Tuesday at his Doral resort near Miami, where leaders are expected to discuss the war in Ukraine, trade, and energy, followed by a dinner with Chinese President Xi on Tuesday. Ukraine's president welcomed the planned holiday ceasefires and said the largest prisoner exchange of the war should happen soon, but criticized Ukraine's exclusion from the summit. Saudi Arabia's crown prince canceled his trip as his country faces near-daily Houthi attacks.",
+      "limits": "A summit is diplomacy, not a ceasefire in force; the holiday ceasefires have not started. No Russian attack on a NATO member or effect on U.S. household supplies was found in the sources reviewed.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-13"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-13",
+      "factor": "geopolitical",
+      "title": "Taiwan again reports no Chinese military aircraft in the past day; ships still present",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported that from 6 a.m. December 12 to 6 a.m. December 13, 2026 local time it detected 7 Chinese navy ships and 1 official ship operating around Taiwan and no Chinese military aircraft.",
+      "limits": "Daily counts vary. No blockade or attack was reported.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88460",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-13"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-12",
       "factor": "energy",
@@ -2766,6 +2896,56 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+      "label": "AP News",
+      "usedFor": "Social Security suspension of connections with state unemployment systems and states still offline, December 12, 2026."
+    },
+    {
+      "href": "https://content.govdelivery.com/accounts/KSOG/bulletins/4362b53",
+      "label": "Kansas Office of the Governor",
+      "usedFor": "Kansas Department of Labor update on its unemployment system outage, December 12, 2026."
+    },
+    {
+      "href": "https://oci.georgia.gov/press-releases/2026-12-12/georgia-access-portal-fully-operational-following-security-enhancements",
+      "label": "Georgia Office of the Commissioner of Insurance",
+      "usedFor": "Georgia Access marketplace restored, December 12, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "label": "BBC News",
+      "usedFor": "Stopgap funding through March 19 and president's statement on no shutdown, December 12, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+      "label": "BBC News",
+      "usedFor": "Nationwide rallies after the New York subway killing of a chef, December 12, 2026."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day2otlk.html",
+      "label": "NOAA Storm Prediction Center, Day 2",
+      "usedFor": "Day 2 convective outlook for Florida, December 14, 2026."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day3otlk.html",
+      "label": "NOAA Storm Prediction Center, Day 3",
+      "usedFor": "Day 3 convective outlook for South Florida, December 15, 2026."
+    },
+    {
+      "href": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+      "label": "Al Arabiya",
+      "usedFor": "Revolutionary Guards claim of three tankers hitting mines in the Strait of Hormuz, December 13, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
+      "label": "Al Jazeera",
+      "usedFor": "G20 summit plans and Putin video participation, December 13, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88460",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 12 to 13, 2026."
+    },
     {
       "href": "https://www.businesstimes.com.sg/companies-markets/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
       "label": "The Business Times (Reuters)",
