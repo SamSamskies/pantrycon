@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-13T11:58:00Z",
+  "reviewedAt": "2026-12-14T11:58:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Sunday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 13 was $3.4228 a gallon and diesel $5.2756, both lower again. Cyber disruption of public services widened in one way and eased in another: Social Security suspended its data connections with state unemployment systems, which could delay new benefit claims, and unemployment systems in at least four states were still offline, while six of nine state health insurance marketplaces came back online. Principal is still limiting retirement account access. None of this was reported to affect power, water, fuel, or general payments. Iran's Revolutionary Guards claim three more tankers hit mines in the Strait of Hormuz; this is unverified, and no new U.S. strike or U.S. fuel supply interruption was reported. The G20 meets near Miami Monday and Tuesday, with Putin expected by video and holiday ceasefires in Ukraine not yet in force. Federal funding runs through March 19, and nationwide rallies over a New York subway killing were reported without unrest. Weather is the main near-term watch: a slight risk of severe storms with a few tornadoes for central Florida today and Monday, and a marginal risk Tuesday, plus Western and Alaska winter storms. About 32,000 customers were without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Monday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 14 was $3.4171 a gallon and diesel $5.2403, both lower again, though crude rebounded Monday from four-month lows, with Brent near $86. The Gulf war flared again: Iran's Revolutionary Guards claim a missile and drone strike on a U.S.-linked communications center at Kuwait's Ali Al Salem air base, which they call retaliation for a U.S. strike on an Iranian island, and a tanker leaving the Strait of Hormuz was hit by an unknown projectile and caught fire. U.S. Central Command rejected Iran's separate claims of five tankers hitting mines, and the U.S. blockade of Iranian ports continues. No ordered attack on the United States and no U.S. fuel supply interruption was reported. A multi-region Microsoft Azure storage failure and a Meta outage disrupted online services for hours; both were resolved and neither was a cyberattack. Maryland's unemployment portal is still offline, while Pennsylvania's health marketplace came back online. The UK blamed Russia's FSB for a limited June cyberattack on its energy sector, a reminder of state interest in energy systems. The G20 summit opens near Miami under heavy security, with peaceful demonstrations. Weather is the main near-term watch: tornado watches for central and northern Florida this morning, high winds in New England, and winter storms in the West and Alaska. About 70,000 customers were without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-14",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages ease for another day",
+      "status": "confirmed",
+      "summary": "AAA's national fuel price table, checked early on December 14, 2026, lists the national average for regular gasoline at $3.4171 a gallon, down from $3.4228 a day earlier, $3.4789 a week ago, and $3.8406 a month ago, but above $2.9099 a year ago. The national diesel average is $5.2403 a gallon, down from $5.2756 a day earlier, $5.4609 a week ago, and $6.0366 a month ago, but well above $3.6467 a year ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "oil-rebound-2026-12-14",
+      "factor": "energy",
+      "title": "Crude rebounds from four-month lows on new Gulf attacks",
+      "status": "confirmed",
+      "summary": "Reuters, via CNA, reported that at 10:35 GMT on December 14, 2026 Brent crude futures were up $1.18 at $85.95 a barrel and U.S. West Texas Intermediate was up $1.04 at $78.24, after both benchmarks fell on Friday to their lowest levels since August with weekly losses of more than 7 percent. An analyst cited continued attacks in the Middle East, including on energy infrastructure, for the rebound. Reuters also noted the International Energy Agency said on Friday it now expects a smaller oil surplus in 2027 than previously forecast.",
+      "limits": "Intraday prices move quickly and are not settlements. Crude prices affect fuel costs with a lag; they do not by themselves indicate a U.S. fuel shortage.",
+      "source": {
+        "href": "https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
+        "label": "CNA (Reuters)",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "iran-kuwait-2026-12-14",
+      "factor": "geopolitical",
+      "title": "Iran's Revolutionary Guards claim strike on U.S.-linked communications center at Kuwait air base",
+      "status": "developing",
+      "summary": "Al Jazeera, citing Iran's state news agency IRNA, AFP, and AP, reported on December 14, 2026 that Iran's Revolutionary Guards said they launched missiles and drones at Kuwait's Ali Al Salem air base, targeting a communications center they say guides U.S. drones supporting oil shipments through the Strait of Hormuz. The Guards said this was retaliation for an unsuccessful U.S. air strike on a telecommunications tower on Iran's Hengam Island late on December 13. Kuwait's army said its air defenses were intercepting hostile drones, and Kuwait's Foreign Ministry condemned repeated Iranian attacks and said it reserves the right to self-defense. Al Jazeera said it was the first strike on Kuwait since a deadly attack blamed on Iran last month, that the U.S. had not yet commented, and that the U.S. naval blockade of Iranian ports continues.",
+      "limits": "Damage and casualties at the base have not been independently confirmed, and the U.S. had not commented on the claimed Hengam Island strike. This is a regional military exchange, not an ordered attack on the United States, and no U.S. fuel supply interruption was reported.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "hormuz-tanker-2026-12-14",
+      "factor": "geopolitical",
+      "title": "Tanker hit by unknown projectile leaving the Strait of Hormuz; U.S. rejects Iranian mine claims",
+      "status": "developing",
+      "summary": "The EU naval force's maritime security center reported that at about 00:05 UTC on December 14, 2026, a tanker on an outbound transit of the Strait of Hormuz was struck on its starboard side by an unknown projectile about 11 nautical miles northeast of Limah, Oman, causing a fire on board, with no casualties reported and environmental impact unknown. Separately, Iran's Revolutionary Guards navy claimed on December 13 that five tankers hit naval mines in the strait. According to The National, U.S. Central Command dismissed those claims as false and said the primary transit routes were cleared of mines earlier this year and remain clear.",
+      "limits": "The vessel was not named and who fired the projectile is not known. The Iranian mine claims remain unverified and are disputed by the U.S. military.",
+      "source": {
+        "href": "https://mscio.eu/alerts/251",
+        "label": "EU Naval Force MSCIO",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "azure-meta-outage-2026-12-14",
+      "factor": "cyber",
+      "title": "Global Microsoft Azure storage failure and Meta outage resolved; no cyberattack found",
+      "status": "confirmed",
+      "summary": "Microsoft's Azure status history says that between about 17:20 UTC on December 13 and 04:30 UTC on December 14, 2026, a subset of Azure Storage infrastructure across multiple regions failed, disrupting dependent services such as virtual machines and databases. Microsoft said it found no evidence of a cybersecurity event and traced the failures to a server management software component showing memory corruption; it paused deployments and restored service. The BBC reported that the outage forced India's largest airline to cancel more than 280 flights. Separately, the BBC reported that a Meta outage took down Instagram, Facebook, and WhatsApp for several hours early on December 14 in several countries including the U.S., and that Meta said a technical issue was resolved.",
+      "limits": "Both incidents were resolved by the time of this review. Microsoft is still investigating the exact trigger. No effect on U.S. power, water, fuel, food distribution, or bank and card payment networks was reported.",
+      "source": {
+        "href": "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8",
+        "label": "Microsoft Azure status history",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "state-ui-cyber-2026-12-14",
+      "factor": "cyber",
+      "title": "Maryland unemployment portal still offline; Pennsylvania health marketplace restored",
+      "status": "developing",
+      "summary": "WUSA9 reported on the morning of December 14, 2026 that Maryland's unemployment insurance portal remains offline three days after the governor declared a cyber state of emergency, that no new claims can be filed online, that about 90 percent of current claimants had completed weekly recertification and would be paid, and that there is no restoration timeline. Maryland's Labor Department says new claims will be backdated once possible. Pennsylvania's health insurance marketplace, Pennie, said its enrollment platform came back online with full functionality on the evening of December 13, with no indication so far that consumer data was affected, and extended its January coverage deadline to December 22. Social Security's suspension of data connections with state unemployment systems, reported on December 12, had no reported end date.",
+      "limits": "No single official list of affected states exists, and other states' status was not rechecked for this review. The effect is delayed unemployment benefits and enrollment, not a loss of power, water, fuel, food distribution, or general payments.",
+      "source": {
+        "href": "https://www.wusa9.com/article/tech/maryland-unemployment-site-still-down-cyberattack/65-5bb66c62-0935-4e7d-9dae-672b9bf151dc",
+        "label": "WUSA9",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "uk-russia-cyber-2026-12-14",
+      "factor": "cyber",
+      "title": "UK attributes June cyberattack on its energy sector to Russia's FSB",
+      "status": "confirmed",
+      "summary": "Al Jazeera, citing AFP and AP, reported on December 14, 2026 that the UK Prime Minister's Office said Russia's FSB almost certainly carried out an offensive cyberattack against a target in Britain's energy sector in June, the first known attack of its kind by the Russian state against the UK, with limited impact and no threat to UK energy supply. The UK sanctioned FSB Centre 16 and said it was likely also behind a December 2025 attack on Poland's energy system. A declassified UK assessment said Russia is likely to intensify hybrid attacks in Europe in 2027.",
+      "limits": "This concerns the UK, not the United States, and the attack had limited impact. It is a signal of state-backed interest in energy infrastructure, not a U.S. grid incident.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-14",
+      "factor": "weather",
+      "title": "Tornado watches for central and northern Florida; high winds in New England and winter storms in the West and Alaska",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and updated at 11:54 UTC on December 14, 2026, listed 118 alerts, including 29 Storm Warnings and 15 Heavy Freezing Spray Warnings, mostly marine and Alaska, 13 Flood Watches, 12 Flood Warnings, 9 High Wind Warnings, 8 Winter Storm Warnings, and 7 Tornado Watch alerts. Tornado watches run until noon Eastern time for counties around Tampa Bay, Orlando, and north-central Florida. High Wind Warnings cover eastern Massachusetts, Rhode Island, coastal Maine, Montana, and southeast Alaska, and Winter Storm Warnings cover parts of southwest Missouri, Oregon, Washington, and Alaska. The Storm Prediction Center's Day 1 outlook shows a slight risk of severe storms across much of the northern and central Florida Peninsula, with damaging gusts and a few tornadoes, and some risk from eastern Alabama into the Appalachian plateaus; Day 2 shows a marginal risk for South Florida on Tuesday, and Day 3 no thunderstorm areas. The National Hurricane Center lists no active Atlantic storms. MassOutage counted 70,338 U.S. customers without power at 11:50 UTC, led by Florida with about 14,000.",
+      "limits": "Outlooks are forecasts, not confirmed damage. Alert counts are a snapshot, and many alerts are marine. Outage counts depend on which utility feeds report; MassOutage's chart showed a brief spike late on December 13 that fell back within about an hour and was not corroborated by any reported event. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "g20-doral-2026-12-14",
+      "factor": "civil",
+      "title": "G20 summit opens near Miami under heavy security; demonstrations peaceful so far",
+      "status": "confirmed",
+      "summary": "The City of Doral says the G20 Leaders' Summit runs December 14 to 15 at Trump National Doral Miami, with significant road closures, security measures, and access restrictions. CBS Miami reported two demonstrations in Miami-Dade County on December 13, and Newsweek reported police expected about 600 protesters from six groups. No unrest was reported. The UK prime minister said he would call out Russia's invasion of Ukraine if Putin joins by video.",
+      "limits": "Disruption is local traffic and security restrictions in one metro area. It does not affect national supply of food, water, fuel, or power.",
+      "source": {
+        "href": "https://www.cityofdoral.com/News-articles/G20-Leaders-Summit-What-Doral-Residents-and-Businesses-Need-to-Know",
+        "label": "City of Doral",
+        "asOf": "2026-12-14"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-14",
+      "factor": "geopolitical",
+      "title": "Taiwan reports light Chinese military air activity",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported 3 sorties of Chinese military aircraft, 6 navy ships, and 1 official ship operating around Taiwan in the 24 hours to 6 a.m. local time on December 14, 2026, with all 3 sorties entering Taiwan's northern and southwestern air defense identification zone.",
+      "limits": "This is routine-level activity by recent standards and is reported by one side only.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88462",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-14"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-13",
       "factor": "energy",
@@ -2896,6 +3026,86 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
+      "label": "CNA (Reuters)",
+      "usedFor": "Brent and WTI intraday prices and market drivers, December 14, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+      "label": "Al Jazeera",
+      "usedFor": "Revolutionary Guards claimed strike on Ali Al Salem air base in Kuwait and Kuwait's response, December 14, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+      "label": "Al Jazeera",
+      "usedFor": "Context on the Kuwait strike, Hengam Island, and the continuing U.S. blockade of Iranian ports, December 14, 2026."
+    },
+    {
+      "href": "https://mscio.eu/alerts/251",
+      "label": "EU Naval Force MSCIO",
+      "usedFor": "Tanker struck by unknown projectile in the Strait of Hormuz, December 14, 2026."
+    },
+    {
+      "href": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+      "label": "The National",
+      "usedFor": "U.S. Central Command rejection of Iranian mine claims, December 14, 2026."
+    },
+    {
+      "href": "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8",
+      "label": "Microsoft Azure status history",
+      "usedFor": "Multi-region Azure Storage failure and cause, December 13 to 14, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+      "label": "BBC News",
+      "usedFor": "Airline cancellations from the Microsoft Azure outage, December 14, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+      "label": "BBC News",
+      "usedFor": "Meta outage affecting Instagram, Facebook, and WhatsApp, December 14, 2026."
+    },
+    {
+      "href": "https://www.wusa9.com/article/tech/maryland-unemployment-site-still-down-cyberattack/65-5bb66c62-0935-4e7d-9dae-672b9bf151dc",
+      "label": "WUSA9",
+      "usedFor": "Maryland unemployment portal still offline, December 14, 2026."
+    },
+    {
+      "href": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+      "label": "Maryland Department of Labor",
+      "usedFor": "Maryland unemployment portal outage details and claims guidance, December 12, 2026."
+    },
+    {
+      "href": "https://agency.pennie.com/pennie-system-has-been-restored-following-a-cyber-security-incident-deadline-to-enroll-for-1-1-coverage-has-been-extended-to-12-22/",
+      "label": "Pennie (Pennsylvania Health Insurance Exchange Authority)",
+      "usedFor": "Pennsylvania health marketplace restored, December 13, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "label": "Al Jazeera",
+      "usedFor": "UK attribution of a June energy-sector cyberattack to Russia's FSB, December 14, 2026."
+    },
+    {
+      "href": "https://www.cityofdoral.com/News-articles/G20-Leaders-Summit-What-Doral-Residents-and-Businesses-Need-to-Know",
+      "label": "City of Doral",
+      "usedFor": "G20 summit dates, road closures, and security restrictions, December 14 to 15, 2026."
+    },
+    {
+      "href": "https://www.cbsnews.com/miami/news/g20-summit-draws-demonstrations-miami-dade-ai-regulations-ukrainian-children/",
+      "label": "CBS Miami",
+      "usedFor": "G20 demonstrations in Miami-Dade County, December 13, 2026."
+    },
+    {
+      "href": "https://www.newsweek.com/trump-g20-summit-miami-security-protests-road-closures-12821071",
+      "label": "Newsweek",
+      "usedFor": "Expected G20 protest numbers and security in Miami-Dade County, December 14, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88462",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 13 to 14, 2026."
+    },
     {
       "href": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
       "label": "AP News",
