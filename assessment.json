@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-14T11:58:00Z",
+  "reviewedAt": "2026-12-15T16:05:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,140 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Monday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 14 was $3.4171 a gallon and diesel $5.2403, both lower again, though crude rebounded Monday from four-month lows, with Brent near $86. The Gulf war flared again: Iran's Revolutionary Guards claim a missile and drone strike on a U.S.-linked communications center at Kuwait's Ali Al Salem air base, which they call retaliation for a U.S. strike on an Iranian island, and a tanker leaving the Strait of Hormuz was hit by an unknown projectile and caught fire. U.S. Central Command rejected Iran's separate claims of five tankers hitting mines, and the U.S. blockade of Iranian ports continues. No ordered attack on the United States and no U.S. fuel supply interruption was reported. A multi-region Microsoft Azure storage failure and a Meta outage disrupted online services for hours; both were resolved and neither was a cyberattack. Maryland's unemployment portal is still offline, while Pennsylvania's health marketplace came back online. The UK blamed Russia's FSB for a limited June cyberattack on its energy sector, a reminder of state interest in energy systems. The G20 summit opens near Miami under heavy security, with peaceful demonstrations. Weather is the main near-term watch: tornado watches for central and northern Florida this morning, high winds in New England, and winter storms in the West and Alaska. About 70,000 customers were without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Tuesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 15 was $3.3967 a gallon and diesel $5.2166, both lower again, and crude slipped back toward last week's four-month lows on expectations of a surplus next year, with Brent near $83. Shipping attacks in the Strait of Hormuz continued: the UK maritime agency reported four ships struck on Monday, including a Qatari LNG carrier, while Iran claims more tankers hit mines, which the U.S. disputes. An Iranian official said forces were told to strike U.S. ships that come too close, and the U.S. blockade of Iranian ports continues. No ordered attack on the United States and no U.S. fuel supply interruption was reported. Cyber disruption of state government widened: news reports now count more than two dozen affected states, Connecticut shut down its unemployment system, and a cybersecurity incident at vendor CGI has taken state finance and payroll systems offline in several states, though Utah says paychecks will go out on time. These delay benefits and state payments; none was reported to affect power, water, fuel, or general payments. Russia and Ukraine began their largest prisoner exchange, and Russia confirmed short holiday truces. Overnight winds knocked out power to tens of thousands in New England, mostly restored by morning; today brings only a marginal severe-storm risk for southeast Florida and the Mid-Atlantic. About 71,000 customers were without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-15",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages keep falling",
+      "status": "confirmed",
+      "summary": "AAA's national fuel price table, checked early on December 15, 2026, lists the national average for regular gasoline at $3.3967 a gallon, down from $3.4171 a day earlier, $3.4596 a week ago, and $3.8242 a month ago, but above $2.9058 a year ago. The national diesel average is $5.2166 a gallon, down from $5.2403 a day earlier, $5.4413 a week ago, and $6.0198 a month ago, but well above $3.6321 a year ago. AAA's headline says pump prices continue falling but remain higher than last year.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "oil-surplus-2026-12-15",
+      "factor": "energy",
+      "title": "Crude slips again on surplus expectations despite Saudi output cut and Gulf attacks",
+      "status": "confirmed",
+      "summary": "Reuters, via CNBC, reported on December 15, 2026 that Brent crude futures were down 1.9 percent at $83.19 a barrel and U.S. crude down 1.7 percent at $76.18, after both hit their lowest levels since early August last week. Traders cited expectations of a global supply surplus next year. An OPEC report showed Saudi Arabia cut output by more than 10 percent in November as attacks on tankers around the Strait of Hormuz continued, and the Saudi energy minister said OPEC+ would not set production quotas until security problems disrupting exports are resolved. One analyst said refined products, especially distillates, remain comparatively scarce.",
+      "limits": "Intraday prices move quickly and are not settlements. Lower crude prices ease cost pressure with a lag; they do not by themselves show anything about physical U.S. fuel supply.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+        "label": "CNBC (Reuters)",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "hormuz-attacks-2026-12-15",
+      "factor": "geopolitical",
+      "title": "More ships struck in the Strait of Hormuz, including a Qatari LNG carrier; Iran claims more mine strikes",
+      "status": "developing",
+      "summary": "ABC News reported on December 15, 2026 that the UK Maritime Trade Operations centre (UKMTO) issued alerts bringing confirmed attacks on ships in the Strait of Hormuz to four on December 14 and two on December 13. The latest targeted a bulk carrier and a liquefied natural gas tanker off Oman; the LNG tanker's crew was safe and an engine-room fire broke out. Qatar's Nakilat confirmed its LNG carrier Al Kharsaah was hit and damaged by an unidentified object on December 14. Anadolu reported that Iran's Revolutionary Guards navy claimed two more tankers hit naval mines and caught fire overnight, after Iranian claims of eight tankers on December 14 and five on December 13; U.S. Central Command has disputed the earlier mine claims.",
+      "limits": "Who fired at the vessels has not been established, and Iran's mine claims are unverified and disputed by the U.S. military. This is a regional shipping threat, not an ordered attack on the United States, and no U.S. fuel supply interruption was reported.",
+      "source": {
+        "href": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+        "label": "ABC News",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "iran-us-threat-2026-12-15",
+      "factor": "geopolitical",
+      "title": "Iranian official says forces told to strike U.S. ships that come too close; U.S. says blockade continues",
+      "status": "developing",
+      "summary": "Reuters, via CNBC, reported that senior Iranian security official Mohsen Rezaei said in a state TV interview broadcast late on December 14, 2026 that Tehran has told its armed forces to strike U.S. ships if they come closer than a certain distance. ABC News reported that U.S.-Iran talks remain stalled despite a June memorandum of understanding, that the two sides continue to exchange strikes without returning to the intense fighting of the war's early stages, and that the U.S. says it is enforcing a naval blockade of Iran's Persian Gulf and Gulf of Oman ports. U.S. Central Command said on December 14 that more than 4,500 commercial vessels have transited the strait under U.S. military protection in recent months.",
+      "limits": "This is a stated threat and rules of engagement, not a reported attack on U.S. forces or on the United States. No new U.S. strike on Iran was confirmed for this review.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+        "label": "CNBC (Reuters)",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "state-cyber-wave-2026-12-15",
+      "factor": "cyber",
+      "title": "State cyber disruptions widen: Connecticut unemployment system shut down; CGI outage hits state finance and payroll systems",
+      "status": "developing",
+      "summary": "Stateline reported on December 14, 2026 that cyberattacks on state systems have now affected more than two dozen states, according to The New York Times, disrupting unemployment portals, health insurance marketplaces, and payroll and budgeting systems; at least 17 state unemployment systems were hit and the U.S. Labor Department's inspector general is leading a criminal investigation. Connecticut Public reported on December 15 that Connecticut's Labor Department shut down its ReEmployCT unemployment system after suspicious activity over the weekend, leaving people unable to file claims or access benefits. Separately, IT vendor CGI took its hosted CGI Advantage government finance systems offline after detecting suspicious activity: Utah's state payroll and financial system remained offline on December 14, though the state says employees will be paid on December 18 under contingency plans, and Massachusetts' state financial system has been unavailable since December 9, with state payroll not affected. The Baltimore Banner reported Maryland's unemployment portal remained down with no restoration timeline.",
+      "limits": "The count of affected states comes from news reporting, not an official list, and the CGI incident is described by the company as under investigation. Effects are delayed benefits, enrollment, and state payments, not loss of power, water, fuel, food distribution, or general bank and card payments.",
+      "source": {
+        "href": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+        "label": "Stateline",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "cisa-ics-2026-12-15",
+      "factor": "cyber",
+      "title": "CISA publishes routine batch of industrial control system advisories",
+      "status": "confirmed",
+      "summary": "CISA's advisories feed lists a batch of industrial control system advisories published on December 15, 2026 for Siemens and Schneider Electric products, including Schneider Electric PowerLogic, Modicon, EcoStruxure Microgrid, and battery energy storage software, and Siemens SIMATIC S7 PLC web servers.",
+      "limits": "Advisories describe vulnerabilities and mitigations; they are not reports of an attack or outage. No CISA notice of a U.S. grid, pipeline, or payment-system disruption was found for this review.",
+      "source": {
+        "href": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+        "label": "CISA ICS advisory",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "nws-alerts-2026-12-15",
+      "factor": "weather",
+      "title": "Wind-driven outages in the Northeast ease; marginal severe risk for South Florida and the Mid-Atlantic; Gulf Coast freeze watches",
+      "status": "confirmed",
+      "summary": "The National Weather Service active-alerts feed, filtered to severe and extreme alerts and checked around 16:02 UTC on December 15, 2026, listed 107 alerts, led by 35 Flood Warnings across parts of Arkansas, Florida, Georgia, Indiana, the Carolinas, Ohio, and Washington, 26 Heavy Freezing Spray Warnings and 17 Storm Warnings for Alaska waters, 9 High Wind Warnings in Montana and Wyoming, Freeze Watches and Warnings along the Gulf Coast from Louisiana to the Florida Panhandle, and one Winter Storm Warning in southeast Alaska. No tornado watches were active. The Storm Prediction Center's Day 1 outlook shows a marginal risk of damaging gusts and perhaps a couple of tornadoes for southeast Florida and the Mid-Atlantic today, and its Day 2 outlook expects no thunderstorms on Wednesday. Overnight winds caused outages in New England: WMTW reported Central Maine Power restored more than 18,000 customers by 7 a.m. Tuesday with about 3,086 still out. MassOutage counted 71,045 U.S. customers without power at 16:00 UTC, led by Texas with about 8,000. USGS listed no significant earthquakes in the past day.",
+      "limits": "Outlooks are forecasts, not confirmed damage. Alert counts are a snapshot, and many alerts are marine. MassOutage's 24-hour chart showed a single-interval reading of 593,505 at 17:52 UTC on December 14 between readings near 90,000, which was not corroborated by any reported event and is treated as a feed artifact. Local alerts always override this national level.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active",
+        "label": "National Weather Service active alerts",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "ukraine-truce-2026-12-15",
+      "factor": "geopolitical",
+      "title": "Russia and Ukraine begin largest prisoner exchange; Russia confirms holiday truces",
+      "status": "confirmed",
+      "summary": "The BBC reported on December 15, 2026 that Russia and Ukraine exchanged 500 prisoners each in Belarus on the first day of a swap planned to total 3,000, agreed at U.S.-brokered talks last month, and that Russia confirmed on December 14 it would observe three two-day truces over Catholic Christmas, New Year, and Orthodox Christmas. At the G20 near Miami, European leaders criticized Putin, who addressed the summit by video, and the U.S. president said a deal was getting very close.",
+      "limits": "Truces are announced, not yet in force, and earlier truces have not held. No direct Russia-NATO military escalation affecting the United States was reported for this review.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+        "label": "BBC News",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "g20-day2-2026-12-15",
+      "factor": "civil",
+      "title": "G20 summit near Miami enters final day without reported unrest",
+      "status": "confirmed",
+      "summary": "The BBC reported that the G20 summit at Trump National Doral Miami continued on December 15, 2026 with further meetings before the presidency passes to the UK, after a first day dominated by discussion of Ukraine and a leaders' dinner in Palm Beach. Al Jazeera's live coverage lists U.S.-China leaders' talks among the day's highlights. No unrest or disruption beyond local security restrictions was reported.",
+      "limits": "Disruption is local traffic and security restrictions in one metro area. It does not affect national supply of food, water, fuel, or power.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+        "label": "BBC News",
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-15",
+      "factor": "geopolitical",
+      "title": "Taiwan reports light Chinese military activity ahead of U.S.-China leaders' meeting",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported 3 sorties of Chinese military aircraft, 7 navy ships, and 1 official ship operating around Taiwan in the 24 hours to 6 a.m. local time on December 15, 2026, with 1 sortie entering Taiwan's southwestern air defense identification zone. The U.S. and Chinese leaders are due to meet at the G20 on December 15.",
+      "limits": "This is routine-level activity by recent standards and is reported by one side only.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88465",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-15"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-14",
       "factor": "energy",
@@ -3026,6 +3156,91 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+      "label": "CNBC (Reuters)",
+      "usedFor": "Brent and U.S. crude prices, Saudi output cut, and an Iranian official's threat against U.S. ships, December 15, 2026."
+    },
+    {
+      "href": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+      "label": "ABC News",
+      "usedFor": "UKMTO-reported attacks on ships in the Strait of Hormuz and status of U.S.-Iran talks and blockade, December 15, 2026."
+    },
+    {
+      "href": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-catch-fire-near-strait-of-hormuz/4159561",
+      "label": "Anadolu Agency",
+      "usedFor": "Iranian Revolutionary Guards claims of tanker mine strikes, December 15, 2026."
+    },
+    {
+      "href": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unidentified-projectile-in-strait-of-hormuz-triggering-fire-ukmto/4159551",
+      "label": "Anadolu Agency",
+      "usedFor": "LNG tanker struck in the Strait of Hormuz and Nakilat statement, December 15, 2026."
+    },
+    {
+      "href": "https://www.iranintl.com/en/202612145066",
+      "label": "Iran International",
+      "usedFor": "U.S. Central Command statement on vessels transiting Hormuz under U.S. protection, December 14, 2026."
+    },
+    {
+      "href": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+      "label": "Stateline",
+      "usedFor": "Scope of cyberattacks on state systems, December 14, 2026."
+    },
+    {
+      "href": "https://www.ctpublic.org/news/2026-12-15/cyber-attack-knocks-cts-jobless-system-off-line",
+      "label": "Connecticut Public",
+      "usedFor": "Connecticut unemployment system shut down after a cyberattack, December 15, 2026."
+    },
+    {
+      "href": "https://www.ksl.com/article/multistate-outage-hits-utahs-state-employee-payroll-system-after-cyberattack/51652012",
+      "label": "KSL.com (Utah News Dispatch)",
+      "usedFor": "Utah payroll system outage tied to the CGI Advantage incident, December 14, 2026."
+    },
+    {
+      "href": "https://www.nbcboston.com/news/local/massachusetts-fiscal-system-cybersecurity-incident/4064180/",
+      "label": "NBC Boston (State House News Service)",
+      "usedFor": "Massachusetts financial system outage and CGI statement, December 14, 2026."
+    },
+    {
+      "href": "https://www.thebanner.com/politics-power/state-government/maryland-ai-cyberattack-2ZZPW5YS2REPDASW2VECGMD62A/",
+      "label": "The Baltimore Banner",
+      "usedFor": "Maryland unemployment portal still down, December 15, 2026."
+    },
+    {
+      "href": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+      "label": "CISA ICS advisory",
+      "usedFor": "Industrial control system advisories published December 15, 2026."
+    },
+    {
+      "href": "https://www.wmtw.com/article/cmp-crews-respond-to-14000-outages-as-strong-winds-and-rain-move-through-maine/74706134",
+      "label": "WMTW",
+      "usedFor": "Wind-driven power outages and restoration in Maine, December 15, 2026."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_day.geojson",
+      "label": "USGS significant earthquakes, past day",
+      "usedFor": "No significant earthquakes listed, December 15, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "label": "BBC News",
+      "usedFor": "Russia-Ukraine prisoner exchange and holiday truces, December 15, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+      "label": "BBC News",
+      "usedFor": "G20 summit first day and Ukraine discussion, December 15, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2",
+      "label": "Al Jazeera",
+      "usedFor": "G20 summit second-day schedule, December 15, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88465",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 14 to 15, 2026."
+    },
     {
       "href": "https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
       "label": "CNA (Reuters)",
