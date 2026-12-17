@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-16T16:07:00Z",
+  "reviewedAt": "2026-12-17T16:16:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,127 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Wednesday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 16 was $3.3793 a gallon and diesel $5.1868, both lower again, though crude rebounded about 3 percent from four-month lows, with Brent near $85.50, on new tanker attacks and a drop in U.S. crude stocks. Attacks on shipping widened: a tanker was struck off Saudi Arabia in the northern Persian Gulf on Wednesday and another near Iraq's Basra port on Tuesday, after four ships were hit in the Strait of Hormuz on Monday. U.S.-Iran talks remain stalled and the U.S. blockade continues, but no newly ordered attack on the United States and no U.S. fuel supply interruption was reported. Cyber disruption of state government continues across at least 25 states: Kansas's unemployment system remains down for at least another week, Missouri declared a cyber emergency, and Illinois restored its finance system after the CGI vendor shutdown. These delay benefits and state payments; none was reported to affect power, water, fuel, or general payments. Russia struck Kyiv and energy sites as a large prisoner exchange continued, and the U.S. and Chinese leaders met without extending their trade truce. National weather is quiet, with no severe storms forecast and about 62,000 customers without power. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 17 was $3.3662 a gallon and diesel $5.1468, both lower again, though crude rose for a second day, with Brent near $88.60, as tanker attacks revived supply concerns and U.S. crude stocks fell unexpectedly. Attacks on shipping intensified: maritime security sources cited by Reuters counted at least eight tankers hit across the Middle East in 24 hours, the most in a single day since the war began, including strikes near Iraq's Basra port, off Fujairah in the United Arab Emirates, and in the Strait of Hormuz. Iran declared a new phase of control over the strait, and an Iranian military figure said Tehran might act pre-emptively against U.S. ships enforcing the blockade. That is a threat, not a confirmed ordered attack on the United States, and no U.S. fuel supply interruption was reported. Cyber disruption of state unemployment systems continues: Kansas hopes to restore its system by early next week. Schwab took its thinkorswim desktop trading app offline after finding activity that warranted review, while saying client assets are safe. CISA added 22 known exploited vulnerabilities. None of these was reported to affect power, water, fuel, or general payments. Russia's strikes killed at least eight people in Ukraine, and Taiwan reported light Chinese military activity. National weather is mostly quiet, with no severe storms forecast, though wind and snow cut power to more than 60,000 customers in northern New England and winter storm watches cover Northwest mountain areas. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-17",
+      "factor": "energy",
+      "title": "Gasoline and diesel national averages fall again",
+      "status": "confirmed",
+      "summary": "AAA's national fuel price table, dated December 17, 2026, lists the national average for regular gasoline at $3.3662 a gallon, down from $3.3793 a day earlier, $3.4631 a week ago, and $3.7818 a month ago, but above $2.9053 a year ago. The national diesel average is $5.1468 a gallon, down from $5.1868 a day earlier, $5.3750 a week ago, and $5.9848 a month ago, but well above $3.6416 a year ago.",
+      "limits": "These are national averages of retail prices. They show cost pressure, not station outages, and local prices vary. Retail prices lag crude moves, and crude rose again on December 17.",
+      "source": {
+        "href": "https://gasprices.aaa.com/?region=US",
+        "label": "AAA Fuel Prices, national average",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "oil-rise-2026-12-17",
+      "factor": "energy",
+      "title": "Crude extends gains as Middle East tanker attacks revive supply concerns",
+      "status": "confirmed",
+      "summary": "Reuters, via CNBC, reported on December 17, 2026 that Brent futures climbed 2.8 percent to $88.57 a barrel and U.S. West Texas Intermediate futures rose 3 percent to $80.70 in early trade, after both benchmarks rose about 3 percent on December 16 while recovering from four-month lows. An analyst cited short-covering as attacks on tankers in the Strait of Hormuz rose again. Prices also drew support from a surprise 2.1 million barrel drop in U.S. crude inventories to 422.5 million barrels in the week ended December 11, reported by the Energy Information Administration, against expectations for an increase.",
+      "limits": "Intraday prices move quickly and are not settlements. Higher crude prices raise cost pressure with a lag; they do not by themselves show a U.S. fuel shortage.",
+      "source": {
+        "href": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html",
+        "label": "CNBC (Reuters)",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "gulf-tankers-2026-12-17",
+      "factor": "geopolitical",
+      "title": "Maritime security sources count at least eight tankers hit in a day, the most since the war began; Iran announces a new phase of Hormuz control",
+      "status": "developing",
+      "summary": "Reuters, republished by The Straits Times, reported on December 17, 2026 that maritime security sources said Iran hit at least eight oil tankers across the Middle East in the last 24 hours, the biggest number of strikes in a single day since the U.S.-Israeli war with Iran began in February; six of the eight were carrying crude. The incidents included drone attacks on two tankers near Iraq's Basra port on December 16, at least two tankers damaged near ship-to-ship transfer areas off Fujairah in the United Arab Emirates, and a tanker struck by an unknown projectile early on December 17 while trying to cross the Strait of Hormuz, according to UKMTO. Iran's Revolutionary Guards Navy said on December 16 that four tankers were on fire in the strait and declared a new phase of management of the waterway; Reuters said it could not independently verify that claim. The head of Iran's army strategic studies centre said Tehran might carry out pre-emptive operations against U.S. ships enforcing the blockade of its southern ports in the near future. Separately, 19 people were rescued and seven were missing after the tanker Lilac caught fire in the Gulf of Aden; maritime security sources said Yemen's Houthis may have carried it out, which has not been confirmed.",
+      "limits": "The eight-tanker count comes from unnamed maritime security sources, and responsibility for individual attacks has not been established. Iran's mine claims are disputed by the U.S. military. A stated possibility of pre-emptive operations is a threat, not a confirmed ordered attack on the United States, and no U.S. fuel supply interruption was reported. Gulf oil exports have been reported at roughly 80 percent of pre-war levels.",
+      "source": {
+        "href": "https://www.straitstimes.com/world/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say",
+        "label": "The Straits Times (Reuters)",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "state-cyber-2026-12-17",
+      "factor": "cyber",
+      "title": "Kansas still hopes to restore its unemployment system by early next week; Schwab takes thinkorswim desktop offline after suspicious activity",
+      "status": "developing",
+      "summary": "KVOE reported on December 17, 2026 that the Kansas Department of Labor hopes to have its unemployment insurance system back within the next week, with staff access expected early the following week. The system has been offline since December 8 after a December 7 attack that the department says used artificial intelligence. The department said there are no indications claimant records were changed and no apparent fraudulent claims, and that eligible benefits will not be affected by the outage; its contact center cannot take or process claims. Separately, CNBC reported on December 17 that Charles Schwab said it identified activity that warranted further review during routine security monitoring and proactively took the thinkorswim desktop trading app offline on December 16, while mobile, web, and Schwab.com kept working. Schwab said client assets are safe and that it expected to begin restoring desktop access on December 17, but had not explained the underlying issue.",
+      "limits": "The ongoing state cyberattacks delay unemployment benefits and some state payments; none was reported to affect power, water, fuel, or general payments. Schwab has not said whether its outage was a cybersecurity incident, and it affects one trading platform, not payment systems.",
+      "source": {
+        "href": "https://kvoe.com/2026/12/17/kansas-department-of-labor-hopeful-to-have-unemployment-insurance-system-restored-by-early-christmas-week/",
+        "label": "KVOE",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "cisa-kev-2026-12-17",
+      "factor": "cyber",
+      "title": "CISA adds 22 known exploited vulnerabilities, including Cisco firewall, Fortinet, and SAP flaws",
+      "status": "confirmed",
+      "summary": "CISA announced on December 16, 2026 that it added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog, including flaws in Cisco Secure Firewall ASA and FTD software, Fortinet FortiWeb, SAP NetWeaver, Veeam Service Provider Console, F5 BIG-IP, Microsoft Windows, Apache HTTP Server and Tomcat, and Apple products. CISA said these types of vulnerabilities are a frequent attack vector and pose significant risks to the federal enterprise, and it ties the catalog to Binding Operational Directive 26-04 for federal civilian agencies.",
+      "limits": "A catalog addition means exploitation has been observed, not that a new incident has disrupted services. No CISA alert reviewed today reported a disruption of U.S. power, water, fuel, or payment systems.",
+      "source": {
+        "href": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "label": "CISA alert",
+        "asOf": "2026-12-16"
+      }
+    },
+    {
+      "id": "weather-2026-12-17",
+      "factor": "weather",
+      "title": "No severe storms forecast; wind and snow cut power in northern New England; winter storm watches for Northwest mountains",
+      "status": "confirmed",
+      "summary": "NOAA's Storm Prediction Center said on December 17, 2026 that severe thunderstorms are not expected today, and its Day 2 outlook said thunderstorms are not expected on Friday. The National Hurricane Center reported no tropical cyclones in the Atlantic, Eastern Pacific, or Central Pacific. NBC Boston reported that more than 60,000 customers in New Hampshire and Maine were without power on Thursday morning after strong winds and snow, with about 38,000 out in Maine and just over 28,000 in New Hampshire at 10:30 a.m. Eastern. Active National Weather Service alerts included river flood warnings in parts of Florida, South Carolina, and Georgia, a blizzard warning for Alaska's Aleutians East Borough, high wind warnings in parts of Alaska, Wyoming, and Montana, and winter storm watches for mountain areas of Washington, Idaho, and Montana from December 17 into December 20 or 21. MassOutage, an independent aggregator, showed about 121,000 U.S. customers without power as of 16:05 UTC.",
+      "limits": "Outage counts are snapshots and change through the day. Regional storm outages and river flooding are not a multi-region breakdown of power or supply.",
+      "source": {
+        "href": "https://www.nbcboston.com/news/local/over-70000-nh-and-maine-customers-without-power-after-overnight-storm/4065417/",
+        "label": "NBC Boston",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "ukraine-strikes-2026-12-17",
+      "factor": "geopolitical",
+      "title": "Russian strikes kill at least eight in Ukraine's Kharkiv and Zaporizhzhia regions as EU adds sanctions",
+      "status": "confirmed",
+      "summary": "Al Jazeera reported on December 17, 2026 that Russian attacks killed at least eight people and injured more than 70 in Ukraine's Kharkiv and Zaporizhzhia regions in the past 24 hours, according to local authorities, including a child in the Zaporizhzhia region. Russia's defense ministry said its forces struck two bridges over the Dnipro River in Zaporizhzhia. The strikes continued even as U.S. peace negotiators hailed a major prisoner swap this week, and the EU responded with new sanctions on Russia.",
+      "limits": "This is a continuing war abroad. It does not by itself change U.S. household supply conditions.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+        "label": "Al Jazeera",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-17",
+      "factor": "geopolitical",
+      "title": "Taiwan reports light Chinese military activity",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported that from 6 a.m. December 16 to 6 a.m. December 17, 2026 (UTC+8), it detected 3 sorties of PLA aircraft, 2 of which entered Taiwan's southwestern air defense identification zone, along with 7 PLA Navy ships and 1 official ship around Taiwan.",
+      "limits": "Entering an air defense identification zone is not the same as entering territorial airspace. This is routine monitoring, not an escalation affecting U.S. supplies.",
+      "source": {
+        "href": "https://www.mnd.gov.tw/en/News/PLAAct/88496",
+        "label": "Taiwan Ministry of National Defense",
+        "asOf": "2026-12-17"
+      }
+    },
+    {
+      "id": "civil-actions-2026-12-17",
+      "factor": "civil",
+      "title": "Local labor strike and planned airport protests; no nationwide civil disruption reported",
+      "status": "confirmed",
+      "summary": "The Teamsters said on December 17, 2026 that more than 180 members at the laundry and uniform company Vestis, across seven locals, went on strike over stalled contract negotiations. FOX 13 Seattle reported that demonstrators plan to gather at Seattle-Tacoma International Airport and 19 other U.S. airports on Monday, December 21, for protests against immigration enforcement at airports.",
+      "limits": "These are limited labor actions and a planned demonstration. No broad civil disruption affecting national supply, transport, or commerce was reported.",
+      "source": {
+        "href": "https://teamster.org/2026/12/vestis-teamsters-launch-strike/",
+        "label": "International Brotherhood of Teamsters",
+        "asOf": "2026-12-17"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-16",
       "factor": "energy",
@@ -3286,6 +3403,71 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html",
+      "label": "CNBC (Reuters)",
+      "usedFor": "Brent and WTI prices, tanker attacks, and U.S. crude inventories, December 17, 2026."
+    },
+    {
+      "href": "https://www.straitstimes.com/world/middle-east/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say",
+      "label": "The Straits Times (Reuters)",
+      "usedFor": "At least eight tankers hit in a day, Fujairah and Basra attacks, Iran's statements, and the Gulf of Aden tanker fire, December 17, 2026."
+    },
+    {
+      "href": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/",
+      "label": "The Defense Post",
+      "usedFor": "Iran's Revolutionary Guards statement on a new phase of control over Hormuz shipping, December 17, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+      "label": "Al Jazeera",
+      "usedFor": "Analysis of Iran's new phase of Hormuz management and Gulf export levels, December 17, 2026."
+    },
+    {
+      "href": "https://kvoe.com/2026/12/17/kansas-department-of-labor-hopeful-to-have-unemployment-insurance-system-restored-by-early-christmas-week/",
+      "label": "KVOE",
+      "usedFor": "Kansas Department of Labor unemployment system restoration outlook, December 17, 2026."
+    },
+    {
+      "href": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "label": "CNBC",
+      "usedFor": "Schwab thinkorswim desktop outage after suspicious activity, December 17, 2026."
+    },
+    {
+      "href": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "label": "CISA alert",
+      "usedFor": "Known Exploited Vulnerabilities catalog additions, December 16, 2026."
+    },
+    {
+      "href": "https://www.nhc.noaa.gov/",
+      "label": "National Hurricane Center",
+      "usedFor": "No tropical cyclones, December 17, 2026."
+    },
+    {
+      "href": "https://www.nbcboston.com/news/local/over-70000-nh-and-maine-customers-without-power-after-overnight-storm/4065417/",
+      "label": "NBC Boston",
+      "usedFor": "Wind and snow power outages in New Hampshire and Maine, December 17, 2026."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+      "label": "Al Jazeera",
+      "usedFor": "Russian strikes on Ukraine and EU sanctions, December 17, 2026."
+    },
+    {
+      "href": "https://www.mnd.gov.tw/en/News/PLAAct/88496",
+      "label": "Taiwan Ministry of National Defense",
+      "usedFor": "Chinese military activity around Taiwan, December 16 to 17, 2026."
+    },
+    {
+      "href": "https://teamster.org/2026/12/vestis-teamsters-launch-strike/",
+      "label": "International Brotherhood of Teamsters",
+      "usedFor": "Vestis Teamsters strike, December 17, 2026."
+    },
+    {
+      "href": "https://www.fox13seattle.com/news/protesters-ice-seatac-airports",
+      "label": "FOX 13 Seattle",
+      "usedFor": "Planned December 21 airport protests, reported December 16, 2026."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html",
       "label": "CNBC (Reuters)",
