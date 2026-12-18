@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-17T16:16:00Z",
+  "reviewedAt": "2026-12-18T16:18:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,88 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after a fresh review on Thursday morning. No multi-region breakdown of power, fuel, water, food distribution, or payments was confirmed. Fuel stays expensive rather than unavailable: AAA's national average for regular gasoline on December 17 was $3.3662 a gallon and diesel $5.1468, both lower again, though crude rose for a second day, with Brent near $88.60, as tanker attacks revived supply concerns and U.S. crude stocks fell unexpectedly. Attacks on shipping intensified: maritime security sources cited by Reuters counted at least eight tankers hit across the Middle East in 24 hours, the most in a single day since the war began, including strikes near Iraq's Basra port, off Fujairah in the United Arab Emirates, and in the Strait of Hormuz. Iran declared a new phase of control over the strait, and an Iranian military figure said Tehran might act pre-emptively against U.S. ships enforcing the blockade. That is a threat, not a confirmed ordered attack on the United States, and no U.S. fuel supply interruption was reported. Cyber disruption of state unemployment systems continues: Kansas hopes to restore its system by early next week. Schwab took its thinkorswim desktop trading app offline after finding activity that warranted review, while saying client assets are safe. CISA added 22 known exploited vulnerabilities. None of these was reported to affect power, water, fuel, or general payments. Russia's strikes killed at least eight people in Ukraine, and Taiwan reported light Chinese military activity. National weather is mostly quiet, with no severe storms forecast, though wind and snow cut power to more than 60,000 customers in northern New England and winter storm watches cover Northwest mountain areas. Level 3 would need a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 18, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. Maritime risk around the Strait of Hormuz remains elevated: Stars and Stripes reports at least 12 commercial ships have been attacked in the region this week, testing U.S. efforts to stabilize oil flows, while national fuel averages stand near $3.37/gal for regular gas and $5.147/gal for diesel with no U.S. domestic supply interruption reported. In Europe, Ukraine struck the Crimean Bridge overnight with drones, temporarily halting rail service before Russia's transport ministry said traffic resumed, and New York Times reporting highlighted Russian agency hacking in Poland and the U.K. signaling a shift in operations; no U.S. critical-infrastructure disruption was confirmed. Taiwan's defense ministry reported light Chinese military activity (3 aircraft sorties, 6 naval vessels, 1 official ship). Nationally, NWS WPC warns heavy snow and strong winds will create dangerous travel across Western U.S. mountain passes through the weekend, with no severe multi-region grid emergency confirmed. Domestic civil-unrest odds remain low (Insurrection Act by Dec 31 near 1.6 percent). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-18",
+      "factor": "energy",
+      "title": "U.S. regular gas near $3.37/gal and diesel at $5.147/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "National fuel averages on December 18, 2026 stand near $3.37 per gallon for regular gasoline and $5.147 per gallon for diesel, keeping freight fuel costs elevated despite no confirmed U.S. fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale oil swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "id": "hormuz-shipping-2026-12-18",
+      "factor": "geopolitical",
+      "title": "Attacks on at least 12 commercial ships this week near Strait of Hormuz",
+      "status": "developing",
+      "summary": "Stars and Stripes reported on December 18, 2026 that attacks on at least 12 commercial vessels near the Strait of Hormuz this week mark a sharp escalation in Iran's assault on Persian Gulf shipping, testing U.S. efforts to keep the waterway open.",
+      "limits": "Maritime strikes abroad do not equal a confirmed U.S. domestic fuel shortage, though sustained disruption can tighten global crude and freight markets.",
+      "source": {
+        "href": "https://www.stripes.com/branches/navy/2026-12-18/iran-attacks-strait-hormuz-us-23796292.html",
+        "label": "Stars and Stripes, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "id": "crimea-bridge-2026-12-18",
+      "factor": "geopolitical",
+      "title": "Ukraine strikes Crimean Bridge overnight with drones; rail service later resumes",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 18, 2026 that overnight Ukrainian drone strikes hit the Crimean Bridge, temporarily halting train services before Russia's transport ministry said rail traffic resumed.",
+      "limits": "Regional military escalation in Eastern Europe with no direct U.S. domestic infrastructure impact.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+        "label": "BBC News, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "id": "cyber-russia-2026-12-18",
+      "factor": "cyber",
+      "title": "Russian agency hacking in Poland and U.K. signals operational shift; no U.S. grid outage confirmed",
+      "status": "confirmed",
+      "summary": "New York Times reporting on December 18, 2026 highlighted hacking in Poland and the U.K. by a secretive Russian agency signaling a shift in cyber operations. No confirmed cyber disruption to U.S. power, water, fuel, or payment systems was reported.",
+      "limits": "Public reporting lags active intrusions; foreign-allied incidents do not confirm U.S. utility impact.",
+      "source": {
+        "href": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+        "label": "The New York Times, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "id": "weather-west-snow-2026-12-18",
+      "factor": "weather",
+      "title": "Heavy mountain snow and strong winds forecast across Western U.S. passes",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center on December 18, 2026 warned that heavy snow and strong winds will lead to dangerous to near-impossible travel for many mountain passes across the Western U.S. through the weekend into early next week.",
+      "limits": "Regional mountain travel hazard; no confirmed multi-region U.S. power or supply-chain failure.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/index_test.php",
+        "label": "NWS Weather Prediction Center, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
+    {
+      "id": "taiwan-pla-2026-12-18",
+      "factor": "geopolitical",
+      "title": "Taiwan reports light Chinese military activity (3 aircraft, 6 naval vessels)",
+      "status": "confirmed",
+      "summary": "Taiwan News reported on December 18, 2026 that Taiwan's defense ministry tracked 3 PLA aircraft sorties (entering the ADIZ), 6 naval vessels, and 1 official ship around Taiwan in the 24 hours ending 6 a.m. local time.",
+      "limits": "Routine pressure patrols do not indicate imminent conflict.",
+      "source": {
+        "href": "https://www.taiwannews.com.tw/en/news/6490193",
+        "label": "Taiwan News, Dec 18, 2026",
+        "asOf": "2026-12-18"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-17",
       "factor": "energy",
