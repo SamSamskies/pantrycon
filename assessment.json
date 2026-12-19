@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-18T16:18:00Z",
+  "reviewedAt": "2026-12-19T16:10:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,88 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 18, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. Maritime risk around the Strait of Hormuz remains elevated: Stars and Stripes reports at least 12 commercial ships have been attacked in the region this week, testing U.S. efforts to stabilize oil flows, while national fuel averages stand near $3.37/gal for regular gas and $5.147/gal for diesel with no U.S. domestic supply interruption reported. In Europe, Ukraine struck the Crimean Bridge overnight with drones, temporarily halting rail service before Russia's transport ministry said traffic resumed, and New York Times reporting highlighted Russian agency hacking in Poland and the U.K. signaling a shift in operations; no U.S. critical-infrastructure disruption was confirmed. Taiwan's defense ministry reported light Chinese military activity (3 aircraft sorties, 6 naval vessels, 1 official ship). Nationally, NWS WPC warns heavy snow and strong winds will create dangerous travel across Western U.S. mountain passes through the weekend, with no severe multi-region grid emergency confirmed. Domestic civil-unrest odds remain low (Insurrection Act by Dec 31 near 1.6 percent). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 19, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On critical infrastructure, The Register reported that OT security firm Dragos identified Turntag, a tenth known industrial control system malware strain used in Iran-linked attacks on internet-exposed U.S. water systems, though no multi-region U.S. water outage was confirmed. National fuel averages eased slightly to $3.349/gal for regular gas and $5.079/gal for diesel on AAA with no domestic supply interruption reported. In Europe, Romania's president accused Russia of launching drone strikes from Crimea on three cargo ships in NATO waters off Romania's coast, while Ukraine struck the Crimean Bridge overnight (rail service later resumed). Taiwan's defense ministry reported light routine PLA activity (2 aircraft sorties, 5 naval vessels, 1 official ship). Nationally, NWS WPC warns of heavy snow and Winter Storm Warnings across the Cascades, Northern Intermountain Region, and Northern Rockies plus High Wind Warnings in parts of the Pacific Northwest and Great Basin, with clipper snow reaching the Great Lakes and no multi-region grid emergency confirmed. Domestic civil-unrest odds remain low (Insurrection Act by Dec 31 at 1.6 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-19",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.349/gal and diesel at $5.079/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 19, 2026 stand at $3.349 per gallon for regular gasoline and $5.079 per gallon for diesel, easing slightly from the prior day with no confirmed U.S. fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale oil swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "dragos-turntag-water-2026-12-19",
+      "factor": "cyber",
+      "title": "Dragos identifies Turntag ICS malware used in Iran-linked U.S. water system attacks",
+      "status": "confirmed",
+      "summary": "The Register reported on December 19, 2026 that operational technology security firm Dragos spotted Turntag, the tenth known strain of industrial control system malware, used in Iran-linked attacks targeting internet-exposed U.S. water systems.",
+      "limits": "Targeting of exposed controllers is a serious infrastructure risk, but no confirmed multi-region U.S. water outage was reported.",
+      "source": {
+        "href": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+        "label": "The Register, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "romania-blacksea-ships-2026-12-19",
+      "factor": "geopolitical",
+      "title": "Romania blames Russia for drone attacks on three cargo ships in NATO waters",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 19, 2026 that Romanian President Nicusor Dan accused Russia of launching Friday drone attacks from Crimea against three cargo ships off Romania's coast, while Ukraine separately struck the Crimean Bridge overnight before rail traffic resumed.",
+      "limits": "Black Sea escalation in NATO waters raises maritime and geopolitical tension without a confirmed direct U.S. domestic supply interruption.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+        "label": "BBC News, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "taiwan-mnd-2026-12-19",
+      "factor": "geopolitical",
+      "title": "Light routine Chinese military activity around Taiwan",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported 2 PLA aircraft sorties, 5 PLA Navy vessels, and 1 official ship operating around Taiwan up to 6 a.m. UTC+8 on December 19, 2026.",
+      "limits": "Daily sortie counts reflect near-term posture and can change quickly.",
+      "source": {
+        "href": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59480",
+        "label": "Taiwan Ministry of National Defense, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "nws-wpc-winter-2026-12-19",
+      "factor": "weather",
+      "title": "Heavy snow and high winds across Northwest and Northern Rockies; clipper snow into Great Lakes",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center's December 19, 2026 short-range discussion highlights Winter Storm Warnings for heavy snow over the Cascades, Northern Intermountain Region, and Northern Rockies, High Wind Warnings in parts of the Pacific Northwest and Great Basin, and light clipper snow into the Great Lakes.",
+      "limits": "Regional winter travel hazards are active, but no confirmed multi-region U.S. power-grid emergency was reported.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/pmdspd.html",
+        "label": "NWS Weather Prediction Center, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "polymarket-insurrection-2026-12-19",
+      "factor": "civil",
+      "title": "Insurrection Act invocation odds by Dec 31 remain low at 1.6 percent",
+      "status": "developing",
+      "summary": "Polymarket's market on whether the Insurrection Act of 1807 is invoked by December 31, 2026 trades near 1.6 percent on December 19, 2026 with thin daily volume.",
+      "limits": "Prediction-market prices are sentiment indicators with low liquidity, not official risk assessments.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-18",
       "factor": "energy",
