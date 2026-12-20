@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-19T16:10:00Z",
+  "reviewedAt": "2026-12-20T16:10:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,88 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 19, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On critical infrastructure, The Register reported that OT security firm Dragos identified Turntag, a tenth known industrial control system malware strain used in Iran-linked attacks on internet-exposed U.S. water systems, though no multi-region U.S. water outage was confirmed. National fuel averages eased slightly to $3.349/gal for regular gas and $5.079/gal for diesel on AAA with no domestic supply interruption reported. In Europe, Romania's president accused Russia of launching drone strikes from Crimea on three cargo ships in NATO waters off Romania's coast, while Ukraine struck the Crimean Bridge overnight (rail service later resumed). Taiwan's defense ministry reported light routine PLA activity (2 aircraft sorties, 5 naval vessels, 1 official ship). Nationally, NWS WPC warns of heavy snow and Winter Storm Warnings across the Cascades, Northern Intermountain Region, and Northern Rockies plus High Wind Warnings in parts of the Pacific Northwest and Great Basin, with clipper snow reaching the Great Lakes and no multi-region grid emergency confirmed. Domestic civil-unrest odds remain low (Insurrection Act by Dec 31 at 1.6 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 20, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On grid and energy reliability, U.S. Energy Secretary Chris Wright issued an emergency order on December 19 directing Northern States Power-Minnesota and MISO to keep Unit 1 of a Minnesota coal plant online to prevent Midwest blackouts, while AAA national fuel averages eased to $3.342/gal for regular gasoline and $5.056/gal for diesel with no domestic supply interruption reported. On cyber infrastructure, no multi-region U.S. water outage has been confirmed following Dragos's December 19 report on Iran-linked Turntag ICS malware targeting internet-exposed U.S. water systems. Nationally, NWS WPC forecasts heavy snow across the Cascades, Northern Intermountain Region, and Northern Rockies Sunday into Monday evening, plus clipper snow across the Great Lakes into the Northeast, without a confirmed multi-region grid emergency. Geopolitically, Ukraine's General Staff reported fresh multi-stage strikes on the Crimean Bridge that completely halted rail traffic, tens of thousands of Hezbollah supporters staged a mass protest in Beirut while violent anti-government protests continued in Israel, and Taiwan's defense ministry tracked light routine Chinese maritime activity (5 PLAN vessels, 1 official ship, 0 PLA aircraft). Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.5 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-20",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.342/gal and diesel at $5.056/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 20, 2026 eased to $3.342 per gallon for regular gasoline (down from $3.349 yesterday) and $5.056 per gallon for diesel (down from $5.079 yesterday), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 20, 2026",
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "id": "doe-miso-coal-order-2026-12-20",
+      "factor": "grid",
+      "title": "DOE issues emergency order keeping Minnesota coal unit online for Midwest grid reliability",
+      "status": "confirmed",
+      "summary": "U.S. Secretary of Energy Chris Wright issued an emergency order on December 19, 2026 directing Northern States Power-Minnesota (NSP) and MISO to keep Unit 1 online to address Midwest grid reliability issues and prevent blackouts.",
+      "limits": "Emergency federal generation retention highlights tight winter reserve margins, though no multi-region U.S. blackout is underway.",
+      "source": {
+        "href": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+        "label": "U.S. Department of Energy, Dec 19, 2026",
+        "asOf": "2026-12-19"
+      }
+    },
+    {
+      "id": "nws-wpc-winter-2026-12-20",
+      "factor": "weather",
+      "title": "Heavy snow in Pacific Northwest and Northern Rockies; clipper snow across Great Lakes and Northeast",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center's December 20, 2026 short-range discussion forecasts heavy snow across the Cascades, Northern Intermountain Region, and Northern Rockies Sunday into Monday evening, plus clipper snow from the Great Lakes into the Northeast through Monday.",
+      "limits": "Regional winter storms can disrupt local travel and power lines without causing a multi-region U.S. infrastructure outage.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+        "label": "NWS WPC Short Range Discussion, Dec 20, 2026",
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "id": "crimea-bridge-rail-halt-2026-12-20",
+      "factor": "geopolitical",
+      "title": "Fresh Ukrainian strikes on Crimean Bridge halt rail traffic; mass protests in Beirut and Israel",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 20, 2026 that Ukraine's General Staff said a multi-stage strike on the Crimean Bridge completely halted rail traffic to occupied Crimea, while tens of thousands of Hezbollah supporters protested in central Beirut and violent anti-government protests continued in Israel.",
+      "limits": "Escalation in the Black Sea and Levant keeps geopolitical risk elevated without a confirmed direct U.S. domestic supply interruption.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+        "label": "BBC News, Dec 20, 2026",
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "id": "taiwan-mnd-2026-12-20",
+      "factor": "geopolitical",
+      "title": "Light routine Chinese maritime activity around Taiwan with zero PLA aircraft detected",
+      "status": "confirmed",
+      "summary": "Taiwan's Ministry of National Defense reported 5 PLA Navy vessels, 1 official ship, and 0 PLA aircraft operating around Taiwan up to 6 a.m. UTC+8 on December 20, 2026.",
+      "limits": "Daily counts reflect near-term posture and can shift rapidly.",
+      "source": {
+        "href": "https://www.taiwannews.com.tw/en/news/6490869",
+        "label": "Taiwan News / MND, Dec 20, 2026",
+        "asOf": "2026-12-20"
+      }
+    },
+    {
+      "id": "polymarket-insurrection-2026-12-20",
+      "factor": "civil",
+      "title": "Domestic civil-unrest odds remain low on Polymarket",
+      "status": "developing",
+      "summary": "Polymarket's 'Insurrection Act invoked by...?' contract prices a 1.5 percent chance by December 31, 2026, with no confirmed nationwide civil disruption.",
+      "limits": "Prediction-market prices on this contract have thin daily volume and are only one rough sentiment gauge.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 20, 2026",
+        "asOf": "2026-12-20"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-19",
       "factor": "energy",
