@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-20T16:10:00Z",
+  "reviewedAt": "2026-12-21T16:15:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 20, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On grid and energy reliability, U.S. Energy Secretary Chris Wright issued an emergency order on December 19 directing Northern States Power-Minnesota and MISO to keep Unit 1 of a Minnesota coal plant online to prevent Midwest blackouts, while AAA national fuel averages eased to $3.342/gal for regular gasoline and $5.056/gal for diesel with no domestic supply interruption reported. On cyber infrastructure, no multi-region U.S. water outage has been confirmed following Dragos's December 19 report on Iran-linked Turntag ICS malware targeting internet-exposed U.S. water systems. Nationally, NWS WPC forecasts heavy snow across the Cascades, Northern Intermountain Region, and Northern Rockies Sunday into Monday evening, plus clipper snow across the Great Lakes into the Northeast, without a confirmed multi-region grid emergency. Geopolitically, Ukraine's General Staff reported fresh multi-stage strikes on the Crimean Bridge that completely halted rail traffic, tens of thousands of Hezbollah supporters staged a mass protest in Beirut while violent anti-government protests continued in Israel, and Taiwan's defense ministry tracked light routine Chinese maritime activity (5 PLAN vessels, 1 official ship, 0 PLA aircraft). Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.5 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 21, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and grid reliability, AAA national fuel averages eased to $3.340/gal for regular gasoline and $5.020/gal for diesel with no domestic supply interruption reported, while DOE's December 19 emergency order remains in place to keep a Minnesota coal unit online for MISO Midwest grid reliability. Nationally, NWS Weather Prediction Center forecasts heavy snow over parts of the Cascades and Northern Intermountain Region/Northern Rockies Monday evening, spreading into the Southern/Central Plains and Middle/Upper Mississippi Valley by Wednesday, plus a Slight Risk (level 2/4) of excessive rainfall along the Central Gulf Coast Tuesday, without a confirmed multi-region grid emergency. Geopolitically, China vowed 'resolute measures' as U.S. Congress votes on new AI chip export restrictions, Eurojust investigators joined Serbia's probe into a deadly explosion to compare suspected sabotage and drone attacks elsewhere in Europe (Russia rejected links), and Israel's defense minister gave Trump's Board of Peace 90 days to disarm Hamas. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.55 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-21",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.340/gal and diesel at $5.020/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 21, 2026 eased to $3.340 per gallon for regular gasoline (down from $3.342 yesterday) and $5.020 per gallon for diesel (down from $5.056 yesterday), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 21, 2026",
+        "asOf": "2026-12-21"
+      }
+    },
+    {
+      "id": "nws-wpc-winter-2026-12-21",
+      "factor": "weather",
+      "title": "Heavy snow forecast across Cascades/Northern Rockies Monday evening and Plains/Midwest Wednesday; Gulf Coast rain risk Tuesday",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center short-range discussion on December 21, 2026 forecasts heavy snow over parts of the Cascades and Northern Intermountain Region/Northern Rockies Monday evening, advancing into the Southern/Central Plains and Middle/Upper Mississippi Valley by Wednesday, plus a Slight Risk (level 2/4) of excessive rainfall along the Central Gulf Coast Tuesday, without a confirmed multi-region grid emergency.",
+      "limits": "Forecast storm tracks and snowfall totals can shift before Wednesday; local utility impacts depend on ice and wind.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+        "label": "NWS Weather Prediction Center, Dec 21, 2026",
+        "asOf": "2026-12-21"
+      }
+    },
+    {
+      "id": "us-china-ai-chips-2026-12-21",
+      "factor": "geopolitical",
+      "title": "China vows 'resolute measures' as U.S. Congress votes on AI chip export restrictions",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 21, 2026 that China warned it will take 'resolute measures' as U.S. Congress votes on new legislation restricting Beijing's access to advanced AI chips, adding to U.S.-China trade and technology supply-chain tensions.",
+      "limits": "Retaliatory measures have not yet been detailed and no immediate U.S. household supply disruption is confirmed.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+        "label": "BBC News, Dec 21, 2026",
+        "asOf": "2026-12-21"
+      }
+    },
+    {
+      "id": "europe-mideast-escalation-2026-12-21",
+      "factor": "geopolitical",
+      "title": "Eurojust joins Serbia explosion sabotage probe; Israel sets 90-day Hamas disarmament deadline",
+      "status": "developing",
+      "summary": "BBC News reported on December 21, 2026 that Eurojust investigators are assisting Serbian prosecutors to compare a deadly explosion with suspected sabotage and drone attacks elsewhere in Europe (Russia rejected links), while The New York Times reported Israel's defense minister gave Trump's Board of Peace 90 days to disarm Hamas.",
+      "limits": "Investigations and diplomatic ultimatums remain developing and do not represent a confirmed U.S. domestic disruption.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+        "label": "BBC News, Dec 21, 2026",
+        "asOf": "2026-12-21"
+      }
+    },
+    {
+      "id": "polymarket-insurrection-2026-12-21",
+      "factor": "civil",
+      "title": "Domestic civil-unrest odds remain low on Polymarket",
+      "status": "developing",
+      "summary": "On December 21, 2026, Polymarket priced the Insurrection Act being invoked by December 31 at 1.55 percent, with no confirmed multi-region U.S. civil disruption.",
+      "limits": "Thin prediction-market liquidity is a rough sentiment signal, not an official risk forecast.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 21, 2026",
+        "asOf": "2026-12-21"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-20",
       "factor": "energy",
@@ -3637,6 +3702,31 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 21, 2026",
+      "usedFor": "National average regular gasoline and diesel prices on December 21, 2026, with no confirmed domestic fuel supply interruption."
+    },
+    {
+      "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+      "label": "NWS Weather Prediction Center, Dec 21, 2026",
+      "usedFor": "Short-range forecast of heavy snow over the Cascades, Northern Rockies, Plains, and Mississippi Valley, plus Central Gulf Coast excessive rainfall risk, December 21, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "label": "BBC News, Dec 21, 2026",
+      "usedFor": "China's warning of resolute measures as U.S. Congress votes on AI chip export restrictions, December 21, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+      "label": "BBC News, Dec 21, 2026",
+      "usedFor": "Eurojust investigators assisting Serbia's probe into a deadly explosion compared with suspected sabotage and drone attacks elsewhere in Europe, December 21, 2026."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Dec 21, 2026",
+      "usedFor": "Market price on Insurrection Act invocation by December 31, 2026 (1.55 percent), checked December 21, as context only."
+    },
     {
       "href": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html",
       "label": "CNBC (Reuters)",
