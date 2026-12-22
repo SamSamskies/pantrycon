@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-21T16:15:00Z",
+  "reviewedAt": "2026-12-22T16:15:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,88 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 21, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and grid reliability, AAA national fuel averages eased to $3.340/gal for regular gasoline and $5.020/gal for diesel with no domestic supply interruption reported, while DOE's December 19 emergency order remains in place to keep a Minnesota coal unit online for MISO Midwest grid reliability. Nationally, NWS Weather Prediction Center forecasts heavy snow over parts of the Cascades and Northern Intermountain Region/Northern Rockies Monday evening, spreading into the Southern/Central Plains and Middle/Upper Mississippi Valley by Wednesday, plus a Slight Risk (level 2/4) of excessive rainfall along the Central Gulf Coast Tuesday, without a confirmed multi-region grid emergency. Geopolitically, China vowed 'resolute measures' as U.S. Congress votes on new AI chip export restrictions, Eurojust investigators joined Serbia's probe into a deadly explosion to compare suspected sabotage and drone attacks elsewhere in Europe (Russia rejected links), and Israel's defense minister gave Trump's Board of Peace 90 days to disarm Hamas. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.55 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 22, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages ticked slightly higher to $3.351/gal for regular gasoline and $5.019/gal for diesel with no domestic supply interruption reported, while DOE's December 19 emergency order remains active for MISO Midwest grid reliability. On cyber and infrastructure, the U.S. Postal Service confirmed it is tackling a cyber incident following extortion group claims, with no confirmed nationwide mail-network shutdown. On weather, NWS Weather Prediction Center forecasts a band of snow from the Upper Mississippi Valley into the Central Plains Tuesday and heavy snow over the Upper Midwest Wednesday, alongside a Slight Risk (level 2/5) of severe thunderstorms over the Central/Southern Plains and Central Gulf Coast Tuesday and a Moderate Risk (level 3/4) of excessive rainfall across the Southeast and Southern Appalachians Wednesday, without a confirmed multi-region grid emergency. Geopolitically, Gulf maritime tensions rose after Iran blamed the U.S. for a deadly drone strike in southern Iraq and tankers were reported struck off Iraq and the UAE, China and the EU criticized new U.S. AI chip export restrictions with Beijing warning of countermeasures, Russia and Ukraine stepped up bridge attacks ahead of a Christmas ceasefire, and Serbia's blast death toll reached 20 as sabotage remains under investigation. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.7 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-22",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.351/gal and diesel at $5.019/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 22, 2026 stood at $3.351 per gallon for regular gasoline (up from $3.340 yesterday) and $5.019 per gallon for diesel (down from $5.020 yesterday), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 22, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
+    {
+      "id": "usps-cyber-2026-12-22",
+      "factor": "cyber",
+      "title": "U.S. Postal Service addresses cyber incident following hacking group claims",
+      "status": "developing",
+      "summary": "Reuters reported that the U.S. Postal Service is addressing a cyber incident following extortion group claims of data theft; no nationwide mail-network shutdown has been confirmed.",
+      "limits": "Scope of affected systems and any operational impact remain developing.",
+      "source": {
+        "href": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+        "label": "Reuters, Dec 21, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
+    {
+      "id": "nws-wpc-winter-2026-12-22",
+      "factor": "weather",
+      "title": "Holiday storm brings snow to Plains/Upper Midwest, severe storms to Plains/Gulf Coast, and Moderate flood risk Wednesday",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center short-range discussion on December 22, 2026 forecasts a band of snow from the Upper Mississippi Valley into the Central Plains Tuesday and heavy snow over the Upper Midwest Wednesday, a Slight Risk (level 2/5) of severe thunderstorms over parts of the Central/Southern Plains and Central Gulf Coast Tuesday, and a Moderate Risk (level 3/4) of excessive rainfall over the Southeast and Southern Appalachians Wednesday, without a confirmed multi-region grid emergency.",
+      "limits": "Storm tracks, snow totals, and local utility outages can shift as the system crosses the country.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+        "label": "NWS Weather Prediction Center, Dec 22, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
+    {
+      "id": "gulf-iraq-escalation-2026-12-22",
+      "factor": "geopolitical",
+      "title": "Iran blames U.S. for deadly drone strike in southern Iraq as tankers are reported hit in Gulf",
+      "status": "developing",
+      "summary": "BBC News reported on December 22, 2026 that Iran accused the U.S. of a deadly drone strike on a car in southern Iraq killing three Iranians and an Iraqi, while the U.S. had not yet commented; separate wire reporting also noted tankers struck off Iraq and the UAE.",
+      "limits": "Attribution and retaliatory scope remain developing; no confirmed direct U.S. domestic supply interruption.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+        "label": "BBC News, Dec 22, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
+    {
+      "id": "us-china-eu-ai-chips-2026-12-22",
+      "factor": "geopolitical",
+      "title": "China and EU criticize U.S. move to restrict AI chip exports",
+      "status": "confirmed",
+      "summary": "BBC News reported on December 22, 2026 that China's Commerce Ministry warned of countermeasures and the EU criticized new U.S. legislation restricting AI chip exports.",
+      "limits": "Specific countermeasures have not yet been announced and no immediate U.S. household supply disruption is confirmed.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+        "label": "BBC News, Dec 22, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
+    {
+      "id": "polymarket-insurrection-2026-12-22",
+      "factor": "civil",
+      "title": "Domestic civil-unrest odds remain low on Polymarket",
+      "status": "developing",
+      "summary": "Polymarket's Insurrection Act invoked by December 31 market priced the probability at 1.7 percent on December 22, 2026, indicating low market-implied odds of imminent nationwide civil-unrest invocation.",
+      "limits": "Prediction markets reflect trader consensus, not official threat assessments, and can move abruptly.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 22, 2026",
+        "asOf": "2026-12-22"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-21",
       "factor": "energy",
