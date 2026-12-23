@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-22T16:15:00Z",
+  "reviewedAt": "2026-12-23T16:12:41Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 22, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages ticked slightly higher to $3.351/gal for regular gasoline and $5.019/gal for diesel with no domestic supply interruption reported, while DOE's December 19 emergency order remains active for MISO Midwest grid reliability. On cyber and infrastructure, the U.S. Postal Service confirmed it is tackling a cyber incident following extortion group claims, with no confirmed nationwide mail-network shutdown. On weather, NWS Weather Prediction Center forecasts a band of snow from the Upper Mississippi Valley into the Central Plains Tuesday and heavy snow over the Upper Midwest Wednesday, alongside a Slight Risk (level 2/5) of severe thunderstorms over the Central/Southern Plains and Central Gulf Coast Tuesday and a Moderate Risk (level 3/4) of excessive rainfall across the Southeast and Southern Appalachians Wednesday, without a confirmed multi-region grid emergency. Geopolitically, Gulf maritime tensions rose after Iran blamed the U.S. for a deadly drone strike in southern Iraq and tankers were reported struck off Iraq and the UAE, China and the EU criticized new U.S. AI chip export restrictions with Beijing warning of countermeasures, Russia and Ukraine stepped up bridge attacks ahead of a Christmas ceasefire, and Serbia's blast death toll reached 20 as sabotage remains under investigation. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 1.7 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 23, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages on December 23 stand at $3.359/gal for regular gasoline (up from $3.351 yesterday) and $5.005/gal for diesel (down from $5.019 yesterday) with no confirmed domestic supply interruption. On weather, the NWS Weather Prediction Center forecasts heavy snow over the Upper Midwest Wednesday and the Cascades, Sierras, and Northern Intermountain Region Thursday, a Slight Risk (level 2/5) of severe thunderstorms over parts of the Ohio Valley and Central/Eastern Gulf Coast Wednesday, and a Moderate Risk (level 3/4) of excessive rainfall across the Central Gulf Coast/Southeast and Southern Appalachians Wednesday and parts of the Northeast Thursday, without a confirmed multi-region grid emergency. On cyber and infrastructure, no confirmed nationwide grid, payment, or communications outage is reported while the previously reported USPS cyber incident remains under investigation with no nationwide mail-network shutdown. Geopolitically, Iraq formed two committees to probe drone attacks on Persian Gulf tankers and warned armed groups to obey the state, while Russian strikes killed at least 14 in Ukraine ahead of the Christmas ceasefire; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 2.1 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-23",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.359/gal and diesel at $5.005/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 23, 2026 stood at $3.359 per gallon for regular gasoline (up from $3.351 yesterday) and $5.005 per gallon for diesel (down from $5.019 yesterday), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
+    {
+      "id": "nws-wpc-2026-12-23",
+      "factor": "weather",
+      "title": "Multi-region U.S. holiday storm brings heavy snow, severe storms, and flood risk",
+      "status": "confirmed",
+      "summary": "NWS Weather Prediction Center forecasts heavy snow over the Upper Midwest Wednesday and Western mountains Thursday, a Slight Risk (level 2/5) of severe thunderstorms over parts of the Ohio Valley and Central/Eastern Gulf Coast Wednesday, and a Moderate Risk (level 3/4) of excessive rainfall over the Southeast and Southern Appalachians Wednesday and parts of the Northeast Thursday.",
+      "limits": "Impacts are regional travel and localized flood hazards rather than a confirmed multi-region grid emergency.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd",
+        "label": "NWS Weather Prediction Center, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
+    {
+      "id": "gulf-tankers-2026-12-23",
+      "factor": "geopolitical",
+      "title": "Iraq orders investigation into Persian Gulf tanker drone attacks",
+      "status": "developing",
+      "summary": "Iraq formed two committees to investigate drone attacks on tankers and warned armed groups to obey the state, keeping Gulf shipping risk elevated without a confirmed U.S. domestic fuel supply interruption.",
+      "limits": "Attribution and further shipping impacts remain developing.",
+      "source": {
+        "href": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-forms-two-committees-over-tanker-attacks-and-warns-armed-groups-to-obey-state/",
+        "label": "The National, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
+    {
+      "id": "ukraine-strikes-2026-12-23",
+      "factor": "geopolitical",
+      "title": "Russian strikes kill at least 14 in Ukraine ahead of Christmas ceasefire",
+      "status": "confirmed",
+      "summary": "BBC News reported Russian missile strikes hit Kyiv and killed at least 14 people across Ukraine hours before the Christmas ceasefire, reflecting continued European war risk without direct U.S. supply-chain disruption.",
+      "limits": "Does not constitute a direct disruption to U.S. domestic household supply chains.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+        "label": "BBC News, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
+    {
+      "id": "insurrection-act-2026-12-23",
+      "factor": "civil",
+      "title": "Domestic civil-unrest prediction market odds remain low at 2.1 percent",
+      "status": "confirmed",
+      "summary": "Polymarket prices the probability of the Insurrection Act being invoked by December 31, 2026 at 2.1 percent (up from 1.7 percent yesterday), indicating low near-term expectation of nationwide civil disruption.",
+      "limits": "Prediction markets reflect trader consensus rather than official threat intelligence.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-22",
       "factor": "energy",
