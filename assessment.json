@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-23T16:12:41Z",
+  "reviewedAt": "2026-12-24T16:15:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 23, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages on December 23 stand at $3.359/gal for regular gasoline (up from $3.351 yesterday) and $5.005/gal for diesel (down from $5.019 yesterday) with no confirmed domestic supply interruption. On weather, the NWS Weather Prediction Center forecasts heavy snow over the Upper Midwest Wednesday and the Cascades, Sierras, and Northern Intermountain Region Thursday, a Slight Risk (level 2/5) of severe thunderstorms over parts of the Ohio Valley and Central/Eastern Gulf Coast Wednesday, and a Moderate Risk (level 3/4) of excessive rainfall across the Central Gulf Coast/Southeast and Southern Appalachians Wednesday and parts of the Northeast Thursday, without a confirmed multi-region grid emergency. On cyber and infrastructure, no confirmed nationwide grid, payment, or communications outage is reported while the previously reported USPS cyber incident remains under investigation with no nationwide mail-network shutdown. Geopolitically, Iraq formed two committees to probe drone attacks on Persian Gulf tankers and warned armed groups to obey the state, while Russian strikes killed at least 14 in Ukraine ahead of the Christmas ceasefire; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest odds remain low (Insurrection Act invoked by December 31 at 2.1 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 24, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages on December 24 stand at $3.354/gal for regular gasoline (down from $3.359 yesterday; 50 cents higher than last Christmas) and $4.988/gal for diesel (dipping below $5.00 from $5.005 yesterday), with no confirmed domestic fuel supply interruption. On weather, a major Christmas Eve winter storm is causing expansive U.S. holiday travel disruptions with snow and heavy rain, while the NWS Storm Prediction Center Day 1 outlook highlights only isolated strong-to-severe thunderstorms from the northern Mid-Atlantic to eastern North Carolina and Florida, with no confirmed multi-region utility collapse. On cyber and infrastructure, CISA added four Known Exploited Vulnerabilities to its catalog on December 23 as routine federal patching advisories, with no confirmed nationwide bulk-grid, water, or payment outage. Geopolitically, maritime authorities reported a tanker attack near Oman with multiple casualties amid Gulf tensions, Russia and Ukraine traded accusations of violating a 48-hour Christmas ceasefire, and the U.S. and China agreed to extend their trade truce for six months; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest prediction market odds remain low (Insurrection Act invoked by December 31 at 1.6 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-24",
+      "factor": "energy",
+      "title": "U.S. regular gas at $3.354/gal and diesel dips below $5 to $4.988/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 24, 2026 stood at $3.354 per gallon for regular gasoline (down from $3.359 yesterday, 50 cents above last Christmas) and $4.988 per gallon for diesel (down from $5.005 yesterday), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 24, 2026",
+        "asOf": "2026-12-24"
+      }
+    },
+    {
+      "id": "us-holiday-storm-2026-12-24",
+      "factor": "weather",
+      "title": "Major Christmas Eve winter storm disrupts U.S. holiday travel; isolated severe storms in the East",
+      "status": "developing",
+      "summary": "Snow and heavy rain from a major holiday storm system are causing expansive Christmas Eve travel disruptions across parts of the U.S., while the NWS Storm Prediction Center Day 1 outlook notes isolated strong-to-severe thunderstorms from the northern Mid-Atlantic to eastern North Carolina and Florida without a confirmed multi-region grid outage.",
+      "limits": "Storm impacts and local utility outages continue to evolve through Christmas Eve.",
+      "source": {
+        "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+        "label": "NWS Storm Prediction Center Day 1 Outlook, Dec 24, 2026",
+        "asOf": "2026-12-24"
+      }
+    },
+    {
+      "id": "cisa-kev-2026-12-24",
+      "factor": "cyber",
+      "title": "CISA adds four Known Exploited Vulnerabilities; no confirmed U.S. bulk-grid or payment outage",
+      "status": "confirmed",
+      "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog on December 23 as routine federal patching advisories, with no confirmed multi-region U.S. power grid, water, or payment-network outage.",
+      "limits": "Public advisories do not capture undisclosed or still-investigated intrusions.",
+      "source": {
+        "href": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "label": "CISA KEV Alert, Dec 23, 2026",
+        "asOf": "2026-12-23"
+      }
+    },
+    {
+      "id": "oman-tanker-2026-12-24",
+      "factor": "geopolitical",
+      "title": "Tanker attacked off Oman with multiple casualties; U.S.-China extend trade truce six months",
+      "status": "developing",
+      "summary": "Maritime authorities reported a tanker attack off Oman on December 24 causing multiple casualties amid Gulf hostilities, while Russia and Ukraine traded accusations over a 48-hour Christmas ceasefire and the U.S. and China agreed to extend their trade truce by six months. No direct disruption to U.S. domestic retail supply chains is confirmed.",
+      "limits": "Casualty counts and maritime incident details off Oman remain developing.",
+      "source": {
+        "href": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+        "label": "ABC News / UKMTO, Dec 24, 2026",
+        "asOf": "2026-12-24"
+      }
+    },
+    {
+      "id": "insurrection-act-2026-12-24",
+      "factor": "civil",
+      "title": "Domestic civil-unrest prediction market odds remain low at 1.6 percent for December 31",
+      "status": "confirmed",
+      "summary": "Polymarket's Insurrection Act invoked by December 31, 2026 contract traded at 1.6 percent on December 24 (down from 2.1 percent yesterday), with no confirmed nationwide civil unrest or domestic retail disruption.",
+      "limits": "Prediction markets reflect trader sentiment and low 24-hour volume, not official intelligence.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 24, 2026",
+        "asOf": "2026-12-24"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-23",
       "factor": "energy",
@@ -3845,6 +3910,31 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 24, 2026",
+      "usedFor": "U.S. national regular gas ($3.354/gal) and diesel ($4.988/gal) averages on December 24, 2026."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+      "label": "NWS Storm Prediction Center, Dec 24, 2026",
+      "usedFor": "Day 1 convective outlook showing isolated severe storms in the East."
+    },
+    {
+      "href": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "label": "CISA, Dec 23, 2026",
+      "usedFor": "Four vulnerabilities added to the Known Exploited Vulnerabilities catalog."
+    },
+    {
+      "href": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+      "label": "ABC News / UKMTO, Dec 24, 2026",
+      "usedFor": "Developing report of tanker attack near Oman with multiple casualties."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Dec 24, 2026",
+      "usedFor": "Market price on December 24, 2026 (1.6 percent by Dec 31); not a forecast by this project."
+    },
     {
       "href": "https://gasprices.aaa.com/",
       "label": "AAA Fuel Prices, Dec 21, 2026",
