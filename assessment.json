@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-24T16:15:00Z",
+  "reviewedAt": "2026-12-25T16:08:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 24, 2026 national review. No confirmed multi-region U.S. grid, fuel, water, food, or payment disruption is underway. On energy and fuel, AAA national averages on December 24 stand at $3.354/gal for regular gasoline (down from $3.359 yesterday; 50 cents higher than last Christmas) and $4.988/gal for diesel (dipping below $5.00 from $5.005 yesterday), with no confirmed domestic fuel supply interruption. On weather, a major Christmas Eve winter storm is causing expansive U.S. holiday travel disruptions with snow and heavy rain, while the NWS Storm Prediction Center Day 1 outlook highlights only isolated strong-to-severe thunderstorms from the northern Mid-Atlantic to eastern North Carolina and Florida, with no confirmed multi-region utility collapse. On cyber and infrastructure, CISA added four Known Exploited Vulnerabilities to its catalog on December 23 as routine federal patching advisories, with no confirmed nationwide bulk-grid, water, or payment outage. Geopolitically, maritime authorities reported a tanker attack near Oman with multiple casualties amid Gulf tensions, Russia and Ukraine traded accusations of violating a 48-hour Christmas ceasefire, and the U.S. and China agreed to extend their trade truce for six months; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest prediction market odds remain low (Insurrection Act invoked by December 31 at 1.6 percent on Polymarket). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 25, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway, though elevated weather, cyber, and geopolitical risks persist. On energy and fuel, AAA national averages on December 25 eased further to $3.349/gal for regular gasoline (down from $3.354 yesterday) and $4.973/gal for diesel (down from $4.988 yesterday and $5.109 a week ago), with no confirmed domestic fuel supply interruption. On weather, winter storms left about 239,000 U.S. customers without power and disrupted holiday travel on Christmas Day, while the NWS Storm Prediction Center Day 1 outlook (1547Z Dec 25) forecasts no severe thunderstorm areas across the CONUS today as conditions calm. On cyber and infrastructure, CISA's Known Exploited Vulnerabilities catalog remained at its December 23 release (1,867 entries) with no confirmed nationwide U.S. bulk-grid, water, or payment outage, though a cyber-attack warning in Canada spurred a jump in physical cash demand, highlighting payment-disruption sensitivity. Geopolitically, Finland summoned Russia's ambassador after reporting it likely shot down an armed Russian cruise missile in its airspace while a temporary Russia-Ukraine Christmas truce held, and China warned of global supply-chain chaos after President Trump said he will sign U.S. advanced computing chip export curbs; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest prediction market odds remain very low for the near term (Insurrection Act invoked by December 31 at 0.9 percent on Polymarket; 46.0 percent by June 30, 2027). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-25",
+      "factor": "energy",
+      "title": "U.S. regular gas eases to $3.349/gal and diesel to $4.973/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA national fuel averages on December 25, 2026 stood at $3.349 per gallon for regular gasoline (down from $3.354 yesterday) and $4.973 per gallon for diesel (down from $4.988 yesterday and $5.109 a week ago), with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation and lag intraday wholesale crude swings.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 25, 2026",
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "id": "us-christmas-storm-outages-2026-12-25",
+      "factor": "weather",
+      "title": "Christmas winter storms leave about 239,000 U.S. customers without power; SPC forecasts no severe thunderstorms today",
+      "status": "confirmed",
+      "summary": "Winter storms bringing gusty winds, snow, and rain left about 239,000 U.S. customers without power and disrupted holiday travel on Christmas Day; the NWS Storm Prediction Center Day 1 outlook (1547Z Dec 25) forecasts no severe thunderstorm areas across the CONUS today as conditions calm.",
+      "limits": "Outage totals fluctuate as crews restore power and do not represent a nationwide bulk-grid failure.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+        "label": "BBC News, Dec 25, 2026",
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "id": "cisa-cyber-2026-12-25",
+      "factor": "cyber",
+      "title": "No confirmed U.S. bulk-grid or payment outage; cyber warning spurs cash demand jump in Canada",
+      "status": "confirmed",
+      "summary": "CISA's Known Exploited Vulnerabilities catalog remained at its December 23 release (1,867 entries) with no confirmed U.S. bulk-grid, water, or payment outage; in neighboring Canada, physical cash demand jumped following an official cyber-attack warning.",
+      "limits": "Public catalogs lag covert intrusions and international cyber warnings do not confirm a U.S. banking outage.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+        "label": "BBC News, Dec 24, 2026",
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "id": "finland-missile-chips-2026-12-25",
+      "factor": "geopolitical",
+      "title": "Finland reports likely shooting down armed Russian cruise missile; China warns of supply-chain chaos over U.S. chip curbs",
+      "status": "developing",
+      "summary": "Finland summoned Russia's ambassador after reporting it likely shot down an armed Russian cruise missile in its airspace (noting no evidence of deliberate targeting) while a Russia-Ukraine Christmas truce held; separately, China warned of global supply-chain chaos after President Trump said he will sign U.S. advanced chip export curbs.",
+      "limits": "Retaliatory trade measures remain formal warnings rather than enacted U.S. retail supply disruptions.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+        "label": "Al Jazeera, Dec 25, 2026",
+        "asOf": "2026-12-25"
+      }
+    },
+    {
+      "id": "insurrection-act-2026-12-25",
+      "factor": "civil",
+      "title": "Domestic civil-unrest prediction market odds remain low at 0.9 percent for December 31",
+      "status": "confirmed",
+      "summary": "Polymarket prices Insurrection Act invocation by December 31, 2026 at 0.9 percent (46.0 percent by June 30, 2027), indicating low near-term market-implied odds of domestic federalized military deployment.",
+      "limits": "Prediction markets reflect trader consensus rather than official threat assessments and can reprice rapidly.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 25, 2026",
+        "asOf": "2026-12-25"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-24",
       "factor": "energy",
