@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-26T11:55:00Z",
+  "reviewedAt": "2026-12-27T12:10:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,114 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 26, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway, though elevated regional weather, cyber, and geopolitical risks persist. On energy and fuel, AAA national averages on December 26 held essentially flat at $3.351/gal for regular gasoline (versus $3.349 yesterday and $3.349 a week ago) and eased to $4.950/gal for diesel (down from $4.973 yesterday), with no confirmed domestic fuel supply interruption. On weather, East Coast winter-storm power outages eased from over 200,000 midday Christmas Day to about 150,000 customers by Friday afternoon while holiday flight disruptions continued, and the NWS Storm Prediction Center Day 1 outlook (0542Z Dec 26) forecasts no severe thunderstorm areas across the CONUS today. On cyber and infrastructure, CISA's Known Exploited Vulnerabilities catalog remained at its December 23 release (version 2026.12.23, 1,867 entries) with no confirmed nationwide U.S. bulk-grid, water, or payment outage. Geopolitically, Russia resumed missile strikes across Ukraine including Kyiv within minutes of the two-day Christmas ceasefire expiring, and a U.S. naval warship was sighted near Cuban waters amid heightened U.S.-Cuba tensions, while the US-Iran effective ceasefire held near term; no direct disruption to U.S. domestic retail supply chains is confirmed. Domestic civil-unrest prediction market odds remain very low for the near term (Insurrection Act invoked by December 31 at 0.4 percent on Polymarket; 20.0 percent by June 30, 2027; 24.5 percent by December 31, 2027). Level 3 would require a confirmed multi-region disruption; none was confirmed today.",
+  "rationale": "Level 4 holds after the December 27, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On energy, AAA's national regular gasoline average eased to $3.341 per gallon with no domestic supply interruption. On weather, a post-Christmas Nor'easter threatens New England with coastal gusts that could cause regional power outages Sunday night into Monday, and SPC shows only a marginal severe-storm risk near coastal North Carolina. No new confirmed multi-region grid or water cyber disruption was found. Civil disruption signals stay low, with the Insurrection Act-by-December 31 market at 0.4 percent. Geopolitical background risk remains elevated: Israel killed Hezbollah's top military commander and struck the Bekaa Valley, an Iran-allied militia warned residents near the U.S. Embassy in Iraq to evacuate, a probable Russian drone entered Polish airspace and Finland reported another violation, and U.S. pressure on Cuba continues though strike-by-December 31 market odds eased to about 11 percent. None of these is an ordered attack on the United States or a confirmed domestic supply shock, so about two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "aaa-fuel-2026-12-27",
+      "factor": "energy",
+      "title": "U.S. regular gas edges down to $3.341/gal with no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3413 per gallon on December 27, 2026, slightly below the $3.351 recorded in the December 26 review, with no confirmed domestic fuel supply interruption.",
+      "limits": "National diesel was not rechecked in this review; national averages mask regional variation.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 27, 2026",
+        "asOf": "2026-12-27"
+      }
+    },
+    {
+      "id": "noreaster-spc-2026-12-27",
+      "factor": "weather",
+      "title": "Post-Christmas Nor'easter brings New England power-outage risk Sunday night into Monday; SPC marginal severe risk only near coastal North Carolina",
+      "status": "developing",
+      "summary": "Daily Voice, citing AccuWeather, reports coastal gusts of 50 to 60 mph, isolated to 75 mph, that could knock out power in parts of New England from Sunday night, Dec. 27, through Monday night, with renewed flood threat. The NWS Storm Prediction Center Day 1 outlook (issued 0523Z Dec 27) shows only a marginal risk of severe thunderstorms for portions of coastal North Carolina.",
+      "limits": "Outage totals are forecasts, not counts; this is a regional event, not a national bulk-grid failure.",
+      "source": {
+        "href": "https://dailyvoice.com/article/flood-threat-returns-as-noreaster-closes-in-where-snow-could-reach-12-inches/",
+        "label": "Daily Voice (AccuWeather) & NWS SPC, Dec 26-27, 2026",
+        "asOf": "2026-12-27"
+      }
+    },
+    {
+      "id": "lebanon-hezbollah-2026-12-27",
+      "factor": "geopolitical",
+      "title": "Israel kills Hezbollah's top military commander and strikes Lebanon's Bekaa Valley",
+      "status": "confirmed",
+      "summary": "BBC reports Hezbollah's top military commander was killed in an Israeli air strike; Al Jazeera reports Israel then pounded Lebanon's Bekaa Valley, and street protests briefly halted Beirut airport flights.",
+      "limits": "Retaliation risk is not an ordered attack on the United States and has no confirmed direct U.S. supply effect.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+        "label": "BBC News, Dec 27, 2026",
+        "asOf": "2026-12-27"
+      }
+    },
+    {
+      "id": "iraq-embassy-warning-2026-12-27",
+      "factor": "geopolitical",
+      "title": "Iran-allied militia warns residents near the U.S. Embassy in Iraq to evacuate",
+      "status": "developing",
+      "summary": "The New York Times reports an Iran-allied militia warned residents living near the U.S. Embassy in Iraq to evacuate, amid a push by Iraq's new government to bring armed factions under state control.",
+      "limits": "A warning is not a confirmed attack; the article was read via headline/feed because the page blocked automated fetches.",
+      "source": {
+        "href": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+        "label": "The New York Times, Dec 26, 2026",
+        "asOf": "2026-12-26"
+      }
+    },
+    {
+      "id": "poland-drone-2026-12-27",
+      "factor": "geopolitical",
+      "title": "Probable Russian drone violates Polish airspace; Finland reports new Russian airspace violation",
+      "status": "confirmed",
+      "summary": "Polish Prime Minister Donald Tusk said a drone, probably Russian, violated Polish airspace near Hrubieszow on December 26; BBC reports Finland accused Russia of a new airspace violation days after shooting down a suspected missile.",
+      "limits": "No NATO Article 4 or 5 action has been confirmed in this review.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+        "label": "BBC News & @donaldtusk on X, Dec 26, 2026",
+        "asOf": "2026-12-26"
+      }
+    },
+    {
+      "id": "cuba-pressure-2026-12-27",
+      "factor": "geopolitical",
+      "title": "U.S. pressure on Cuba continues; prediction-market odds of a strike by Dec 31 ease to about 11 percent",
+      "status": "developing",
+      "summary": "BBC reports the U.S. ambassador called Cuba's government shaky as U.S. military activity in the region draws attention. Polymarket's 'US strike on Cuba by December 31' contract traded near 11 percent on December 27, down from about 17 percent a day earlier.",
+      "limits": "Market prices are crowd estimates, not official intent; military activity is not an ordered strike.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+        "label": "BBC News & Polymarket, Dec 27, 2026",
+        "asOf": "2026-12-27"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2026-12-27",
+      "factor": "civil",
+      "title": "No confirmed nationwide civil disruption; Insurrection Act-by-Dec 31 market at 0.4 percent",
+      "status": "confirmed",
+      "summary": "This review found no confirmed multi-state civil disruption affecting food or fuel resupply. Polymarket's 'Insurrection Act invoked by December 31' contract stood at 0.4 percent on December 27, 2026.",
+      "limits": "Market odds are not forecasts by any authority.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 27, 2026",
+        "asOf": "2026-12-27"
+      }
+    },
+    {
+      "id": "cyber-grid-2026-12-27",
+      "factor": "cyber",
+      "title": "No new confirmed multi-region U.S. grid or water cyber disruption found in this review",
+      "status": "unverified",
+      "summary": "A December 27 search found no new confirmed cyber incident interrupting U.S. power, water, fuel, or payments across multiple regions; a December 19 trade-press report about a new cyberweapon used against U.S. water systems was not re-verified today.",
+      "limits": "CISA advisories were not individually re-read in this review.",
+      "source": {
+        "href": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+        "label": "The Register, Dec 19, 2026 (not re-verified)",
+        "asOf": "2026-12-19"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-26",
       "factor": "energy",
@@ -4040,6 +4144,46 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 27, 2026",
+      "usedFor": "U.S. national regular gas average ($3.3413/gal) on December 27, 2026."
+    },
+    {
+      "href": "https://dailyvoice.com/article/flood-threat-returns-as-noreaster-closes-in-where-snow-could-reach-12-inches/",
+      "label": "Daily Voice, Dec 26, 2026",
+      "usedFor": "Nor'easter New England power-outage and gust forecast for Dec 27-28."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+      "label": "NWS SPC Day 1 Outlook, Dec 27, 2026",
+      "usedFor": "Marginal severe risk limited to coastal North Carolina."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "label": "BBC News, Dec 27, 2026",
+      "usedFor": "Israeli strike killing Hezbollah's top military commander."
+    },
+    {
+      "href": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "label": "The New York Times, Dec 26, 2026",
+      "usedFor": "Militia evacuation warning near the U.S. Embassy in Iraq."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "label": "BBC News, Dec 26, 2026",
+      "usedFor": "Finland Russian airspace violation."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "label": "BBC News, Dec 27, 2026",
+      "usedFor": "U.S.-Cuba pressure and military activity."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Dec 27, 2026",
+      "usedFor": "Insurrection Act and Cuba strike market odds on December 27, 2026."
+    },
     {
       "href": "https://gasprices.aaa.com/",
       "label": "AAA Fuel Prices, Dec 24, 2026",
