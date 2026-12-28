@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-27T12:10:00Z",
+  "reviewedAt": "2026-12-28T12:00:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 27, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On energy, AAA's national regular gasoline average eased to $3.341 per gallon with no domestic supply interruption. On weather, a post-Christmas Nor'easter threatens New England with coastal gusts that could cause regional power outages Sunday night into Monday, and SPC shows only a marginal severe-storm risk near coastal North Carolina. No new confirmed multi-region grid or water cyber disruption was found. Civil disruption signals stay low, with the Insurrection Act-by-December 31 market at 0.4 percent. Geopolitical background risk remains elevated: Israel killed Hezbollah's top military commander and struck the Bekaa Valley, an Iran-allied militia warned residents near the U.S. Embassy in Iraq to evacuate, a probable Russian drone entered Polish airspace and Finland reported another violation, and U.S. pressure on Cuba continues though strike-by-December 31 market odds eased to about 11 percent. None of these is an ordered attack on the United States or a confirmed domestic supply shock, so about two weeks of food and water remains the right national target.",
+  "rationale": "Level 4 holds after the December 28, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, the United States carried out a strike on a military facility and naval shipyard in the Port of Havana overnight, and the President warned of further strikes if Cuba retaliates; this is a real escalation in the Caribbean but not an attack on the United States or a domestic supply shock, and markets are lower but orderly. On weather, a strengthening nor'easter has knocked out power to more than 280,000 homes and businesses in Virginia and West Virginia, with more than 60 million people under flood watches, a serious regional event rather than a national grid failure; SPC forecasts no severe thunderstorm areas nationally today. On energy, AAA's national regular gasoline average eased to $3.335 per gallon with no domestic supply interruption. On cyber, Coinbase disclosed that hackers exploited a bug to take corporate cash on Christmas, with customer funds reported unaffected; no new confirmed multi-region grid or water cyber disruption was found. Civil disruption signals stay low for the near term, with the Insurrection Act-by-December 31 market at 0.6 percent, though longer-dated 2027 contracts rose sharply. About two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "cuba-strike-2026-12-28",
+      "factor": "geopolitical",
+      "title": "U.S. strikes military targets in Havana; President warns of more if Cuba retaliates",
+      "status": "confirmed",
+      "summary": "NPR reports President Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana and called the strike completely successful. The New York Times reports he said it targeted Cuba's drone and missile program, warned of further strikes if Cuba retaliated, and that the operation was undertaken without congressional authorization.",
+      "limits": "No Cuban retaliation against the United States and no domestic supply effect has been confirmed in this review.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+        "label": "NPR & The New York Times, Dec 28, 2026",
+        "asOf": "2026-12-28"
+      }
+    },
+    {
+      "id": "noreaster-outages-2026-12-28",
+      "factor": "weather",
+      "title": "Nor'easter cuts power to more than 280,000 in Virginia and West Virginia; 60 million under flood watches",
+      "status": "developing",
+      "summary": "CNN reports a rapidly strengthening nor'easter bringing heavy rain, damaging winds and mountain snow to the Northeast, more than 280,000 homes and businesses without power in Virginia and West Virginia per PowerOutage.us, more than 60 million people under flood watches, and hundreds of canceled flights. The NWS Storm Prediction Center Day 1 outlook (issued 0529Z Dec 28) forecasts no severe thunderstorm areas.",
+      "limits": "Outage counts change hourly; this is a regional event, not a national bulk-grid failure.",
+      "source": {
+        "href": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+        "label": "CNN & NWS SPC, Dec 28, 2026",
+        "asOf": "2026-12-28"
+      }
+    },
+    {
+      "id": "aaa-fuel-2026-12-28",
+      "factor": "energy",
+      "title": "U.S. regular gas edges down to $3.335/gal; diesel $4.907, no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3348 per gallon on December 28, 2026, down from $3.3413 the day before, and diesel was $4.9074, with no confirmed domestic fuel supply interruption.",
+      "limits": "National averages mask regional variation; oil-price reaction to the Cuba strike was not separately checked.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 28, 2026",
+        "asOf": "2026-12-28"
+      }
+    },
+    {
+      "id": "coinbase-hack-2026-12-28",
+      "factor": "cyber",
+      "title": "Coinbase says hackers exploited a bug to take corporate cash; customer funds reported unaffected",
+      "status": "confirmed",
+      "summary": "Reuters reports Coinbase said a bug in its platform was exploited as hackers took a small amount of corporate cash. CoinDesk reports onchain estimates near $86 million and that the exchange says customer funds were unaffected. No new confirmed multi-region U.S. grid or water cyber disruption was found in this review.",
+      "limits": "A single company's loss, not a payment-system outage; loss figures are outside onchain estimates.",
+      "source": {
+        "href": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings",
+        "label": "CoinDesk & Reuters, Dec 26-28, 2026",
+        "asOf": "2026-12-28"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2026-12-28",
+      "factor": "civil",
+      "title": "No confirmed nationwide civil disruption; Insurrection Act-by-Dec 31 market at 0.6 percent, 2027 contracts up sharply",
+      "status": "confirmed",
+      "summary": "This review found no confirmed multi-state civil disruption affecting food or fuel resupply. Polymarket's 'Insurrection Act invoked by December 31' contract stood at about 0.6 percent on December 28, 2026, while the June 30, 2027 contract rose to about 37 percent, up about 21 points in a day.",
+      "limits": "Market odds are crowd estimates, not forecasts by any authority; the cause of the 2027 move was not confirmed.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 28, 2026",
+        "asOf": "2026-12-28"
+      }
+    },
     {
       "id": "aaa-fuel-2026-12-27",
       "factor": "energy",
@@ -4144,6 +4209,36 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "label": "NPR, U.S. strike on Cuba, Dec 28, 2026",
+      "usedFor": "U.S. strike on the military facility and naval shipyard in the Port of Havana, December 28, 2026."
+    },
+    {
+      "href": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+      "label": "CNN, Nor'easter live coverage, Dec 28, 2026",
+      "usedFor": "Nor'easter power outages in Virginia and West Virginia, flood watches, and canceled flights, December 28, 2026."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+      "label": "NWS Storm Prediction Center Day 1 Outlook, Dec 28, 2026",
+      "usedFor": "Day 1 outlook forecasting no severe thunderstorm areas nationally, December 28, 2026."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 28, 2026",
+      "usedFor": "U.S. national regular gas ($3.3348/gal) and diesel ($4.9074/gal) averages on December 28, 2026."
+    },
+    {
+      "href": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings",
+      "label": "CoinDesk, Coinbase theft, Dec 28, 2026",
+      "usedFor": "Coinbase bug exploited to take corporate cash; customer funds reported unaffected."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Insurrection Act invoked by, Dec 28, 2026",
+      "usedFor": "Insurrection Act invoked by December 31 and June 30, 2027 market odds on December 28, 2026."
+    },
     {
       "href": "https://gasprices.aaa.com/",
       "label": "AAA Fuel Prices, Dec 27, 2026",
