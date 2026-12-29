@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-28T12:00:00Z",
+  "reviewedAt": "2026-12-29T12:05:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,75 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 28, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, the United States carried out a strike on a military facility and naval shipyard in the Port of Havana overnight, and the President warned of further strikes if Cuba retaliates; this is a real escalation in the Caribbean but not an attack on the United States or a domestic supply shock, and markets are lower but orderly. On weather, a strengthening nor'easter has knocked out power to more than 280,000 homes and businesses in Virginia and West Virginia, with more than 60 million people under flood watches, a serious regional event rather than a national grid failure; SPC forecasts no severe thunderstorm areas nationally today. On energy, AAA's national regular gasoline average eased to $3.335 per gallon with no domestic supply interruption. On cyber, Coinbase disclosed that hackers exploited a bug to take corporate cash on Christmas, with customer funds reported unaffected; no new confirmed multi-region grid or water cyber disruption was found. Civil disruption signals stay low for the near term, with the Insurrection Act-by-December 31 market at 0.6 percent, though longer-dated 2027 contracts rose sharply. About two weeks of food and water remains the right national target.",
+  "rationale": "Level 4 holds after the December 29, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, a day after U.S. strikes on military sites in Havana, the President said the United States is \"not finished\" if Cuba does not come up with the right answer, and the UN Security Council holds an emergency meeting today; Reuters reports U.S. officials said intelligence does not indicate Cuba can launch a drone attack on the United States. Separately, Russia's president acknowledged a Russian cruise missile entered Finnish airspace last week, calling it a technical malfunction. These are real escalation signals but not an attack on the United States or a domestic supply shock. On weather, the nor'easter killed at least three people and outages that peaked near 750,000 customers were easing early today, with Virginia under a state of emergency; this is a serious regional event, not a national grid failure. On energy, AAA's national regular gasoline average eased to $3.329 per gallon with no domestic supply interruption. No new confirmed multi-region grid or water cyber disruption was found. Civil disruption signals stay low, with the Insurrection Act-by-December 31 market at 0.5 percent and the June 30, 2027 contract back down to about 15 percent from about 37 percent a day earlier. About two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "cuba-not-finished-2026-12-29",
+      "factor": "geopolitical",
+      "title": "President says U.S. is 'not finished' with Cuba; UN Security Council meets in emergency session",
+      "status": "developing",
+      "summary": "The Guardian reports the President said \"If they don't come up with the right answer, we're not finished\" after the December 28 strikes on Havana. NPR reports the UN Security Council is holding an emergency meeting on the strikes on December 29. Reuters reports U.S. officials said intelligence does not indicate Cuba has the capability to launch a drone attack on the United States.",
+      "limits": "No Cuban retaliation against the United States and no domestic supply effect has been confirmed in this review.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+        "label": "NPR, The Guardian & Reuters, Dec 29, 2026",
+        "asOf": "2026-12-29"
+      }
+    },
+    {
+      "id": "finland-missile-2026-12-29",
+      "factor": "geopolitical",
+      "title": "Russia acknowledges cruise missile entered Finnish airspace",
+      "status": "confirmed",
+      "summary": "BBC and NPR report Russia's president said, after a call with Finland's president, that a Russian cruise missile crossed into Finnish airspace last week due to a technical malfunction, a rare admission.",
+      "limits": "Described as unintentional; no NATO military response was confirmed in this review.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+        "label": "BBC & NPR, Dec 28-29, 2026",
+        "asOf": "2026-12-29"
+      }
+    },
+    {
+      "id": "noreaster-deaths-2026-12-29",
+      "factor": "weather",
+      "title": "Nor'easter kills at least three; outages that peaked near 750,000 easing",
+      "status": "developing",
+      "summary": "NPR reports at least three people were killed Monday as the storm knocked down trees and power lines along the East Coast. USA Today reports nearly 750,000 customers were without power around 12:30 a.m. ET on December 29. CNN reports Virginia declared a state of emergency, with more snow and freezing temperatures possibly delaying restoration.",
+      "limits": "Outage counts change hourly; this is a regional event, not a national bulk-grid failure.",
+      "source": {
+        "href": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+        "label": "NPR, USA Today & CNN, Dec 28-29, 2026",
+        "asOf": "2026-12-29"
+      }
+    },
+    {
+      "id": "aaa-fuel-2026-12-29",
+      "factor": "energy",
+      "title": "U.S. regular gas eases to $3.329/gal; diesel $4.913, no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3290 per gallon on December 29, 2026, down from $3.3348 the day before and $3.5174 a month ago; diesel was $4.9125. No confirmed domestic fuel supply interruption was found.",
+      "limits": "National averages mask regional variation.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 29, 2026",
+        "asOf": "2026-12-29"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2026-12-29",
+      "factor": "civil",
+      "title": "No confirmed nationwide civil disruption; Insurrection Act 2027 odds fall back",
+      "status": "confirmed",
+      "summary": "This review found no confirmed multi-state civil disruption affecting food or fuel resupply. Polymarket's 'Insurrection Act invoked by December 31' contract stood at about 0.5 percent on December 29, 2026, and the June 30, 2027 contract fell to about 15 percent from about 37 percent a day earlier.",
+      "limits": "Market odds are crowd estimates, not forecasts by any authority.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 29, 2026",
+        "asOf": "2026-12-29"
+      }
+    },
     {
       "id": "cuba-strike-2026-12-28",
       "factor": "geopolitical",
@@ -4209,6 +4274,36 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "label": "NPR, UN Security Council emergency meeting on Cuba, Dec 29, 2026",
+      "usedFor": "UN Security Council emergency meeting on the December 28 strikes on Havana, December 29, 2026."
+    },
+    {
+      "href": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "label": "The Guardian, Cuba strikes live, Dec 29, 2026",
+      "usedFor": "President saying the United States is not finished if Cuba does not come up with the right answer, December 29, 2026."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+      "label": "BBC, Russian missile entered Finnish airspace, Dec 28, 2026",
+      "usedFor": "Russia acknowledging a cruise missile entered Finnish airspace due to a technical malfunction."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+      "label": "NPR, East Coast storm, Dec 29, 2026",
+      "usedFor": "Nor'easter deaths and East Coast storm impacts, December 29, 2026."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 29, 2026",
+      "usedFor": "U.S. national regular gas ($3.3290/gal) and diesel ($4.9125/gal) averages on December 29, 2026."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Insurrection Act invoked by, Dec 29, 2026",
+      "usedFor": "Insurrection Act invoked by December 31 and June 30, 2027 market odds on December 29, 2026."
+    },
     {
       "href": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
       "label": "NPR, U.S. strike on Cuba, Dec 28, 2026",
