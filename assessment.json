@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-30T11:53:14Z",
+  "reviewedAt": "2026-12-31T12:10:00Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,88 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 30, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, the President described talks with Cuba as extremely good, even though Cuba had severed remaining diplomatic ties, and most airspace over Cuba reopened to U.S. airlines; no deal has been announced. In the Middle East, the Houthis claimed attacks on Saudi energy sites, a tanker was hit at Saudi Arabia's Jazan refinery, and Iran claimed tankers caught fire in the Strait of Hormuz, but oil prices slipped on reported gains in U.S. crude inventories. Russia renewed demands on NATO and struck Ukrainian infrastructure, without a confirmed new attack on NATO. On weather, the nor'easter death toll rose to at least six while East Coast outages declined, with more than 350,000 customers still without power on the evening of December 29; a major storm is bringing flooding and heavy mountain snow to California and the West. These are serious regional events, and some local stores have seen short-term shortages. On energy, AAA's national regular gasoline average edged up to $3.337 per gallon. Port rail delays continue in Southern California. On cyber, several states have declared emergencies this month after attacks on government systems, but no cyber disruption of the national grid, water, or fuel supply was confirmed. Civil disruption signals remain limited; the Insurrection Act-by-December 31 market is at about 0.15 percent, while the June 30, 2027 contract rose to about 20.5 percent. About two weeks of food and water remains the right national target.",
+  "rationale": "Level 4 holds after the December 31, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, The New York Times and Axios report the President met top officials on December 30 to discuss renewed strikes on Iran; the Times says no final decision has been made. Iran's foreign minister said Iran is ready for war, and Iran's military says seven tankers struck naval mines near the Strait of Hormuz overnight, 13 in two days. Brent crude rose more than 4.5 percent to top $88 a barrel. These are serious escalation signals but not an ordered attack on the United States or a domestic supply interruption. After the U.S. strike on a Havana naval shipyard, NPR reports Cuba has detained several dissidents; no deal or further U.S. strike was confirmed. On cyber, WSMV reports cybersecurity incidents have disrupted online utility payment and bill-mailing services in several Middle Tennessee and southern Kentucky cities; service itself was not reported interrupted. On weather, a powerful storm is bringing flooding, mudslides and road closures to California through New Year's, a serious regional event, not a national distribution failure. AAA's national regular gasoline average is $3.338 per gallon with no domestic supply interruption. Civil disruption signals stay low: the Insurrection Act-by-December 31 market is at 0.15 percent, while the thinly traded June 30, 2027 contract is about 47 percent and has swung widely day to day. About two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "iran-strikes-weighed-2026-12-31",
+      "factor": "geopolitical",
+      "title": "Reports say the President is weighing renewed strikes on Iran; Iran says it is ready for war",
+      "status": "developing",
+      "summary": "Al Jazeera, citing The New York Times and Axios, reports the President met top administration officials on December 30 to discuss options for renewed combat operations against Iran. The Times said no final decision had been made and that he had considered resuming strikes and pulled back several times this year. The New York Times reports Iran's foreign minister, Abbas Araghchi, said Iran is ready for war.",
+      "limits": "No strike order or attack was confirmed in this review. An unnamed-source report that Israel could strike within days is unverified.",
+      "source": {
+        "href": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+        "label": "Al Jazeera, citing NYT & Axios, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "hormuz-mines-oil-2026-12-31",
+      "factor": "energy",
+      "title": "Iran says 13 tankers hit mines near Hormuz in two days; Brent tops $88",
+      "status": "developing",
+      "summary": "Al Jazeera reports Brent crude rose more than 4.5 percent on December 31 to top $88 a barrel after the Iran strike reports. Iran's military said seven oil tankers struck naval mines near the Strait of Hormuz overnight, bringing the two-day total to 13.",
+      "limits": "The mine strike counts are Iran's military claim. Higher crude prices are not a domestic fuel distribution failure.",
+      "source": {
+        "href": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+        "label": "Al Jazeera, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "tn-ky-utility-payment-cyber-2026-12-31",
+      "factor": "cyber",
+      "title": "Cyber incidents disrupt utility payment systems in Tennessee and Kentucky cities",
+      "status": "developing",
+      "summary": "WSMV reports multiple cities in Middle Tennessee and southern Kentucky have had online utility payment problems after cybersecurity incidents, including one believed to be AI-fueled. Clarksville Gas and Water said its third-party vendor's bill printing and mailing services are down and it will waive late fees for affected customers.",
+      "limits": "Reported effects are on billing and payments, not on gas, water or power delivery. Attribution and restoration timelines remain under investigation.",
+      "source": {
+        "href": "https://www.wsmv.com/2026/12/30/cyber-attacks-have-shut-down-billing-services-tn-ky-cities-heres-what-know/",
+        "label": "WSMV, Dec 30, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "california-storm-2026-12-31",
+      "factor": "weather",
+      "title": "California storm brings flooding, closures; Rose Parade postponed",
+      "status": "confirmed",
+      "summary": "NPR reports a massive winter storm is pounding California with heavy rain and snow into the New Year. The BBC reports the Rose Parade has been postponed for the first time ever because of the storm.",
+      "limits": "A serious regional event; no national distribution failure was found.",
+      "source": {
+        "href": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+        "label": "BBC & NPR, Dec 30-31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "aaa-fuel-2026-12-31",
+      "factor": "energy",
+      "title": "U.S. regular gas $3.338/gal; diesel $4.877, no domestic supply interruption",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3380 per gallon on December 31, 2026, versus $3.3370 the day before and $3.5065 a month ago; diesel was $4.8770. No confirmed domestic fuel supply interruption was found.",
+      "limits": "National averages mask regional variation, and crude moves can reach pumps with a lag.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2026-12-31",
+      "factor": "civil",
+      "title": "No confirmed nationwide civil disruption; Insurrection Act-by-Dec 31 market near zero",
+      "status": "confirmed",
+      "summary": "Polymarket's Insurrection Act-by-December 31 contract was about 0.15 percent on December 31. The June 30, 2027 contract was about 47 percent on thin volume after large day-to-day swings.",
+      "limits": "Prediction markets are thinly traded signals, not forecasts of fact.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
     {
       "id": "cuba-talks-2026-12-30",
       "factor": "geopolitical",
@@ -4464,6 +4542,36 @@
     "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
   ],
   "sources": [
+    {
+      "href": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+      "label": "Al Jazeera, Iran strike reports and oil, Dec 31, 2026",
+      "usedFor": "Reports of renewed U.S. strikes under consideration on Iran; Hormuz mine strikes; Brent above $88."
+    },
+    {
+      "href": "https://www.wsmv.com/2026/12/30/cyber-attacks-have-shut-down-billing-services-tn-ky-cities-heres-what-know/",
+      "label": "WSMV, Tennessee and Kentucky utility payment cyber incidents, Dec 30, 2026",
+      "usedFor": "Cyber incidents disrupting utility billing and payments in several cities."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "label": "BBC, Rose Parade postponed over California storm, Dec 31, 2026",
+      "usedFor": "California storm flooding and disruption."
+    },
+    {
+      "href": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+      "label": "NPR Morning News Brief, Dec 31, 2026",
+      "usedFor": "Cuba detains dissidents after U.S. attacks; Russia-Ukraine ceasefire; California storm."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Dec 31, 2026",
+      "usedFor": "National gasoline and diesel averages."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Insurrection Act invoked by, Dec 31, 2026",
+      "usedFor": "Civil disruption market signal."
+    },
     {
       "href": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
       "label": "CNA / AFP, Cuba talks after U.S. strikes, Dec 30, 2026",
