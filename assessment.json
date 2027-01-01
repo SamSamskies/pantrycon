@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2026-12-31T12:10:00Z",
+  "reviewedAt": "2027-01-01T11:56:23Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,200 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the December 31, 2026 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or payment collapse is underway. On geopolitics, The New York Times and Axios report the President met top officials on December 30 to discuss renewed strikes on Iran; the Times says no final decision has been made. Iran's foreign minister said Iran is ready for war, and Iran's military says seven tankers struck naval mines near the Strait of Hormuz overnight, 13 in two days. Brent crude rose more than 4.5 percent to top $88 a barrel. These are serious escalation signals but not an ordered attack on the United States or a domestic supply interruption. After the U.S. strike on a Havana naval shipyard, NPR reports Cuba has detained several dissidents; no deal or further U.S. strike was confirmed. On cyber, WSMV reports cybersecurity incidents have disrupted online utility payment and bill-mailing services in several Middle Tennessee and southern Kentucky cities; service itself was not reported interrupted. On weather, a powerful storm is bringing flooding, mudslides and road closures to California through New Year's, a serious regional event, not a national distribution failure. AAA's national regular gasoline average is $3.338 per gallon with no domestic supply interruption. Civil disruption signals stay low: the Insurrection Act-by-December 31 market is at 0.15 percent, while the thinly traded June 30, 2027 contract is about 47 percent and has swung widely day to day. About two weeks of food and water remains the right national target.",
+  "rationale": "Level 4 holds after the January 1, 2027 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or general payment collapse is underway. On geopolitics, the President said on December 31 that nothing imminent was planned against Iran and no decision had been made; regional foreign ministers are to meet in Tehran on January 3, while the Strait of Hormuz remains a serious disruption to global oil supply. Cuba has signaled openness to dialogue after the December 28 U.S. strike, though no deal has been announced. Russia repeated its demands on NATO, and China and Taiwan exchanged familiar positions in New Year addresses. On cyber, Virginia became the fifth state to declare an emergency over attacks on public services; unemployment benefits in several states have been disrupted, a meaningful harm to affected households that has not been shown to stop essential resupply. On weather, a rare high risk of excessive rainfall covers parts of Southern California, with heavy snow across the West; this is a serious regional event. Brent crude ended 2026 at $90.33 a barrel, but AAA's national regular gasoline average eased to $3.335 per gallon, and EIA reported higher crude and distillate stocks for the week ending December 25. There have been protests against the Cuba strike; the Polymarket contract on invoking the Insurrection Act by December 31, 2026 resolved No, and the thinly traded June 30, 2027 contract is about 7 percent. About two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "iran-hormuz-2027-01-01",
+      "factor": "geopolitical",
+      "title": "President says nothing imminent against Iran; regional talks set for January 3",
+      "status": "developing",
+      "summary": "RFE/RL reports the President said on December 31 that there was \"nothing imminent\" planned against Iran and that no decision had been made. Foreign ministers from Turkey, Saudi Arabia, Qatar, Egypt, and Pakistan are scheduled to meet in Tehran on January 3. RFE/RL reports the Strait of Hormuz, which carries roughly 20 percent of global oil supplies, has remained closed due to Iranian attacks on ships.",
+      "limits": "The decision on further strikes remains open. Earlier intermittent strikes and the closure of Hormuz continue to pose energy risk; this review found no confirmation of a newly ordered large-scale attack.",
+      "source": {
+        "href": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+        "label": "RFE/RL, Iran and regional talks, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "cuba-dialogue-2027-01-01",
+      "factor": "geopolitical",
+      "title": "Cuba signals openness to dialogue after U.S. strike; missile claim disputed",
+      "status": "developing",
+      "summary": "Al Jazeera reports Cuba's deputy foreign minister told AP on December 31 that structured dialogue with the U.S. is possible if Washington respects Cuba and international law. Cuba had severed remaining diplomatic ties after the December 28 U.S. strike on Havana. On December 31 the President directed the attorney general to consider whether the Communist Control Act of 1954 could be used against persons and organizations tied to the Cuban government.",
+      "limits": "No agreement or further U.S. strike was confirmed. Planning or political pressure is not an ordered attack.",
+      "source": {
+        "href": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+        "label": "Al Jazeera, Cuba and U.S. talks, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "cuba-missile-claim-2027-01-01",
+      "factor": "geopolitical",
+      "title": "Claim that Cuba is developing missiles able to hit the U.S. is unverified",
+      "status": "unverified",
+      "summary": "Reuters reported on December 31 that, according to sources, U.S. intelligence assessments do not support the President's claim that Cuba is developing missiles capable of striking the United States.",
+      "limits": "Reuters attributed this to unnamed sources. This review could not verify the underlying capabilities.",
+      "source": {
+        "href": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+        "label": "Reuters, U.S. intelligence and Cuban missiles, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "russia-nato-2027-01-01",
+      "factor": "geopolitical",
+      "title": "Russia repeats demand for NATO to return to 1997 lines",
+      "status": "confirmed",
+      "summary": "Euronews reports Russia's foreign minister Sergei Lavrov repeated Moscow's demand for no further NATO enlargement and withdrawal of alliance troops and bases to the 1997 lines; Poland's foreign minister rejected the position. As earlier context, the BBC reported on December 28 that Putin acknowledged responsibility for a Russian cruise missile shot down over Finland and called the incident unintentional.",
+      "limits": "The latest exchange is a diplomatic dispute. This review confirmed no new direct attack on a NATO member in the past day.",
+      "source": {
+        "href": "https://www.euronews.com/2026/12/31/lavrov-wants-nato-back-to-1997-borders-sikorski-suggests-return-to-budapest-memorandum",
+        "label": "Euronews, Russia and NATO, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "china-taiwan-2027-01-01",
+      "factor": "geopolitical",
+      "title": "Xi urges peaceful reunification; Taiwan's Lai calls for preserving status quo",
+      "status": "confirmed",
+      "summary": "AP reports China's Xi Jinping called for peaceful reunification with Taiwan on New Year's Eve. Taiwan's President Lai Ching-te called on January 1 for peace and preservation of the status quo, while saying Taiwan must strengthen its defenses against growing Chinese threats.",
+      "limits": "These are policy statements. The report does not describe a blockade, invasion, or interruption of chip shipments.",
+      "source": {
+        "href": "https://wtop.com/world/2026/12/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+        "label": "AP via WTOP, China and Taiwan New Year addresses, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "state-cyber-2027-01-01",
+      "factor": "cyber",
+      "title": "Virginia becomes fifth state to declare emergency over cyberattacks on public services",
+      "status": "confirmed",
+      "summary": "CBS News reports Virginia's governor declared a state of emergency on December 31 after cyberattacks on state agencies, joining Maryland, Missouri, Kansas, and Wyoming. CBS, citing AP, reports at least 17 states' unemployment systems were hit in December, leaving thousands of jobless workers unable to collect benefits; Maryland's system remained down nearly four weeks later. AFP reports Virginia's declaration frees up to $12 million and allows deployment of National Guard members for cyber defense.",
+      "limits": "The reported harm is to public benefits and state systems. These reports do not describe an attack that stopped the bulk power grid or general consumer payment networks. Attribution was not established.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+        "label": "CBS News, Virginia cyberattack emergency, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "cisa-kev-2027-01-01",
+      "factor": "cyber",
+      "title": "CISA adds nine exploited vulnerabilities on December 30 and 31",
+      "status": "confirmed",
+      "summary": "CISA's Known Exploited Vulnerabilities catalog, released December 31, lists eight vulnerabilities added December 30 in Trellix, Broadcom VMware, and PaperCut products, and one added December 31 in Halo Service Solutions HaloPSA.",
+      "limits": "A catalog listing calls for mitigation and does not by itself show that household services were interrupted.",
+      "source": {
+        "href": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+        "label": "CISA Known Exploited Vulnerabilities catalog, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "western-storm-2027-01-01",
+      "factor": "weather",
+      "title": "Rare high risk of excessive rainfall in Southern California; heavy snow spreads across West",
+      "status": "confirmed",
+      "summary": "The Weather Prediction Center's January 1 discussion says a rare High Risk of excessive rainfall, along with severe storms, is in effect for parts of Southern California, with serious flooding, mudslide, and debris-flow threats. Another 1 to 3 feet of snow was expected in the Sierra Nevada, with heavy snow shifting toward the Great Basin and Rockies for the weekend; Arizona and Nevada may see flash flooding. The National Weather Service had active winter storm warnings and watches across several western states and Alaska, plus flood and tornado alerts in California. The Storm Prediction Center set a Slight Risk of severe thunderstorms for parts of Southern California.",
+      "limits": "A dangerous regional storm that could disrupt western roads and local deliveries. This review found no failure of national distribution.",
+      "source": {
+        "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd&version=0&fmt=reg",
+        "label": "NWS Weather Prediction Center short-range discussion, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "california-grid-2027-01-01",
+      "factor": "grid",
+      "title": "PG&E storm outages fall to about 12,000 customers",
+      "status": "developing",
+      "summary": "PG&E reported that about 12,000 customers in its service area remained without power as of 9 p.m. Pacific time on December 31, down from 24,000 that morning.",
+      "limits": "One utility's figures before the peak of the latest Southern California rainfall. Further outages remain possible; this review did not collect a comprehensive national outage count.",
+      "source": {
+        "href": "https://www.pge.com/en/newsroom/currents/safety/pg-e-prepares-for-strong-winter-storm-across-northern-and-centra.html",
+        "label": "PG&E, storm power restoration, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "tropical-seismic-2027-01-01",
+      "factor": "weather",
+      "title": "No active tropical cyclones; no large U.S. earthquake in the past day",
+      "status": "confirmed",
+      "summary": "The National Hurricane Center listed no active tropical storms on January 1. USGS recorded six earthquakes of magnitude 4.5 or greater worldwide in the past day, the largest magnitude 5.1; all were outside the United States and none carried a tsunami flag.",
+      "limits": "A snapshot of two feeds; both change as new events occur.",
+      "source": {
+        "href": "https://www.nhc.noaa.gov/CurrentStorms.json",
+        "label": "National Hurricane Center current storms, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "wildfire-2027-01-01",
+      "factor": "weather",
+      "title": "Current official national wildfire status not verified",
+      "status": "unverified",
+      "summary": "A January 1 search of recent news found no report of a major new nationwide wildfire emergency. The National Interagency Fire Center page retrieved during this review displayed an old report from October 14, 2026, so it was not used as current evidence.",
+      "limits": "The absence of a news report is not proof that no significant wildfires are burning. The Weather Prediction Center does warn that burn scars in Southern California are susceptible to debris flows."
+    },
+    {
+      "id": "aaa-fuel-2027-01-01",
+      "factor": "energy",
+      "title": "U.S. regular gas eases to $3.335/gal; diesel $4.853",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3345 per gallon on January 1, 2027, down from $3.3380 the day before and $3.4889 a month ago, but above $2.8335 a year ago. Diesel fell to $4.8532 from $4.8770 the day before.",
+      "limits": "National averages mask regional variation, and crude price increases can reach pumps with a lag.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "oil-brent-2027-01-01",
+      "factor": "energy",
+      "title": "Brent crude ends 2026 at $90.33 a barrel",
+      "status": "confirmed",
+      "summary": "Dow Jones, via Morningstar, reports front-month ICE Brent crude for March delivery settled at $90.33 a barrel on December 31, 2026, up 48.45 percent over the year, after its largest one-day dollar and percentage gain since December 17.",
+      "limits": "A higher crude price is a cost and risk signal, not itself a domestic fuel distribution failure.",
+      "source": {
+        "href": "https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk",
+        "label": "Dow Jones via Morningstar, Brent settlement, Dec 31, 2026",
+        "asOf": "2026-12-31"
+      }
+    },
+    {
+      "id": "eia-stocks-2027-01-01",
+      "factor": "supply-chain",
+      "title": "EIA reports crude and distillate inventories rose in the week ending December 25",
+      "status": "confirmed",
+      "summary": "EIA reports that in the week ending December 25, 2026, commercial crude oil inventories rose 5.0 million barrels to 428.3 million barrels, 1 percent above the five-year average. Distillate inventories rose 4.4 million barrels and stood 1 percent below the five-year average. Gasoline inventories fell 0.5 million barrels and matched the five-year average. Refineries ran at 97.3 percent of capacity.",
+      "limits": "The data cover the week before the latest rise in crude prices and do not measure local station availability.",
+      "source": {
+        "href": "https://ir.eia.gov/wpsr/summary.txt",
+        "label": "EIA Weekly Petroleum Status Report summary, week ending Dec 25, 2026",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2027-01-01",
+      "factor": "civil",
+      "title": "Protests over Cuba strikes; Insurrection Act market for 2026 resolves No",
+      "status": "confirmed",
+      "summary": "WGN reports protesters rallied across the Chicago area on December 30 against U.S. military action in Cuba. Polymarket's contract on whether the Insurrection Act would be invoked by December 31, 2026 closed and resolved No. On January 1, the June 30, 2027 contract was about 7 percent and the December 31, 2027 contract about 13 percent.",
+      "limits": "Protest reporting is limited to individual local demonstrations. Prediction-market prices are thinly traded signals, not evidence that civil order has broken down or is secure.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Insurrection Act invoked by, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
     {
       "id": "iran-strikes-weighed-2026-12-31",
       "factor": "geopolitical",
@@ -4535,13 +4725,114 @@
   "methodology": "A person reviews this snapshot on a 5-to-1 household scale. Five is the calm end and one is the critical end. The bands match the durations used by the companion household board: several days, about two weeks, about 30 days, about 60 days, and 90 days or more. Those durations are this project's planning labels. They are not agency thresholds. Categories reviewed each time are national energy and grid conditions, supply chains, cyber disruption, weather and disasters, civil disruption, and geopolitical risks that would change U.S. household supplies. Confirmed means the cited page states the fact. Developing means the picture is incomplete, such as a scheduled data gap. Unverified means this review did not confirm it, which is not proof that it is false. Prediction markets and social-media posts are not evidence. The page is a saved assessment with a review time. It is not a live feed, and it does not show a live indicator.",
   "limitations": [
     "There is no live feed behind this page. The review time is the time a person last checked the sources.",
-    "The latest crude inventory change cited in today's review is a December 29 estimate from the American Petroleum Institute, an industry group. This review did not verify a newer official EIA Weekly Petroleum Status Report.",
+    "The latest crude inventory change cited in today's review is from EIA's official Weekly Petroleum Status Report for the week ending December 25, 2026. It predates the December 31 rise in crude prices.",
     "This review checked a snapshot of national weather, tropical cyclone, and earthquake feeds. It did not ingest a comprehensive live outage map or emergency-declaration map. Local alerts are outside the national number on purpose.",
     "Unverified rows are gaps in the review. They are not findings that a category is calm.",
     "No likelihood percentages, incident timelines, or official trigger values were added where a source did not state them.",
-    "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves."
+    "Regional stock changes inside the EIA tables already show that a national total can hide opposite local moves.",
+    "This review did not verify a current official national wildfire report. The National Interagency Fire Center page retrieved showed an October 2026 report."
   ],
   "sources": [
+    {
+      "href": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
+      "label": "RFE/RL, Iran and regional talks, Jan 1, 2027",
+      "usedFor": "President says nothing imminent against Iran; regional talks set for January 3."
+    },
+    {
+      "href": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+      "label": "Al Jazeera, Cuba and U.S. talks, Jan 1, 2027",
+      "usedFor": "Cuba signals openness to dialogue after U.S. strike; missile claim disputed."
+    },
+    {
+      "href": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+      "label": "Reuters, U.S. intelligence and Cuban missiles, Dec 31, 2026",
+      "usedFor": "Claim that Cuba is developing missiles able to hit the U.S. is unverified."
+    },
+    {
+      "href": "https://www.euronews.com/2026/12/31/lavrov-wants-nato-back-to-1997-borders-sikorski-suggests-return-to-budapest-memorandum",
+      "label": "Euronews, Russia and NATO, Dec 31, 2026",
+      "usedFor": "Russia repeats demand for NATO to return to 1997 lines."
+    },
+    {
+      "href": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+      "label": "BBC, Russian cruise missile in Finnish airspace, Dec 28, 2026",
+      "usedFor": "Russia repeats demand for NATO to return to 1997 lines."
+    },
+    {
+      "href": "https://wtop.com/world/2026/12/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+      "label": "AP via WTOP, China and Taiwan New Year addresses, Jan 1, 2027",
+      "usedFor": "Xi urges peaceful reunification; Taiwan's Lai calls for preserving status quo."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+      "label": "CBS News, Virginia cyberattack emergency, Dec 31, 2026",
+      "usedFor": "Virginia becomes fifth state to declare emergency over cyberattacks on public services."
+    },
+    {
+      "href": "https://www.manilatimes.net/2027/01/01/world/americas-emea/virginia-joins-four-other-us-states-in-intensified-cyberattack-fight/2499757",
+      "label": "AFP via The Manila Times, state cyberattack emergencies, Jan 1, 2027",
+      "usedFor": "Virginia becomes fifth state to declare emergency over cyberattacks on public services."
+    },
+    {
+      "href": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "label": "CISA Known Exploited Vulnerabilities catalog, Dec 31, 2026",
+      "usedFor": "CISA adds nine exploited vulnerabilities on December 30 and 31."
+    },
+    {
+      "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd&version=0&fmt=reg",
+      "label": "NWS Weather Prediction Center short-range discussion, Jan 1, 2027",
+      "usedFor": "Rare high risk of excessive rainfall in Southern California; heavy snow spreads across West."
+    },
+    {
+      "href": "https://api.weather.gov/alerts/active?status=actual&message_type=alert",
+      "label": "National Weather Service active alerts, Jan 1, 2027",
+      "usedFor": "Rare high risk of excessive rainfall in Southern California; heavy snow spreads across West."
+    },
+    {
+      "href": "https://www.spc.noaa.gov/products/outlook/day1otlk.html",
+      "label": "NWS Storm Prediction Center, Jan 1, 2027",
+      "usedFor": "Rare high risk of excessive rainfall in Southern California; heavy snow spreads across West."
+    },
+    {
+      "href": "https://www.pge.com/en/newsroom/currents/safety/pg-e-prepares-for-strong-winter-storm-across-northern-and-centra.html",
+      "label": "PG&E, storm power restoration, Dec 31, 2026",
+      "usedFor": "PG&E storm outages fall to about 12,000 customers."
+    },
+    {
+      "href": "https://www.nhc.noaa.gov/CurrentStorms.json",
+      "label": "National Hurricane Center current storms, Jan 1, 2027",
+      "usedFor": "No active tropical cyclones; no large U.S. earthquake in the past day."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
+      "label": "USGS earthquakes magnitude 4.5 and above, past day, Jan 1, 2027",
+      "usedFor": "No active tropical cyclones; no large U.S. earthquake in the past day."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Jan 1, 2027",
+      "usedFor": "U.S. regular gas eases to $3.335/gal; diesel $4.853."
+    },
+    {
+      "href": "https://www.morningstar.com/news/dow-jones/202612313590/front-month-ice-brent-crude-rose-4845-this-year-to-settle-at-9033-data-talk",
+      "label": "Dow Jones via Morningstar, Brent settlement, Dec 31, 2026",
+      "usedFor": "Brent crude ends 2026 at $90.33 a barrel."
+    },
+    {
+      "href": "https://ir.eia.gov/wpsr/summary.txt",
+      "label": "EIA Weekly Petroleum Status Report summary, week ending Dec 25, 2026",
+      "usedFor": "EIA reports crude and distillate inventories rose in the week ending December 25."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Insurrection Act invoked by, Jan 1, 2027",
+      "usedFor": "Protests over Cuba strikes; Insurrection Act market for 2026 resolves No."
+    },
+    {
+      "href": "https://wgntv.com/news/chicago-news/protesters-rally-across-chicagoland-to-demand-end-to-military-action-in-cuba/",
+      "label": "WGN, Chicago-area protests over Cuba strikes, Dec 30, 2026",
+      "usedFor": "Protests over Cuba strikes; Insurrection Act market for 2026 resolves No."
+    },
     {
       "href": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
       "label": "Al Jazeera, Iran strike reports and oil, Dec 31, 2026",
