@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "instrument": "PANTRYCON",
   "level": 4,
-  "reviewedAt": "2027-01-01T11:56:23Z",
+  "reviewedAt": "2027-01-02T11:53:39Z",
   "staleAfterHours": 36,
   "scope": {
     "geography": "United States households",
@@ -12,10 +12,252 @@
   "headline": "Top Off the Pantry",
   "summary": "Elevated background risk. Keep about two weeks of food and water. No panic buying.",
   "supplyWindow": "About 2 weeks of food and water",
-  "rationale": "Level 4 holds after the January 1, 2027 national review. No confirmed multi-region U.S. bulk-grid, fuel, water, food, or general payment collapse is underway. On geopolitics, the President said on December 31 that nothing imminent was planned against Iran and no decision had been made; regional foreign ministers are to meet in Tehran on January 3, while the Strait of Hormuz remains a serious disruption to global oil supply. Cuba has signaled openness to dialogue after the December 28 U.S. strike, though no deal has been announced. Russia repeated its demands on NATO, and China and Taiwan exchanged familiar positions in New Year addresses. On cyber, Virginia became the fifth state to declare an emergency over attacks on public services; unemployment benefits in several states have been disrupted, a meaningful harm to affected households that has not been shown to stop essential resupply. On weather, a rare high risk of excessive rainfall covers parts of Southern California, with heavy snow across the West; this is a serious regional event. Brent crude ended 2026 at $90.33 a barrel, but AAA's national regular gasoline average eased to $3.335 per gallon, and EIA reported higher crude and distillate stocks for the week ending December 25. There have been protests against the Cuba strike; the Polymarket contract on invoking the Insurrection Act by December 31, 2026 resolved No, and the thinly traded June 30, 2027 contract is about 7 percent. About two weeks of food and water remains the right national target.",
+  "rationale": "Level 4 holds after the January 2, 2027 national review, but the risk to future fuel supply has risen sharply. On geopolitics, the United States and Israel launched major new strikes on Iran on the evening of January 1, and Iran retaliated across the region; the U.S. military reportedly suspended support for ships transiting the Strait of Hormuz, and Iran threatened oil terminals in the Persian Gulf and Gulf of Oman. The U.S. is also reportedly preparing for possible further action against Cuba, though no decision has been reported. Finland joined NATO's integrated air and missile defense network, and Taiwan reported Chinese naval vessels near its territory without a reported blockade. No confirmed multi-region U.S. disruption of the bulk grid, fuel, water, food distribution, or general payments was found. On cyber, an attack disrupted a Michigan county court, following cyber emergencies declared by five states in December; these attacks have not been shown to stop essential resupply. On weather, the New Year's storm caused serious flooding in Southern California and another atmospheric river is expected, while PG&E storm outages fell to about 4,000 customers. AAA's national regular gasoline average was nearly unchanged at $3.334 per gallon, and the latest EIA report, for the week ending December 25, showed higher crude and distillate stocks; neither yet reflects the full effect of the new strikes. Antiwar rallies were planned for January 2; the Polymarket contract on invoking the Insurrection Act by December 31, 2026 resolved No, and the thinly traded June 30, 2027 contract is 8.5 percent. About two weeks of food and water remains the right national target.",
   "disclaimer": "PANTRYCON is an independent, unofficial household preparedness assessment for the United States. It is not affiliated with the U.S. government or the armed forces. It is not DEFCON, and it is not a civil-defense or military alert. The number is a national planning snapshot. It does not mean every community faces the same immediate threat.",
   "overrides": "Follow local official instructions first. Evacuation orders, boil-water notices, shelter-in-place orders, and other location-specific emergency alerts always override this national level.",
   "evidence": [
+    {
+      "id": "iran-strikes-2027-01-02",
+      "factor": "geopolitical",
+      "title": "U.S. and Israel launch major new strikes on Iran; Iran retaliates across the region",
+      "status": "confirmed",
+      "summary": "AFP reports the United States and Israel launched a major new round of strikes across Iran early on January 2 Iran time (the evening of January 1 in the U.S.). U.S. Central Command said it had initiated major combat operations against Iran's Revolutionary Guard and that operations were ongoing. Iran retaliated with missiles and drones toward Israel and Gulf states; Saudi Arabia reported intercepting five ballistic missiles. The President said the attacks would not be a one-off and would continue for a long time.",
+      "limits": "Casualty figures and the fate of targeted Iranian leaders remain incomplete. This reverses the January 1 assessment, when the President had said on December 31 that nothing imminent was planned.",
+      "source": {
+        "href": "https://www.afp.com/en/latest-developments-us-israel-strike-iran",
+        "label": "AFP, latest developments on U.S.-Israel strikes on Iran, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "us-embassies-2027-01-02",
+      "factor": "geopolitical",
+      "title": "U.S. embassies in Riyadh, Baghdad and Doha reported struck by drones",
+      "status": "developing",
+      "summary": "DW reports the U.S. Embassy in Riyadh was struck by several drones, according to officials, with reports of a fire. Iraq's armed forces media office said the U.S. Embassy in Baghdad was struck by five drones. Qatar's Interior Ministry said the U.S. Embassy in Doha was damaged in a drone attack without casualties. Iraq was reported to have closed its airspace, and several other countries restricted flights.",
+      "limits": "Attribution of each embassy attack and the full extent of damage were not established in the reporting reviewed. These disruptions are in the Middle East.",
+      "source": {
+        "href": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504",
+        "label": "DW, Iran retaliates after U.S. and Israel launch new strikes, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "iran-guards-claim-2027-01-02",
+      "factor": "geopolitical",
+      "title": "Iranian Guards' claim to have destroyed U.S. naval facilities in Bahrain is unverified",
+      "status": "unverified",
+      "summary": "AFP reports Iran's Revolutionary Guards claimed to have destroyed several U.S. military facilities, including communications and support infrastructure for the U.S. Navy's Fifth Fleet in Bahrain, and to have targeted radar and satellite communications facilities in Oman.",
+      "limits": "This review found only the Iranian statement for these specific claims and no independent confirmation of the claimed damage.",
+      "source": {
+        "href": "https://www.afp.com/en/latest-developments-us-israel-strike-iran",
+        "label": "AFP, latest developments on U.S.-Israel strikes on Iran, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "hormuz-2027-01-02",
+      "factor": "supply-chain",
+      "title": "U.S. support for Hormuz shipping reportedly suspended; Iran threatens Gulf oil terminals",
+      "status": "developing",
+      "summary": "Lloyd's List reports, citing Bloomberg and people involved in regional oil and gas shipments, that the U.S. military suspended security support for merchant vessels transiting the Strait of Hormuz and is advising against transits, with no timetable for resumption. Maritime security consultants told Lloyd's List they had halted their vessels. Iran's Revolutionary Guards said that from 7:30 a.m. CT on January 2, oil tankers would be prohibited from berthing at oil terminals in the Persian Gulf and the Gulf of Oman, and that terminals violating this would be targets.",
+      "limits": "Lloyd's List reported no immediate confirmation that regional port authorities had suspended operations, and the immediate effect on vessel movements was unclear. No failure of U.S. domestic fuel distribution was reported.",
+      "source": {
+        "href": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals",
+        "label": "Lloyd's List, Hormuz transit support and Gulf oil terminals, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "cuba-preparations-2027-01-02",
+      "factor": "geopolitical",
+      "title": "U.S. reportedly prepares for possible second round of Cuba strikes",
+      "status": "developing",
+      "summary": "CiberCuba, reporting on a January 1 Wall Street Journal exclusive, says the U.S. military is moving offensive equipment into positions from which it could be used in a second operation against Cuba if the President orders one. The same report says no definitive decision has been made. AP reports U.S. intelligence agencies told Congress that Cuba has been developing drones with more urgency, but provided no evidence that Cuba was planning an imminent attack.",
+      "limits": "Military preparation is not an ordered attack. The preparations are reported from the Wall Street Journal account; this review did not read the original Wall Street Journal article.",
+      "source": {
+        "href": "https://en.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra",
+        "label": "CiberCuba, reporting Wall Street Journal on possible second round of Cuba attacks, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "russia-nato-2027-01-02",
+      "factor": "geopolitical",
+      "title": "Finland joins NATO integrated air and missile defense network",
+      "status": "confirmed",
+      "summary": "RBC-Ukraine reports that on January 1 Finland gained access to NATO's unified air surveillance system as part of NATO's Integrated Air and Missile Defense, according to Finnish Defense Minister Antti Häkkänen. Finland will also contribute its own air surveillance data.",
+      "limits": "This is a defensive integration measure. This review found no confirmed new direct military clash between Russia and NATO in the past day.",
+      "source": {
+        "href": "https://newsukraine.rbc.ua/news/finland-gains-access-to-nato-s-radar-and-1798839799.html",
+        "label": "RBC-Ukraine, Finland gains access to NATO radar and satellite intelligence, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "china-taiwan-2027-01-02",
+      "factor": "geopolitical",
+      "title": "Taiwan tracks five Chinese naval vessels; China condemns strikes on Iran",
+      "status": "confirmed",
+      "summary": "Taiwan News reports Taiwan's defense ministry tracked five Chinese naval vessels and one balloon around Taiwan in the 24 hours to 6 a.m. local time on January 2, and Taiwan deployed aircraft, naval ships and coastal missile systems. Separately, China's foreign ministry condemned the January 2 U.S. and Israeli strikes on Iran and called for an immediate end to military action.",
+      "limits": "The Taiwan report describes routine monitoring of Chinese military activity, not a blockade or an invasion.",
+      "source": {
+        "href": "https://www.taiwannews.com.tw/news/6495555",
+        "label": "Taiwan News, Taiwan tracks five Chinese naval vessels, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "domestic-threat-2027-01-02",
+      "factor": "civil",
+      "title": "White House releases report alleging Iran is targeting U.S. officials; DHS lists no current advisory",
+      "status": "developing",
+      "summary": "CBS News reports the White House released an intelligence analysis late on January 1 alleging that Iran has increased the scale and scope of its plotting over the last two years to target U.S. officials, military sites, and U.S. and allied interests. The document is from the National Counterterrorism Center and is dated December 1, 2026. The Department of Homeland Security's National Terrorism Advisory System page, checked January 2, said there are no current advisories.",
+      "limits": "The released document is an administration allegation and predates the new strikes. This review did not confirm a retaliatory attack inside the United States.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+        "label": "CBS News, White House declassified report on Iran, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "state-cyber-2027-01-02",
+      "factor": "cyber",
+      "title": "Cyberattack disrupts Michigan court after cyber emergencies in five states",
+      "status": "confirmed",
+      "summary": "NBC News reports a cyberattack on Michigan's Third Judicial Circuit Court disrupted operations in Wayne County and postponed jury trials until mid-January. The court's website, phone system and email were down. NBC notes that in December five governors declared emergencies in response to cyberattacks or AI-related cybersecurity threats, including disruptions to unemployment systems in Maryland and Kansas.",
+      "limits": "The court did not identify who was responsible or the method used. No link to Iran was established, and the report does not describe a disruption to food, fuel, water or electricity distribution.",
+      "source": {
+        "href": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
+        "label": "NBC News, Michigan circuit court cyberattack, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "cisa-kev-2027-01-02",
+      "factor": "cyber",
+      "title": "CISA exploited-vulnerabilities catalog shows no additions after December 31",
+      "status": "confirmed",
+      "summary": "CISA's Known Exploited Vulnerabilities catalog retrieved on January 2 was still version 2026.12.31, with nine vulnerabilities added on December 30 and 31 and none dated January 1 or 2.",
+      "limits": "The catalog lists exploited software vulnerabilities. It is not a complete record of cyber incidents, and the lack of new entries does not rule out ongoing attacks.",
+      "source": {
+        "href": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+        "label": "CISA Known Exploited Vulnerabilities catalog, checked Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "western-storm-2027-01-02",
+      "factor": "weather",
+      "title": "New Year's storm floods Southern California; another atmospheric river expected",
+      "status": "confirmed",
+      "summary": "CBS News reports the January 1 storm flooded Southern California streets, brought tornadoes and a mountain blizzard, and led officials to postpone the Rose Parade and Rose Bowl. Failed levees along the Mojave River washed out roads and flooded homes in Victorville. The Weather Prediction Center says another atmospheric river will reach California this weekend into early next week, renewing flood risk over saturated soils, and forecasts one to two feet of snow in higher mountains of the Intermountain West.",
+      "limits": "The new risk to California listed for this weekend is a Slight Risk of excessive rainfall, lower than the high risk reported yesterday for parts of Southern California. This remains a serious regional event.",
+      "source": {
+        "href": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+        "label": "CBS News, New Year's storm in California, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "nws-alerts-2027-01-02",
+      "factor": "weather",
+      "title": "National Weather Service reports western flood and winter warnings and an Alaska blizzard",
+      "status": "confirmed",
+      "summary": "A National Weather Service snapshot early on January 2 Central Time included flood warnings from offices in Phoenix and Las Vegas, winter storm warnings in California, and a blizzard warning for Alaska's Yukon Delta Coast. The Weather Prediction Center also describes severe thunderstorms as a Marginal Risk from western Texas into southern Nebraska.",
+      "limits": "This is a single snapshot. Many active alerts were marine or small-craft advisories. Local official alerts override this national summary.",
+      "source": {
+        "href": "https://api.weather.gov/alerts/active?status=actual&message_type=alert",
+        "label": "National Weather Service active alerts, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "california-grid-2027-01-02",
+      "factor": "grid",
+      "title": "PG&E storm outages fall to about 4,000 customers",
+      "status": "confirmed",
+      "summary": "PG&E says that as of 1 p.m. Pacific Time on January 1, approximately 4,000 customers who lost power during the week's winter storm remained without power. Crews had restored power to more than 475,000 customers cumulatively since Tuesday. Yesterday's review recorded about 12,000 customers without power.",
+      "limits": "This covers only PG&E's service territory and is not a national outage count.",
+      "source": {
+        "href": "https://www.pge.com/en/newsroom/currents/safety/pg-e-prepares-for-strong-winter-storm-across-northern-and-centra.html",
+        "label": "PG&E, storm power restoration, Jan 1, 2027",
+        "asOf": "2027-01-01"
+      }
+    },
+    {
+      "id": "tropical-seismic-2027-01-02",
+      "factor": "weather",
+      "title": "No active tropical cyclones; no large U.S. earthquake in the past day",
+      "status": "confirmed",
+      "summary": "The National Hurricane Center listed no active tropical storms. The USGS feed of magnitude 4.5 and above earthquakes for the past day listed 13 events, all outside the United States; the largest was magnitude 5.4 in the Solomon Islands region, and none carried a tsunami flag.",
+      "limits": "A snapshot of two feeds; both change as new events occur.",
+      "source": {
+        "href": "https://www.nhc.noaa.gov/CurrentStorms.json",
+        "label": "National Hurricane Center current storms, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "wildfire-2027-01-02",
+      "factor": "weather",
+      "title": "Current official national wildfire status not verified",
+      "status": "unverified",
+      "summary": "The National Interagency Fire Center page retrieved on January 2 again displayed an old report from October 14, 2026, so it was not used as current evidence.",
+      "limits": "The absence of a current official report is not proof that no significant wildfires are burning."
+    },
+    {
+      "id": "aaa-fuel-2027-01-02",
+      "factor": "energy",
+      "title": "U.S. regular gas holds near $3.334/gal; diesel eases to $4.839",
+      "status": "confirmed",
+      "summary": "AAA's national average for regular gasoline was $3.3340 per gallon on January 2, 2027, compared with $3.3345 the day before, $3.4961 a month ago and $2.8301 a year ago. Diesel fell to $4.8385 from $4.8532 the day before.",
+      "limits": "These retail prices predate any full market response to the new Iran strikes. National averages mask regional variation.",
+      "source": {
+        "href": "https://gasprices.aaa.com/",
+        "label": "AAA Fuel Prices, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "oil-outlook-2027-01-02",
+      "factor": "energy",
+      "title": "Oil prices expected to rise after renewed Iran strikes",
+      "status": "developing",
+      "summary": "ANI reports Brent settled at $90.33 a barrel on December 31, up $6.01 that day. Citing Politico, ANI reports analysts expect oil prices to rise after the renewed strikes and that emergency reserves and commercial inventories offer less cushion than at the start of the war. The President and Iran have each threatened energy infrastructure if the other side attacks it.",
+      "limits": "Expected price increases are forecasts. This review did not separately verify the condition of the Strategic Petroleum Reserve.",
+      "source": {
+        "href": "https://www.moneycontrol.com/news/business/oil-prices-set-to-surge-as-trump-resumes-iran-strikes-global-emergency-reserves-run-low-14115283.html",
+        "label": "ANI via Moneycontrol, oil prices and emergency reserves after renewed Iran strikes, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
+    {
+      "id": "eia-stocks-2027-01-02",
+      "factor": "supply-chain",
+      "title": "Latest EIA data still show higher crude and distillate stocks for week ending December 25",
+      "status": "confirmed",
+      "summary": "EIA's latest Weekly Petroleum Status Report summary remains the one for the week ending December 25, 2026. Commercial crude inventories rose 5.0 million barrels to 428.3 million barrels, 1 percent above the five-year average. Distillate inventories rose 4.4 million barrels and stood 1 percent below the five-year average, and gasoline inventories matched the five-year average.",
+      "limits": "These data predate the renewed strikes and exclude the Strategic Petroleum Reserve from the commercial crude figure. They do not measure local station availability.",
+      "source": {
+        "href": "https://ir.eia.gov/wpsr/summary.txt",
+        "label": "EIA Weekly Petroleum Status Report summary, week ending Dec 25, 2026",
+        "asOf": "2026-12-30"
+      }
+    },
+    {
+      "id": "civil-insurrection-act-2027-01-02",
+      "factor": "civil",
+      "title": "Antiwar rallies planned; Polymarket odds on Insurrection Act rise slightly",
+      "status": "confirmed",
+      "summary": "Massachusetts Peace Action and a coalition of organizations scheduled an antiwar rally in Boston for January 2 to demand an end to the wars. Polymarket's contract on invoking the Insurrection Act by December 31, 2026 remains closed and resolved No. On January 2, the June 30, 2027 contract was 8.5 percent, up from about 7 percent on January 1, and the December 31, 2027 contract was 23.5 percent, with a wide spread between a best bid of 16 percent and a best ask of 31 percent.",
+      "limits": "A planned rally does not establish its size or whether any disruption occurred. This review found no report that the Insurrection Act had been invoked. Prediction-market prices are thinly traded signals, not evidence that civil order has broken down or is secure.",
+      "source": {
+        "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+        "label": "Polymarket, Insurrection Act invoked by, Jan 2, 2027",
+        "asOf": "2027-01-02"
+      }
+    },
     {
       "id": "iran-hormuz-2027-01-01",
       "factor": "geopolitical",
@@ -4725,7 +4967,7 @@
   "methodology": "A person reviews this snapshot on a 5-to-1 household scale. Five is the calm end and one is the critical end. The bands match the durations used by the companion household board: several days, about two weeks, about 30 days, about 60 days, and 90 days or more. Those durations are this project's planning labels. They are not agency thresholds. Categories reviewed each time are national energy and grid conditions, supply chains, cyber disruption, weather and disasters, civil disruption, and geopolitical risks that would change U.S. household supplies. Confirmed means the cited page states the fact. Developing means the picture is incomplete, such as a scheduled data gap. Unverified means this review did not confirm it, which is not proof that it is false. Prediction markets and social-media posts are not evidence. The page is a saved assessment with a review time. It is not a live feed, and it does not show a live indicator.",
   "limitations": [
     "There is no live feed behind this page. The review time is the time a person last checked the sources.",
-    "The latest crude inventory change cited in today's review is from EIA's official Weekly Petroleum Status Report for the week ending December 25, 2026. It predates the December 31 rise in crude prices.",
+    "The latest crude inventory change cited in today's review is from EIA's official Weekly Petroleum Status Report for the week ending December 25, 2026. It predates the renewed U.S. and Israeli strikes on Iran.",
     "This review checked a snapshot of national weather, tropical cyclone, and earthquake feeds. It did not ingest a comprehensive live outage map or emergency-declaration map. Local alerts are outside the national number on purpose.",
     "Unverified rows are gaps in the review. They are not findings that a category is calm.",
     "No likelihood percentages, incident timelines, or official trigger values were added where a source did not state them.",
@@ -4733,6 +4975,121 @@
     "This review did not verify a current official national wildfire report. The National Interagency Fire Center page retrieved showed an October 2026 report."
   ],
   "sources": [
+    {
+      "href": "https://www.afp.com/en/latest-developments-us-israel-strike-iran",
+      "label": "AFP, latest developments on U.S.-Israel strikes on Iran, Jan 2, 2027",
+      "usedFor": "U.S. and Israel launch major new strikes on Iran; Iran retaliates across the region. Iranian Guards' claim to have destroyed U.S. naval facilities in Bahrain is unverified. U.S. support for Hormuz shipping reportedly suspended; Iran threatens Gulf oil terminals."
+    },
+    {
+      "href": "https://southeast.newschannelnebraska.com/story/370540488/ap-news-summary-at-240-am-est",
+      "label": "AP News Summary, Jan 2, 2027",
+      "usedFor": "U.S. and Israel launch major new strikes on Iran; Iran retaliates across the region. U.S. reportedly prepares for possible second round of Cuba strikes."
+    },
+    {
+      "href": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504",
+      "label": "DW, Iran retaliates after U.S. and Israel launch new strikes, Jan 2, 2027",
+      "usedFor": "U.S. embassies in Riyadh, Baghdad and Doha reported struck by drones."
+    },
+    {
+      "href": "https://www.lloydslist.com/LL1159726/US-suspends-Hormuz-transit-support-as-Iran-threatens-Gulf-oil-terminals",
+      "label": "Lloyd's List, Hormuz transit support and Gulf oil terminals, Jan 2, 2027",
+      "usedFor": "U.S. support for Hormuz shipping reportedly suspended; Iran threatens Gulf oil terminals."
+    },
+    {
+      "href": "https://en.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra",
+      "label": "CiberCuba, reporting Wall Street Journal on possible second round of Cuba attacks, Jan 1, 2027",
+      "usedFor": "U.S. reportedly prepares for possible second round of Cuba strikes."
+    },
+    {
+      "href": "https://newsukraine.rbc.ua/news/finland-gains-access-to-nato-s-radar-and-1798839799.html",
+      "label": "RBC-Ukraine, Finland gains access to NATO radar and satellite intelligence, Jan 1, 2027",
+      "usedFor": "Finland joins NATO integrated air and missile defense network."
+    },
+    {
+      "href": "https://www.taiwannews.com.tw/news/6495555",
+      "label": "Taiwan News, Taiwan tracks five Chinese naval vessels, Jan 2, 2027",
+      "usedFor": "Taiwan tracks five Chinese naval vessels; China condemns strikes on Iran."
+    },
+    {
+      "href": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202701/t20270102_12090061.html",
+      "label": "China Ministry of Foreign Affairs, remarks on latest strikes on Iran, Jan 2, 2027",
+      "usedFor": "Taiwan tracks five Chinese naval vessels; China condemns strikes on Iran."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+      "label": "CBS News, White House declassified report on Iran, Jan 1, 2027",
+      "usedFor": "White House releases report alleging Iran is targeting U.S. officials; DHS lists no current advisory."
+    },
+    {
+      "href": "https://www.dhs.gov/national-terrorism-advisory-system",
+      "label": "DHS National Terrorism Advisory System, checked Jan 2, 2027",
+      "usedFor": "White House releases report alleging Iran is targeting U.S. officials; DHS lists no current advisory."
+    },
+    {
+      "href": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
+      "label": "NBC News, Michigan circuit court cyberattack, Jan 1, 2027",
+      "usedFor": "Cyberattack disrupts Michigan court after cyber emergencies in five states."
+    },
+    {
+      "href": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "label": "CISA Known Exploited Vulnerabilities catalog, checked Jan 2, 2027",
+      "usedFor": "CISA exploited-vulnerabilities catalog shows no additions after December 31."
+    },
+    {
+      "href": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+      "label": "CBS News, New Year's storm in California, Jan 2, 2027",
+      "usedFor": "New Year's storm floods Southern California; another atmospheric river expected."
+    },
+    {
+      "href": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd&version=0&fmt=reg",
+      "label": "NWS Weather Prediction Center short-range discussion, Jan 2, 2027",
+      "usedFor": "New Year's storm floods Southern California; another atmospheric river expected. National Weather Service reports western flood and winter warnings and an Alaska blizzard."
+    },
+    {
+      "href": "https://api.weather.gov/alerts/active?status=actual&message_type=alert",
+      "label": "National Weather Service active alerts, Jan 2, 2027",
+      "usedFor": "National Weather Service reports western flood and winter warnings and an Alaska blizzard."
+    },
+    {
+      "href": "https://www.pge.com/en/newsroom/currents/safety/pg-e-prepares-for-strong-winter-storm-across-northern-and-centra.html",
+      "label": "PG&E, storm power restoration, Jan 1, 2027",
+      "usedFor": "PG&E storm outages fall to about 4,000 customers."
+    },
+    {
+      "href": "https://www.nhc.noaa.gov/CurrentStorms.json",
+      "label": "National Hurricane Center current storms, Jan 2, 2027",
+      "usedFor": "No active tropical cyclones; no large U.S. earthquake in the past day."
+    },
+    {
+      "href": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson",
+      "label": "USGS earthquakes magnitude 4.5 and above, past day, Jan 2, 2027",
+      "usedFor": "No active tropical cyclones; no large U.S. earthquake in the past day."
+    },
+    {
+      "href": "https://gasprices.aaa.com/",
+      "label": "AAA Fuel Prices, Jan 2, 2027",
+      "usedFor": "U.S. regular gas holds near $3.334/gal; diesel eases to $4.839."
+    },
+    {
+      "href": "https://www.moneycontrol.com/news/business/oil-prices-set-to-surge-as-trump-resumes-iran-strikes-global-emergency-reserves-run-low-14115283.html",
+      "label": "ANI via Moneycontrol, oil prices and emergency reserves after renewed Iran strikes, Jan 2, 2027",
+      "usedFor": "Oil prices expected to rise after renewed Iran strikes."
+    },
+    {
+      "href": "https://ir.eia.gov/wpsr/summary.txt",
+      "label": "EIA Weekly Petroleum Status Report summary, week ending Dec 25, 2026",
+      "usedFor": "Latest EIA data still show higher crude and distillate stocks for week ending December 25."
+    },
+    {
+      "href": "https://polymarket.com/event/insurrection-act-invoked-by",
+      "label": "Polymarket, Insurrection Act invoked by, Jan 2, 2027",
+      "usedFor": "Antiwar rallies planned; Polymarket odds on Insurrection Act rise slightly."
+    },
+    {
+      "href": "https://masspeaceaction.org/event/stop-the-war-on-iran-emergency-antiwar-rally/",
+      "label": "Massachusetts Peace Action, emergency antiwar rally, Jan 2, 2027",
+      "usedFor": "Antiwar rallies planned; Polymarket odds on Insurrection Act rise slightly."
+    },
     {
       "href": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html",
       "label": "RFE/RL, Iran and regional talks, Jan 1, 2027",
